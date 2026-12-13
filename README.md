@@ -33,3 +33,10 @@ Independent check of 2c (all values reproduced within sampling noise):
 - Sign 740 (the jar) closes 647 of 1,837 texts. Without those texts, Indus alternation_ratio is 0.913, inside the control range; closing_lock stays 0.62.
 - alternation_ratio is uninformative for alphabets (25 to 40 signs): it sits at or near 1.000 by construction.
 - Controls are single words; Indus rows are whole formulaic texts. A text-level control is needed before reading these as linguistic structure.
+
+## Step 2d: text-level control, Mesopotamian seal legends
+Source: CDLI bulk data (github.com/cdli-gh/data, August 2022), files not committed (87 MB and 155 MB):
+cdliatf_unblocked.atf SHA-256 2896ec253767fa07fcaa5424af6fc25d6a047dc30b99c95f99d57ce75384d836
+cdli_cat.csv SHA-256 2e3232f75325b61c4d1e788d4d8c074c6230a947aed422110f9f35a6e353d09c
+Download: https://media.githubusercontent.com/media/cdli-gh/data/master/<file>
+Run: `python3 scripts/step2d_seal_control.py cdliatf_unblocked.atf cdli_cat.csv "data/25_Undeciphered(Indus).csv" results/step2d`

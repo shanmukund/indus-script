@@ -1,0 +1,47 @@
+{
+  "Indus texts": {
+    "positional_share": 0.256,
+    "closing_lock": 0.602,
+    "alternation_ratio": 0.809,
+    "commonest_closing_share": 0.352,
+    "n": 1837
+  },
+  "Mesopotamian seal legends": {
+    "positional_share": 0.109,
+    "closing_lock": 0.599,
+    "alternation_ratio": 0.802,
+    "commonest_closing_share": 0.053,
+    "positional_share_sd": 0.029,
+    "closing_lock_sd": 0.009,
+    "alternation_ratio_sd": 0.03,
+    "commonest_closing_share_sd": 0.003,
+    "n": 705
+  },
+  "seal_pool": {
+    "seals_selected": 7875,
+    "complete_texts": 4886,
+    "unique_len_2_13": 3902,
+    "length_counts": {
+      "2": 20,
+      "3": 29,
+      "4": 41,
+      "5": 106,
+      "6": 277,
+      "7": 491,
+      "8": 635,
+      "9": 754,
+      "10": 646,
+      "11": 425,
+      "12": 288,
+      "13": 190
+    },
+    "by_period": {
+      "Early Old Babylonian": 290,
+      "Old Akkadian": 134,
+      "Ur III": 4433,
+      "ED IIIb": 18,
+      "ED IIIa": 1,
+      "Lagash II": 10
+    }
+  }
+}
