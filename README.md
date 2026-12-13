@@ -27,3 +27,9 @@ Supporting statistic: uncertainty of the closing sign given the sign before it i
 `data/controls/` holds the other 24 word lists from the same PLOS ONE S2 archive (CC BY 4.0, unmodified).
 Run: copy the Indus CSV into `data/controls/` too, then `python3 scripts/step2c_controls.py data/controls results/step2c`.
 Each control is sampled to match the Indus length distribution (2 to 13 signs). Caveat: controls are single words; Indus rows are whole texts. No non-linguistic sign system is included yet.
+
+Independent check of 2c (all values reproduced within sampling noise):
+- Indus subsampled to 1,300 texts keeps alternation_ratio 0.76 to 0.81, so sample size does not drive the result.
+- Sign 740 (the jar) closes 647 of 1,837 texts. Without those texts, Indus alternation_ratio is 0.913, inside the control range; closing_lock stays 0.62.
+- alternation_ratio is uninformative for alphabets (25 to 40 signs): it sits at or near 1.000 by construction.
+- Controls are single words; Indus rows are whole formulaic texts. A text-level control is needed before reading these as linguistic structure.
