@@ -57,10 +57,19 @@ for t in texts:
     for x, y in zip(t, t[1:]):
         adj[frozenset((x, y))] += 1
 
+# Same vectors without START/END: shared position at a text edge alone can make two
+# signs look alike (740 vs 151: 0.957 with edges, 0.380 without).
+inner = {s: collections.Counter({k: v for k, v in c.items() if not k.endswith(("START", "END"))})
+         for s, c in ctx.items()}
+def cos0(a, b):
+    na = math.sqrt(sum(v * v for v in a.values())); nb = math.sqrt(sum(v * v for v in b.values()))
+    return 0.0 if not na or not nb else sum(v * b.get(k, 0) for k, v in a.items()) / (na * nb)
+
 pairs = []
 for a, b in itertools.combinations(sorted(ctx, key=int), 2):
     pairs.append(dict(sign_a=a, sign_b=b, freq_a=freq[a], freq_b=freq[b],
                       context_similarity=round(cos(ctx[a], ctx[b]), 4),
+                      similarity_without_edges=round(cos0(inner[a], inner[b]), 4),
                       times_adjacent=adj[frozenset((a, b))]))
 pairs.sort(key=lambda r: -r["context_similarity"])
 with open(f"{out}/variant_candidates.csv", "w", newline="") as f:
@@ -77,7 +86,7 @@ summary = dict(
     strongly_opening_signs=[s for s in ctx if pos[s][0] / freq[s] >= 0.7],
     strongly_closing_signs=[s for s in ctx if pos[s][2] / freq[s] >= 0.7],
     strongly_medial_signs=[s for s in ctx if pos[s][1] / freq[s] >= 0.9],
-    pair_similarity_median=sims[len(sims) // 2],
+    pair_similarity_median=sims[int(0.5 * (len(sims) - 1))],
     pair_similarity_95th_percentile=sims[int(0.95 * (len(sims) - 1))],
     pair_similarity_99th_percentile=sims[int(0.99 * (len(sims) - 1))],
 )
