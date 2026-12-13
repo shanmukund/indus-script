@@ -20,7 +20,7 @@ merged, stats = [], collections.Counter()
 for k in sorted(set(A) | set(B), key=lambda k: (int(k[0]) if k[0].isdigit() else 10**9, k[1])):
     a, b = A.get(k), B.get(k)
     if a and b:
-        diff = [f for f in F if f not in ("site","region","book_page") and a.get(f,"").lower() != b.get(f,"").lower()]
+        diff = [f for f in F if f not in ("site","region","book_page","line") and a.get(f,"").lower() != b.get(f,"").lower()]
         status = "agreed" if not diff else "disputed"
         r = dict(a); r.update(status=status, differs=";".join(diff),
                               signs_B=b["signs"], uncertain_A=a.get("uncertain",""), uncertain_B=b.get("uncertain",""))
