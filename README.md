@@ -40,3 +40,5 @@ cdliatf_unblocked.atf SHA-256 2896ec253767fa07fcaa5424af6fc25d6a047dc30b99c95f99
 cdli_cat.csv SHA-256 2e3232f75325b61c4d1e788d4d8c074c6230a947aed422110f9f35a6e353d09c
 Download: https://media.githubusercontent.com/media/cdli-gh/data/master/<file>
 Run: `python3 scripts/step2d_seal_control.py cdliatf_unblocked.atf cdli_cat.csv "data/25_Undeciphered(Indus).csv" results/step2d`
+
+Independent check of 2d: counts and Indus values reproduce; seal lock and alternation come out about 0.01 lower. The headline match (0.60 vs 0.60) is an artifact of sample size and length matching: plug-in conditional entropy is biased by sample size. Like for like (n=705, both on the seal length profile): closing_lock Indus 0.509 vs seals 0.554; alternation 0.785 vs 0.731. The robust difference is the commonest closing sign's share: Indus 0.44 (sign 740) vs seals 0.05. Caveats: seal tokens are syllable readings, so the seal "lock" mostly reflects spelling within the final name or title; 96% of complete seals are Ur III.
