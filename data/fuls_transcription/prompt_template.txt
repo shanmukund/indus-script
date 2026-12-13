@@ -1,0 +1,10 @@
+Transcribe Indus inscription entries from book page images into a CSV. You are one of two independent readers; work alone and carefully. Use only the files named here (no web search). View images with the Read tool; crop and enlarge with python3 -I and PIL whenever a sign is small.
+
+Page images: the JSON file /home/claude/transcribe/manifest.json maps book page number to image path. Transcribe pages PAGES (inclusive).
+Sign list (drawing above each sign number): /mnt/user-data/uploads/43185237-image.png (signs 1-342), /mnt/user-data/uploads/96f6cc1c-image.png (343-729), /mnt/user-data/uploads/3ebb631e-image.png (731-958).
+
+Book conventions: a site section starts with a heading like "3.2 Allahdino" then "Region: ...". Tables continue across pages ("continue next page"); a page without a heading continues the previous page's site. Each entry: ID; CISI number (top) / Type (bottom); Dir. (top) / Cpl. (bottom: Y, N or ?); Symbol (top) / Cult (bottom); Text = sign drawings. Sequences are printed for right-to-left reading; transcribe signs LEFT TO RIGHT exactly as printed. Hatched block = eroded sign = 000. Clear gap between signs = 999. Stacked lines of text in one entry: one CSV row per line, line = 1, 2, ... top to bottom. Stroke numerals: count strokes and rows exactly against signs 1-37 (short strokes 1-18 single row and 19+ two rows, long full-height strokes 31-37; e.g. 16 = 3 over 3, 17 = 4 over 3). A short stroke or tick attached to a sign usually belongs to that sign (compare carefully with the sign list, e.g. jar 740 vs 741 vs 742).
+
+Write CSV to OUTFILE with header:
+book_page,site,region,id,line,cisi,type,dir,cpl,symbol,cult,signs,uncertain
+signs = hyphen-separated sign numbers left to right (e.g. 740-235). uncertain = for each sign you are not sure of, position:chosen/alt1|alt2 separated by ';' (e.g. 3:146/125|90); empty if sure. Include every entry on every page; never skip one. Write the file with Python. Final report: number of rows written, list of IDs, and any page you found unreadable.
