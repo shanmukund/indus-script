@@ -19,3 +19,6 @@ Outputs: `position_profile.csv`, `variant_candidates.csv`, `summary.json`.
 `python3 scripts/step2b_kober.py "data/25_Undeciphered(Indus).csv" results/step2b_full 2000 1 full`
 (and `... results/step2b_k2 2000 1 2`, `... results/step2b_k1 2000 1 1`).
 Stem = all signs before the closing sign (full) or only the 2 or 1 signs just before it. 2,000 shuffles of closing signs across texts give the chance baseline.
+
+Caveat (independent check): the `full` stem mode is degenerate. The corpus has no duplicate texts, so any full stem seen twice must carry two different endings; the alternation count there equals its maximum by construction. Use `k2` and `k1` only. Surviving pairs after Bonferroni correction (20,000-shuffle check): k2 400/621, 90/679; k1 140/590.
+Supporting statistic: uncertainty of the closing sign given the sign before it is 1.60 bits in the real texts vs 2.65 bits when closing signs are shuffled (4.63 bits with no context).
