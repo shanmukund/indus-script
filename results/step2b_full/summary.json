@@ -1,0 +1,10 @@
+{
+  "texts_used": 1572,
+  "distinct_stems": 1524,
+  "stems_with_2plus_endings": 43,
+  "stems_with_2plus_endings_random_median": 36,
+  "stems_with_2plus_endings_random_max": 42,
+  "ending_pairs_tested": 1,
+  "shuffles": 2000,
+  "pairs_p_below_0_001": 1
+}

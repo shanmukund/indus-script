@@ -1,0 +1,11 @@
+{
+  "stem_mode": "1",
+  "texts_used": 1837,
+  "distinct_stems": 304,
+  "stems_with_2plus_endings": 123,
+  "stems_with_2plus_endings_random_median": 152,
+  "stems_with_2plus_endings_random_max": 159,
+  "ending_pairs_tested": 87,
+  "shuffles": 2000,
+  "pairs_p_below_0_001": 1
+}

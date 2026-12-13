@@ -14,3 +14,8 @@ SHA-256 of the CSV: 140a61e57dfaccd15867d9a00141f180a38080141b0ad18bb4262c782024
 
 Texts are reversed into reading order (right to left) before analysis; pass `--as-stored` to skip that.
 Outputs: `position_profile.csv`, `variant_candidates.csv`, `summary.json`.
+
+## Step 2b: Kober-style ending alternations
+`python3 scripts/step2b_kober.py "data/25_Undeciphered(Indus).csv" results/step2b_full 2000 1 full`
+(and `... results/step2b_k2 2000 1 2`, `... results/step2b_k1 2000 1 1`).
+Stem = all signs before the closing sign (full) or only the 2 or 1 signs just before it. 2,000 shuffles of closing signs across texts give the chance baseline.
