@@ -1,0 +1,49 @@
+{
+  "texts": 1837,
+  "tokens": 8359,
+  "sign_types": 568,
+  "signs_seen_once": 219,
+  "signs_with_10_or_more": 117,
+  "pairs_compared": 6786,
+  "reading_order_reversed": true,
+  "tokens_from_signs_with_10_or_more": 0.8616,
+  "strongly_opening_signs": [
+    "820",
+    "817",
+    "491",
+    "692"
+  ],
+  "strongly_closing_signs": [
+    "740",
+    "520",
+    "400",
+    "90",
+    "151",
+    "154",
+    "156",
+    "241",
+    "527",
+    "565",
+    "621",
+    "679"
+  ],
+  "strongly_medial_signs": [
+    "923",
+    "760",
+    "2",
+    "100",
+    "335",
+    "60",
+    "65",
+    "297",
+    "435",
+    "752",
+    "460",
+    "845",
+    "585",
+    "636"
+  ],
+  "pair_similarity_median": 0.2415,
+  "pair_similarity_95th_percentile": 0.6798,
+  "pair_similarity_99th_percentile": 0.8303
+}

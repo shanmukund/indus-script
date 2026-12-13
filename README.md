@@ -1,0 +1,16 @@
+# Indus script: step-by-step structural analysis
+
+## Data
+`data/25_Undeciphered(Indus).csv` and `data/Keylist_Undeciphered_Indus.pdf` come unmodified from the S2 Data archive of
+Ashraf, Md. I., & Sinha, S. (2018). The "handedness" of language: Directional symmetry breaking of sign usage in words. *PLOS ONE* 13(1): e0190735. https://doi.org/10.1371/journal.pone.0190735 (S2 Data: https://doi.org/10.1371/journal.pone.0190735.s010).
+Licence: Creative Commons Attribution 4.0. The sequences derive from the ICIT database of Bryan K. Wells and Andreas Fuls; sign numbers follow Wells.
+SHA-256 of the downloaded archive: 7b5e7d5243ef34fe3a5990be879c02f24664bf8b07fe427b2942e6611005f688
+SHA-256 of the CSV: 140a61e57dfaccd15867d9a00141f180a38080141b0ad18bb4262c782024f186
+
+1,837 complete single-line texts, 8,359 sign occurrences, 568 sign types.
+
+## Step 2a: position and context
+`python3 scripts/step2_structure.py "data/25_Undeciphered(Indus).csv" results/step2a`
+
+Texts are reversed into reading order (right to left) before analysis; pass `--as-stored` to skip that.
+Outputs: `position_profile.csv`, `variant_candidates.csv`, `summary.json`.
