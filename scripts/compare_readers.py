@@ -1,17 +1,19 @@
 """Merge two independent transcriptions of Fuls's Corpus of Indus Inscriptions pages.
-Rows match on (id, line). Where both readers agree on every field the row is 'agreed';
+Rows match on (id, n-th occurrence of that id in file order). Where both readers agree on every field the row is 'agreed';
 otherwise it is 'disputed' and the differing fields are listed. Rows only one reader
 produced are 'single'. Usage: python3 compare_readers.py A.csv B.csv out_prefix"""
 import csv, sys, collections
 a_path, b_path, out = sys.argv[1:4]
 F = ["book_page","site","region","id","line","cisi","type","dir","cpl","symbol","cult","signs"]
 def load(p):
-    rows = {}
+    rows, seen = {}, collections.Counter()
     for r in csv.DictReader(open(p, encoding="utf-8")):
         r = {k: (v or "").strip() for k, v in r.items()}
         r["line"] = r.get("line") or "1"
         r["signs"] = "-".join(s.lstrip("0") or "0" if s not in ("000","999") else s for s in r["signs"].replace("+","").split("-") if s)
-        rows[(r["id"], r["line"])] = r
+        # an ID can fill several table rows (several texts); key on its n-th occurrence
+        seen[r["id"]] += 1
+        rows[(r["id"], str(seen[r["id"]]))] = r
     return rows
 A, B = load(a_path), load(b_path)
 merged, stats = [], collections.Counter()
