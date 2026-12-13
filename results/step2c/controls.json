@@ -1,0 +1,249 @@
+{
+  "Indus (texts)": {
+    "positional_share": 0.256,
+    "closing_lock": 0.603,
+    "alternation_ratio": 0.804,
+    "n": 1837,
+    "samples": 1
+  },
+  "Arabic": {
+    "positional_share": 0.111,
+    "closing_lock": 0.897,
+    "alternation_ratio": 0.997,
+    "n": 1662,
+    "samples": 10,
+    "positional_share_sd": 0.018,
+    "closing_lock_sd": 0.006,
+    "alternation_ratio_sd": 0.009
+  },
+  "Chinese": {
+    "positional_share": 0.291,
+    "closing_lock": 0.69,
+    "alternation_ratio": 0.91,
+    "n": 1190,
+    "samples": 10,
+    "positional_share_sd": 0.053,
+    "closing_lock_sd": 0.019,
+    "alternation_ratio_sd": 0.023
+  },
+  "Dutch": {
+    "positional_share": 0.027,
+    "closing_lock": 0.85,
+    "alternation_ratio": 0.992,
+    "n": 1691,
+    "samples": 10,
+    "positional_share_sd": 0.03,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.016
+  },
+  "Egyptian(Hieroglyphs)": {
+    "positional_share": 0.22,
+    "closing_lock": 0.906,
+    "alternation_ratio": 0.941,
+    "n": 1837,
+    "samples": 10,
+    "positional_share_sd": 0.017,
+    "closing_lock_sd": 0.008,
+    "alternation_ratio_sd": 0.018
+  },
+  "English": {
+    "positional_share": 0.108,
+    "closing_lock": 0.826,
+    "alternation_ratio": 1.0,
+    "n": 1619,
+    "samples": 10,
+    "positional_share_sd": 0.044,
+    "closing_lock_sd": 0.006,
+    "alternation_ratio_sd": 0.0
+  },
+  "Finnish": {
+    "positional_share": 0.055,
+    "closing_lock": 0.781,
+    "alternation_ratio": 1.0,
+    "n": 1344,
+    "samples": 10,
+    "positional_share_sd": 0.015,
+    "closing_lock_sd": 0.005,
+    "alternation_ratio_sd": 0.0
+  },
+  "French": {
+    "positional_share": 0.071,
+    "closing_lock": 0.839,
+    "alternation_ratio": 0.993,
+    "n": 1602,
+    "samples": 10,
+    "positional_share_sd": 0.0,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.014
+  },
+  "German": {
+    "positional_share": 0.08,
+    "closing_lock": 0.785,
+    "alternation_ratio": 0.975,
+    "n": 1512,
+    "samples": 10,
+    "positional_share_sd": 0.023,
+    "closing_lock_sd": 0.007,
+    "alternation_ratio_sd": 0.023
+  },
+  "Greek": {
+    "positional_share": 0.44,
+    "closing_lock": 0.737,
+    "alternation_ratio": 0.984,
+    "n": 1684,
+    "samples": 10,
+    "positional_share_sd": 0.021,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.01
+  },
+  "Hausa(Boko)": {
+    "positional_share": 0.068,
+    "closing_lock": 0.749,
+    "alternation_ratio": 0.997,
+    "n": 1434,
+    "samples": 10,
+    "positional_share_sd": 0.011,
+    "closing_lock_sd": 0.006,
+    "alternation_ratio_sd": 0.01
+  },
+  "Hawaiian": {
+    "positional_share": 0.065,
+    "closing_lock": 0.811,
+    "alternation_ratio": 0.917,
+    "n": 1251,
+    "samples": 10,
+    "positional_share_sd": 0.035,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.05
+  },
+  "Hebrew": {
+    "positional_share": 0.182,
+    "closing_lock": 0.943,
+    "alternation_ratio": 1.0,
+    "n": 1709,
+    "samples": 10,
+    "positional_share_sd": 0.009,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.0
+  },
+  "Hindi": {
+    "positional_share": 0.269,
+    "closing_lock": 0.756,
+    "alternation_ratio": 0.941,
+    "n": 1699,
+    "samples": 10,
+    "positional_share_sd": 0.025,
+    "closing_lock_sd": 0.007,
+    "alternation_ratio_sd": 0.015
+  },
+  "Japanese": {
+    "positional_share": 0.097,
+    "closing_lock": 0.814,
+    "alternation_ratio": 1.0,
+    "n": 1144,
+    "samples": 10,
+    "positional_share_sd": 0.005,
+    "closing_lock_sd": 0.002,
+    "alternation_ratio_sd": 0.0
+  },
+  "Korean": {
+    "positional_share": 0.188,
+    "closing_lock": 0.456,
+    "alternation_ratio": 1.007,
+    "n": 1074,
+    "samples": 10,
+    "positional_share_sd": 0.03,
+    "closing_lock_sd": 0.018,
+    "alternation_ratio_sd": 0.019
+  },
+  "LinearB": {
+    "positional_share": 0.113,
+    "closing_lock": 0.808,
+    "alternation_ratio": 0.997,
+    "n": 1316,
+    "samples": 10,
+    "positional_share_sd": 0.014,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.006
+  },
+  "Malay(Rumi)": {
+    "positional_share": 0.008,
+    "closing_lock": 0.848,
+    "alternation_ratio": 0.992,
+    "n": 1755,
+    "samples": 10,
+    "positional_share_sd": 0.016,
+    "closing_lock_sd": 0.006,
+    "alternation_ratio_sd": 0.015
+  },
+  "Persian": {
+    "positional_share": 0.077,
+    "closing_lock": 0.922,
+    "alternation_ratio": 0.983,
+    "n": 1761,
+    "samples": 10,
+    "positional_share_sd": 0.02,
+    "closing_lock_sd": 0.006,
+    "alternation_ratio_sd": 0.018
+  },
+  "Russian": {
+    "positional_share": 0.122,
+    "closing_lock": 0.711,
+    "alternation_ratio": 0.997,
+    "n": 1442,
+    "samples": 10,
+    "positional_share_sd": 0.009,
+    "closing_lock_sd": 0.006,
+    "alternation_ratio_sd": 0.01
+  },
+  "Spanish": {
+    "positional_share": 0.206,
+    "closing_lock": 0.636,
+    "alternation_ratio": 0.982,
+    "n": 1307,
+    "samples": 10,
+    "positional_share_sd": 0.017,
+    "closing_lock_sd": 0.006,
+    "alternation_ratio_sd": 0.022
+  },
+  "Sumerian(Cuneiform)": {
+    "positional_share": 0.23,
+    "closing_lock": 0.75,
+    "alternation_ratio": 0.922,
+    "n": 1794,
+    "samples": 10,
+    "positional_share_sd": 0.025,
+    "closing_lock_sd": 0.009,
+    "alternation_ratio_sd": 0.02
+  },
+  "Tamil": {
+    "positional_share": 0.345,
+    "closing_lock": 0.718,
+    "alternation_ratio": 0.942,
+    "n": 1492,
+    "samples": 10,
+    "positional_share_sd": 0.023,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.013
+  },
+  "Turkish": {
+    "positional_share": 0.147,
+    "closing_lock": 0.817,
+    "alternation_ratio": 1.0,
+    "n": 1693,
+    "samples": 10,
+    "positional_share_sd": 0.022,
+    "closing_lock_sd": 0.003,
+    "alternation_ratio_sd": 0.0
+  },
+  "Urdu": {
+    "positional_share": 0.134,
+    "closing_lock": 0.897,
+    "alternation_ratio": 0.995,
+    "n": 1752,
+    "samples": 10,
+    "positional_share_sd": 0.012,
+    "closing_lock_sd": 0.004,
+    "alternation_ratio_sd": 0.01
+  }
+}

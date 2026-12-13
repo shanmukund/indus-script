@@ -22,3 +22,8 @@ Stem = all signs before the closing sign (full) or only the 2 or 1 signs just be
 
 Caveat (independent check): the `full` stem mode is degenerate. The corpus has no duplicate texts, so any full stem seen twice must carry two different endings; the alternation count there equals its maximum by construction. Use `k2` and `k1` only. Surviving pairs after Bonferroni correction (20,000-shuffle check): k2 400/621, 90/679; k1 140/590.
 Supporting statistic: uncertainty of the closing sign given the sign before it is 1.60 bits in the real texts vs 2.65 bits when closing signs are shuffled (4.63 bits with no context).
+
+## Step 2c: known writing systems as controls
+`data/controls/` holds the other 24 word lists from the same PLOS ONE S2 archive (CC BY 4.0, unmodified).
+Run: copy the Indus CSV into `data/controls/` too, then `python3 scripts/step2c_controls.py data/controls results/step2c`.
+Each control is sampled to match the Indus length distribution (2 to 13 signs). Caveat: controls are single words; Indus rows are whole texts. No non-linguistic sign system is included yet.
