@@ -1,0 +1,62 @@
+TAMIL-BRAHMI (TAMILI) SCRIPT: RESOURCES
+Prices are as shown on each page when checked, Dec 15, 2026.
+
+1. FREE ALPHABET CHARTS
+- Adinatha Tamil-Brahmi manual (PDF), the best full chart. Pages 18-20 put every modern Tamil letter above its Tamil-Brahmi form, following Mahadevan's chart: https://virtualvinodh.com/pdfs/Adinatha_Tamil_Brahmi_Manual.pdf
+- Unicode Brahmi chart (PDF), the official letter set, including the Old Tamil letters ழ ற ன ள: https://www.unicode.org/charts/PDF/U11000.pdf
+- Tamil Virtual Academy, an explanation in Tamil with a small chart: https://www.tamilvu.org/ta/tdb-titles-cont-inscription-html-kharoshthi-280366
+- TypeTamilOnline chart, every letter matched to its modern Tamil letter: https://typetamilonline.com/tamil-brahmi/
+- Hela Nomad interactive chart, with sound and stroke order (can look wrong in Safari): https://helanomad.com/indic-script-explorer/learn/tamil-brahmi/
+- History of Tamil script board, each letter century by century from the 3rd century BCE to the 19th century CE: https://commons.wikimedia.org/wiki/File:History_of_Tamil_script.jpg
+- Tamil Brahmi letter chart, vowels and consonants: https://commons.wikimedia.org/wiki/File:Tamil_Brahmi.png
+- Brahmi to modern Tamil comparison: https://commons.wikimedia.org/wiki/File:Tamil_brahmi.png
+- Ashokan Brahmi chart (1928), the parent script, public domain: https://commons.wikimedia.org/wiki/File:Ashokan_alphabet.jpg
+- Wikipedia, Tamil-Brahmi: https://en.wikipedia.org/wiki/Tamil-Brahmi
+
+2. FONTS AND TYPING
+- Noto Sans Brahmi, free from Google and confirmed to include the Old Tamil letters: https://fonts.google.com/noto/specimen/Noto+Sans+Brahmi
+  Direct download: https://github.com/google/fonts/raw/main/ofl/notosansbrahmi/NotoSansBrahmi-Regular.ttf
+- Adinatha Tamil Brahmi font, free and made for Tamil-Brahmi: https://virtualvinodh.com/projects/adinatha
+  Mac install with Homebrew: https://formulae.brew.sh/cask/font-adinatha-tamil-brahmi
+- TypeTamilOnline converter, free, turns Tamil or English letters into Tamil-Brahmi: https://typetamilonline.com/tamil-brahmi/
+- Lexilogos online keyboard, free: https://www.lexilogos.com/keyboard/brahmi_tamil.htm
+- Aksharamukha script converter, free: https://www.aksharamukha.com/
+- Language Observatory Tamizhi editor, free, but some vowels come out wrong: https://www.asia-oss.net/LanguageObservatory/tools/tamizhi.htm
+- Thamizhi iPhone app, free with a paid Pro version (Pro price not shown): https://apps.apple.com/ca/app/thamizhi/id6760212154
+
+3. BOOKS AND DATABASES
+- Iravatham Mahadevan, Early Tamil Epigraphy, the main reference.
+  Revised 2nd edition, Vol. I:
+  - Amazon, GBP 134.76: https://www.amazon.com/Early-Tamil-Epigraphy-Tamil-Brahmi-Inscriptions/dp/9381744149
+  - Publisher CICT, Rs. 4,500, item 57 on its price list, with 50% off all CICT books: https://cict.in/cict2023/wp-content/uploads/2026/02/Price_List_of_Publications_of_CICT__Last_updated_26.02.2026.pdf
+  - Heritager, Rs. 4,000, out of stock: https://heritager.in/product/early-tamil-epigraphy-from-the-earliest-times-to-the-sixth-century-c-e-volume-1-tamil-brahmi-inscriptions/
+  2003 Harvard edition:
+  - Amazon.in, Rs. 11,343: https://www.amazon.in/s?k=Early+Tamil+Epigraphy+Mahadevan
+  - Sold out at Kinokuniya: https://usa.kinokuniya.com/products/9780674012271
+  - Sold out at Harvard: https://www.hup.harvard.edu/books/9780674012271
+- K. Rajan, Early Writing System: A Journey from Graffiti to Brahmi (2015):
+  - Mary Martin, $62.50, in stock: http://www.marymartin.com/web/viewbooks?bookId=397139
+  - Reader's End, $162: https://readersend.com/product/early-writing-system-a-journey-from-graffiti-to-brahmi
+- S. Velmurugan, தமிழி எழுத்து வரலாறு, Rs. 150, a practice book for reading the inscriptions. Order from Kambar Pathippagam, Puducherry, 99943 62455: https://www.dinamani.com/nool-aragam/2026/Oct/19/history-of-tamil-writing-tamil-brahmi-inscription-practice
+- Sendhee Nadaraasan, தொல்தமிழ் எழுத்துக்கள் ஓர் அறிமுகம், Rs. 50, a beginner's introduction: https://www.noolulagam.com/books/10067
+- Tamil Brahmi Search, a free inscription database with Mahadevan's readings and translations: https://brahmi.mvbhaskar.com/
+
+4. THE ORIGINAL INSCRIPTIONS
+- TN Archaeology, Keeladi page (56 inscribed potsherds, including the name Aathan): https://www.tnarch.gov.in/keeladi
+- TN Archaeology, Tamil-Brahmi inscriptions (about 93 inscriptions at 31 sites, with photos): http://www.tnarch.gov.in/epigraphy/inscriptions-thamizhi-tamil-brahmi-script
+- 2019 Keeladi report, full PDF on a third-party site (no official download found): https://www.vinavu.com/wp-content/uploads/2019/09/Keeladi-Book-English-18-09-2019.pdf
+- ASI Keezhadi report announcement (the page timed out, so no download link confirmed): https://culture.gov.in/latest-news/asi-publishes-keezhadi-excavation-report-line-scientific-protocols
+- Inscription photos on Wikimedia, including Mangulam and Jambai: https://commons.wikimedia.org/wiki/Category:Tamil_Brahmi_script
+
+5. SEEING THEM IN PERSON
+- Keezhadi open-air museum, near Madurai, opened Feb 2026: https://www.newindianexpress.com/states/tamil-nadu/2026/Feb/13/cm-stalin-inaugurates-open-museum-in-keeladi
+  Entry: foreign adult Rs. 50, Indian adult Rs. 20.
+  Hours: 10 AM-5 PM weekdays, until 6 PM weekends, closed Tuesdays.
+  Source: https://www.dinamalar.com/news/tamil-nadu-district-news-sivagangai/fees-fixed-for-visiting-keezhadi-open-air-museum/4151016
+- DakshinaChitra, Chennai: displays the Mangulam inscription and the script history board.
+- Government Museum Chennai, archaeology section (holds inscriptions, but its page doesn't say Tamil-Brahmi specifically): https://govtmuseumchennai.org/museum-section/archaeology
+
+6. THINGS TO OWN
+- Poompuhar Keeladi panel and keychain, Rs. 1,615, in stock. It shows the marks scratched on Keeladi pottery, not the alphabet: https://poompuhar.com/products/metal-keeladi-kiralgal-panel-and-keychain-combo?store=poompuhar
+- No Tamil-Brahmi poster or printed chart for sale was found. The Adinatha manual or the script history board can be printed instead.
+- Not checked (pages didn't open): Poompuhar fridge magnet set, https://poompuhar.co.in/product/keeladi-kiralgal-fridge-magnet-keychain-combo, and an Etsy "Brahmi" name necklace.
