@@ -1,0 +1,22 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+178,1292,1,000-368-645,000-368-692,000-368-692,high,last sign drawn as outlined double-line X = 692
+178,1296,1,740-585-17-240-2-303-32-904,740-585-17-240-2-300-32-904,740-585-17-240-2-303-32-904,medium,"chevron sign: 3 lines upper limb, 5 evenly spaced lower lines = 303; B 300 has only 2/4"
+178,1300,1,740-405-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-318-220-415-803,740-407-590-690-436-255-920-318-220-415-803,medium,"sign 2: plain left arm, middle prong and right arm bending back up-left; pixel match to 407 not 405/408"
+178,1301,1,740-405-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-318-220-415-803,740-407-590-690-436-255-920-318-220-415-803,medium,"sign 2: plain left arm, middle prong and right arm bending back up-left; pixel match to 407 not 405/408"
+178,1302,1,740-405-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-318-220-415-803,740-407-590-690-436-255-920-318-220-415-803,medium,"sign 2: plain left arm, middle prong and right arm bending back up-left; pixel match to 407 not 405/408"
+178,1303,1,740-405-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-318-220-415-803,740-407-590-690-436-255-920-318-220-415-803,medium,"sign 2: plain left arm, middle prong and right arm bending back up-left; pixel match to 407 not 405/408"
+178,1304,1,740-405-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-318-220-415-803,740-407-590-690-436-255-920-318-220-415-803,medium,"sign 2: plain left arm, middle prong and right arm bending back up-left; pixel match to 407 not 405/408"
+178,1305,1,740-405-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-318-220-415-803,740-407-590-690-436-255-920-318-220-415-803,medium,"sign 2: plain left arm, middle prong and right arm bending back up-left; pixel match to 407 not 405/408"
+179,1306,1,740-405-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-318-220-415-803,740-407-590-690-436-255-920-318-220-415-803,medium,"sign 2: plain left arm, middle prong and right arm bending back up-left; pixel match to 407 not 405/408"
+180,1321,2,400-156-435-255,400-156-436-255,400-156-435-255,high,"Z-sign top hook to right, foot to left = 435"
+182,1340,1,33,33,33,medium,3 vertical strokes visible; row cut off at bottom of view; type TAB:I as line 2
+187,1374,1,700-33,700-34,700-33,high,3 strokes after V by pixel count (1377 line 2 has 4)
+187,1374,2,700-33,700-34,700-33,high,3 strokes after V by pixel count (1377 line 2 has 4)
+187,1375,1,700-33,700-34,700-33,high,3 strokes after V by pixel count
+187,1377,3,400-156-435-255,400-156-436-255,400-156-435-255,high,same Z glyph as 1321 = 435
+188,1385,1,154-3,156-3,154-3,high,no diagonal arm braces = 154 (156 has them); 3 strokes
+189,1396,1,930-633-920,930-632-920,930-632-920,high,box has 3 ticks top and bottom = 632
+189,1397,1,930-633,930-632,930-632,high,box has 3 ticks top and bottom = 632
+190,1399,1,000-220-2-595-633-354-850,000-220-2-595-632-354-850,000-220-2-595-632-354-850,high,box has 3 ticks top and bottom = 632
+191,1418,1,000-617-633-000,000-617-632-000,000-617-632-000,high,box 3 ticks = 632; double 3x5 grid = 617
+191,1422,1,407-4-740-443-388-140,408-4-740-443-388-140,407-4-740-443-388-140,medium,first sign identical glyph to 1300 sign 2 = 407

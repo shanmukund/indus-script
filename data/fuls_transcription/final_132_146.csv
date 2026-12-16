@@ -1,0 +1,210 @@
+book_page,site,region,id,line,cisi,type,dir,cpl,symbol,cult,signs_final,changed,confidence,note
+132,Harappa,Inter-Riverine,825,1,H-1691,SEAL:S,L/R,Y,None,None,892-590,N,high,
+132,Harappa,Inter-Riverine,826,1,H-2156,TAB:I,-,N,None,None,000,N,high,
+132,Harappa,Inter-Riverine,826,2,H-2156,TAB:I,-,?,None,None,240,N,high,
+132,Harappa,Inter-Riverine,827,1,H-2145,TAB:I,-,Y,None,None,700-34,N,high,
+132,Harappa,Inter-Riverine,827,2,H-2145,TAB:I,-,Y,None,None,74-220-415,N,high,
+132,Harappa,Inter-Riverine,829,1,H-2211,TAB:I,R/L,Y,Bult,None,700-32,N,high,
+132,Harappa,Inter-Riverine,829,2,H-2211,TAB:I,R/L,Y,Bult,None,700-840-32-741,N,high,
+132,Harappa,Inter-Riverine,830,1,H-2104,TAB:I,L/R,Y,None,None,740-797-688,N,high,
+132,Harappa,Inter-Riverine,830,2,H-2104,TAB:I,R/L,Y,None,None,400-137,N,high,
+132,Harappa,Inter-Riverine,831,1,H-1880,TAB:B,R/L,Y,None,None,34-700,N,high,
+132,Harappa,Inter-Riverine,831,2,H-1880,TAB:B,R/L,Y,None,None,520-36,N,medium,"6 strokes, two closely spaced"
+132,Harappa,Inter-Riverine,832,1,H-2229,TAB:I,R/L,Y,None,None,861-3,N,high,
+132,Harappa,Inter-Riverine,832,2,H-2229,TAB:I,R/L,Y,None,None,700-34,N,high,
+132,Harappa,Inter-Riverine,832,3,H-2229,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+133,Harappa,Inter-Riverine,833,1,H-2159,TAB:I,-,N,None,None,000-484-000,Y,high,383->484 narrow chevron
+133,Harappa,Inter-Riverine,833,2,H-2159,TAB:I,-,N,None,None,400-33-000,N,medium,3 strokes beside eroded block
+133,Harappa,Inter-Riverine,834,1,H-2185,TAB:I,R/L,Y,None,None,700-32,N,high,
+133,Harappa,Inter-Riverine,834,2,H-2185,TAB:I,R/L,Y,None,None,400-158-690,N,high,
+133,Harappa,Inter-Riverine,835,1,H-2112,TAB:I,R/L,?,None,None,740-32-3-904,N,high,
+133,Harappa,Inter-Riverine,835,2,H-2112,TAB:I,-,?,None,None,690,N,high,
+133,Harappa,Inter-Riverine,836,1,H-2107,TAB:I,R/L,?,None,None,690-681,N,high,
+133,Harappa,Inter-Riverine,836,2,H-2107,TAB:I,R/L,?,None,None,520-72-255,N,high,
+133,Harappa,Inter-Riverine,837,1,H-2124,TAB:I,-,N,None,None,62-000,N,high,
+133,Harappa,Inter-Riverine,837,2,H-2124,TAB:I,-,N,None,None,000,N,high,
+133,Harappa,Inter-Riverine,838,1,H-2190,TAB:I,R/L,Y,None,None,90-740-327,N,high,
+133,Harappa,Inter-Riverine,838,2,H-2190,TAB:I,R/L,Y,None,None,861-3,N,high,
+133,Harappa,Inter-Riverine,839,1,H-2072,TAB:I,-,N,None,None,000,N,high,
+133,Harappa,Inter-Riverine,839,2,H-2072,TAB:I,R/L,?,None,None,400-740-32,N,high,
+134,Harappa,Inter-Riverine,840,1,H-2123,TAB:I,L/R,Y,None,None,740-255-61,N,high,
+134,Harappa,Inter-Riverine,840,2,H-2123,TAB:I,R/L,Y,None,None,861-3,N,high,
+134,Harappa,Inter-Riverine,841,1,H-2146,TAB:I,R/L,Y,None,None,520-220-415,N,high,
+134,Harappa,Inter-Riverine,841,2,H-2146,TAB:I,R/L,Y,None,None,700-32,N,high,
+134,Harappa,Inter-Riverine,842,1,H-2026,TAB:B,R/L,Y,Mult,None,90-740-176-741-347,N,high,
+134,Harappa,Inter-Riverine,843,1,H-2109,TAB:I,R/L,Y,None,None,690-32-25,N,high,
+134,Harappa,Inter-Riverine,843,2,H-2109,TAB:I,R/L,Y,None,None,400-740-681,N,high,
+134,Harappa,Inter-Riverine,844,1,H-2221,TAB:I,R/L,Y,None,None,700-34,N,high,
+134,Harappa,Inter-Riverine,844,2,H-2221,TAB:I,R/L,Y,None,None,861-3,N,high,
+134,Harappa,Inter-Riverine,844,3,H-2221,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+134,Harappa,Inter-Riverine,845,1,H-2222,TAB:I,R/L,Y,None,None,861-3,N,high,
+134,Harappa,Inter-Riverine,845,2,H-2222,TAB:I,R/L,Y,None,None,700-34,N,high,
+134,Harappa,Inter-Riverine,845,3,H-2222,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+134,Harappa,Inter-Riverine,846,1,H-2223,TAB:I,R/L,Y,None,None,861-3,N,high,
+135,Harappa,Inter-Riverine,846,2,H-2223,TAB:I,R/L,Y,None,None,700-34,N,high,
+135,Harappa,Inter-Riverine,846,3,H-2223,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+135,Harappa,Inter-Riverine,847,1,H-2236,TAB:I,R/L,Y,None,None,861-3,N,high,
+135,Harappa,Inter-Riverine,847,2,H-2236,TAB:I,R/L,Y,None,None,700-34,N,high,
+135,Harappa,Inter-Riverine,847,3,H-2236,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+135,Harappa,Inter-Riverine,848,1,H-2149,TAB:I,R/L,Y,None,None,520-220-415,N,high,
+135,Harappa,Inter-Riverine,848,2,H-2149,TAB:I,R/L,Y,None,None,590-32-645-3,N,high,
+135,Harappa,Inter-Riverine,849,1,H-2163,TAB:I,-,N,None,None,000,N,high,
+135,Harappa,Inter-Riverine,849,2,H-2163,TAB:I,-,?,None,None,740,N,high,
+135,Harappa,Inter-Riverine,850,1,H-2230,TAB:I,R/L,Y,None,None,700-34,N,high,
+135,Harappa,Inter-Riverine,850,2,H-2230,TAB:I,R/L,Y,None,None,861-3,N,high,
+135,Harappa,Inter-Riverine,850,3,H-2230,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+135,Harappa,Inter-Riverine,851,1,H-2220,TAB:I,R/L,Y,None,None,861-3,N,high,
+135,Harappa,Inter-Riverine,851,2,H-2220,TAB:I,R/L,Y,None,None,700-34,N,high,
+136,Harappa,Inter-Riverine,851,3,H-2220,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+136,Harappa,Inter-Riverine,852,1,H-2226,TAB:I,R/L,Y,None,None,700-34,N,high,
+136,Harappa,Inter-Riverine,852,2,H-2226,TAB:I,R/L,Y,None,None,861-3,N,high,
+136,Harappa,Inter-Riverine,852,3,H-2226,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+136,Harappa,Inter-Riverine,853,1,H-2227,TAB:I,R/L,Y,None,None,700-34,N,high,
+136,Harappa,Inter-Riverine,853,2,H-2227,TAB:I,R/L,Y,None,None,861-3,N,high,
+136,Harappa,Inter-Riverine,853,3,H-2227,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+136,Harappa,Inter-Riverine,854,1,H-2225,TAB:I,R/L,Y,None,None,861-3,N,high,
+136,Harappa,Inter-Riverine,854,2,H-2225,TAB:I,R/L,Y,None,None,700-34,N,high,
+136,Harappa,Inter-Riverine,854,3,H-2225,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+136,Harappa,Inter-Riverine,855,1,H-2228,TAB:I,R/L,Y,None,None,700-34,N,high,
+136,Harappa,Inter-Riverine,855,2,H-2228,TAB:I,R/L,Y,None,None,861-3,N,high,
+136,Harappa,Inter-Riverine,855,3,H-2228,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+136,Harappa,Inter-Riverine,856,1,H-2219,TAB:I,R/L,Y,None,None,861-3,N,high,
+137,Harappa,Inter-Riverine,856,2,H-2219,TAB:I,R/L,Y,None,None,700-34,N,high,
+137,Harappa,Inter-Riverine,856,3,H-2219,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+137,Harappa,Inter-Riverine,857,1,H-2224,TAB:I,R/L,Y,None,None,861-3,N,high,
+137,Harappa,Inter-Riverine,857,2,H-2224,TAB:I,R/L,Y,None,None,700-34,N,high,
+137,Harappa,Inter-Riverine,857,3,H-2224,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+137,Harappa,Inter-Riverine,858,1,H-2218,TAB:I,R/L,Y,None,None,861-3,N,high,
+137,Harappa,Inter-Riverine,858,2,H-2218,TAB:I,R/L,Y,None,None,700-34,N,high,
+137,Harappa,Inter-Riverine,858,3,H-2218,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+137,Harappa,Inter-Riverine,859,1,H-2231,TAB:I,R/L,Y,None,None,861-3,N,high,
+137,Harappa,Inter-Riverine,859,2,H-2231,TAB:I,R/L,Y,None,None,700-34,N,high,
+137,Harappa,Inter-Riverine,859,3,H-2231,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+137,Harappa,Inter-Riverine,860,1,H-2232,TAB:I,R/L,Y,None,None,861-3,N,high,
+137,Harappa,Inter-Riverine,860,2,H-2232,TAB:I,R/L,Y,None,None,700-34,N,high,
+137,Harappa,Inter-Riverine,860,3,H-2232,,R/L,,None,,154-3,Y,high,151->154 marks on head
+138,Harappa,Inter-Riverine,861,1,H-2234,TAB:I,R/L,Y,None,None,861-3,N,high,
+138,Harappa,Inter-Riverine,861,2,H-2234,TAB:I,R/L,Y,None,None,700-34,N,high,
+138,Harappa,Inter-Riverine,861,3,H-2234,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+138,Harappa,Inter-Riverine,862,1,H-2070,TAB:I,R/L,Y,None,None,700-34,N,high,
+138,Harappa,Inter-Riverine,862,2,H-2070,TAB:I,R/L,Y,None,None,400-740-817-276,N,high,
+138,Harappa,Inter-Riverine,863,1,H-1896,TAB:B,R/L,Y,None,None,700-33,N,high,
+138,Harappa,Inter-Riverine,863,2,H-1896,TAB:B,R/L,Y,None,None,400-892-829,N,high,
+138,Harappa,Inter-Riverine,864,1,H-1925,TAB:B,-,Y,None,None,33-700,N,high,
+138,Harappa,Inter-Riverine,864,2,H-1925,TAB:B,-,Y,None,None,516-775,Y,high,702->775 jar with looped tips
+138,Harappa,Inter-Riverine,865,1,H-2152,TAB:I,-,?,None,None,110,N,high,
+138,Harappa,Inter-Riverine,865,2,H-2152,TAB:I,R/L,?,None,None,220-415,N,high,
+138,Harappa,Inter-Riverine,866,1,H-2133,TAB:I,-,Y,None,None,700-34,N,high,
+138,Harappa,Inter-Riverine,866,2,H-2133,TAB:I,-,Y,None,None,31-480-388-32,Y,high,384->388 crossed-top leaf
+138,Harappa,Inter-Riverine,867,1,H-1812,TAB:B,R/L,Y,None,None,400-525-530-33-705-240,N,high,
+139,Harappa,Inter-Riverine,867,2,H-1812,TAB:B,R/L,Y,None,None,700-33-711-335-575-413,Y,high,578->575 no inner cells
+139,Harappa,Inter-Riverine,868,1,H-1802,TAB:B,R/L,?,None,None,740-390-590,N,high,
+139,Harappa,Inter-Riverine,868,2,H-1802,TAB:B,R/L,?,None,None,33-605,N,high,
+139,Harappa,Inter-Riverine,869,1,H-1995,TAB:B,R/L,Y,None,None,700-33,N,high,
+139,Harappa,Inter-Riverine,869,2,H-1995,TAB:B,R/L,Y,None,None,400-151-142,N,high,
+139,Harappa,Inter-Riverine,870,1,H-2235,TAB:I,R/L,Y,None,None,700-34,N,high,
+139,Harappa,Inter-Riverine,870,2,H-2235,TAB:I,R/L,Y,None,None,861-3,N,high,
+139,Harappa,Inter-Riverine,870,3,H-2235,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+139,Harappa,Inter-Riverine,871,1,H-2206,TAB:I,R/L,Y,Fish,None,700-34,N,high,
+139,Harappa,Inter-Riverine,871,2,H-2206,TAB:I,R/L,Y,Fish,None,740-32-25,N,high,
+139,Harappa,Inter-Riverine,872,1,H-2067,TAB:I,-,?,None,None,154,Y,high,151->154 marks on head
+139,Harappa,Inter-Riverine,872,2,H-2067,TAB:I,R/L,?,None,None,704-590,Y,high,759->704 (759 not a sign)
+139,Harappa,Inter-Riverine,873,1,H-2144,TAB:I,-,?,None,None,520,N,high,
+139,Harappa,Inter-Riverine,873,2,H-2144,TAB:I,-,N,None,None,90-000,N,high,
+140,Harappa,Inter-Riverine,874,1,H-2245,TAB:I,-,?,Bult,None,413,N,high,
+140,Harappa,Inter-Riverine,874,2,H-2245,TAB:I,R/L,?,Bult,None,400-740,N,high,
+140,Harappa,Inter-Riverine,875,1,H-1857,TAB:B,-,?,None,None,700,N,high,
+140,Harappa,Inter-Riverine,875,2,H-1857,TAB:B,-,?,None,None,90,N,high,
+140,Harappa,Inter-Riverine,876,1,H-1879,TAB:B,R/L,Y,None,None,34-700,N,high,
+140,Harappa,Inter-Riverine,876,2,H-1879,TAB:B,R/L,Y,None,None,520-36,N,medium,"6 strokes, two closely spaced"
+140,Harappa,Inter-Riverine,877,1,-,TAB:I,R/L,N,None,None,000-690,N,high,
+140,Harappa,Inter-Riverine,877,2,-,TAB:I,R/L,N,None,None,740-32-000,N,high,
+140,Harappa,Inter-Riverine,878,1,H-2233,TAB:I,R/L,Y,None,None,700-34,N,high,
+140,Harappa,Inter-Riverine,878,2,H-2233,TAB:I,R/L,Y,None,None,861-3,N,high,
+140,Harappa,Inter-Riverine,878,3,H-2233,TAB:I,R/L,Y,None,None,154-3,Y,high,151->154 marks on head
+140,Harappa,Inter-Riverine,879,1,H-1833,TAB:B,NR,Y,None,None,34,N,high,
+140,Harappa,Inter-Riverine,879,2,H-1833,TAB:B,R/L,N,None,None,400-000-000,N,high,
+140,Harappa,Inter-Riverine,880,1,H-2028,TAB:B,R/L,Y,Mult,None,90-740-176-741-347,N,high,
+141,Harappa,Inter-Riverine,881,1,H-2114,TAB:I,-,?,None,None,690,N,high,
+141,Harappa,Inter-Riverine,881,2,H-2114,TAB:I,R/L,N,None,None,740-32-000,N,high,
+141,Harappa,Inter-Riverine,882,1,H-2029,TAB:B,R/L,Y,Mult,None,90-740-176-741-347,N,high,
+141,Harappa,Inter-Riverine,883,1,H-2046,TAB:I,R/L,?,Bult,None,400-90,N,high,
+141,Harappa,Inter-Riverine,884,1,H-2027,TAB:B,R/L,Y,Mult,None,90-740-176-741-347,N,high,
+141,Harappa,Inter-Riverine,885,1,H-1711,SEAL:R,R/L,Y,None,None,740-840-13-742-31-370,N,high,
+141,Harappa,Inter-Riverine,886,1,H-2030,TAB:B,R/L,Y,Mult,None,90-740-176-741-347,N,high,
+141,Harappa,Inter-Riverine,887,1,H-2085,TAB:I,R/L,N,None,None,000-000-139,N,medium,139 box on left leg
+141,Harappa,Inter-Riverine,887,2,H-2085,TAB:I,L/R,Y,None,None,413-892-824,N,high,
+141,Harappa,Inter-Riverine,888,1,H-2161,TAB:I,R/L,N,None,None,700-000,N,high,
+141,Harappa,Inter-Riverine,888,2,H-2161,TAB:I,R/L,?,None,None,400-740,N,high,
+141,Harappa,Inter-Riverine,889,1,H-2177,TAB:I,-,?,Bult,None,820,N,high,
+141,Harappa,Inter-Riverine,890,1,H-1829,TAB:B,R/L,Y,None,None,154-176,Y,high,151->154
+141,Harappa,Inter-Riverine,890,2,H-1829,TAB:B,R/L,Y,None,None,700-34,N,high,
+142,Harappa,Inter-Riverine,891,1,H-2195,TAB:I,R/L,N,None,None,90-740-000,N,high,
+142,Harappa,Inter-Riverine,891,2,H-2195,TAB:I,R/L,N,None,None,000-220,N,high,
+142,Harappa,Inter-Riverine,892,1,H-2119,TAB:I,R/L,Y,None,None,861-3,N,high,
+142,Harappa,Inter-Riverine,892,2,H-2119,TAB:I,R/L,Y,None,None,740-416,N,high,
+142,Harappa,Inter-Riverine,893,1,H-2118,TAB:I,-,?,None,None,700,N,high,
+142,Harappa,Inter-Riverine,893,2,H-2118,TAB:I,-,N,None,None,000-000,N,high,
+142,Harappa,Inter-Riverine,894,1,H-2135,TAB:I,R/L,Y,None,None,740-920-318-700-692,N,high,
+142,Harappa,Inter-Riverine,895,1,H-1828,TAB:B,R/L,Y,None,None,154-176,Y,high,151->154
+142,Harappa,Inter-Riverine,895,2,H-1828,TAB:B,R/L,Y,None,None,700-34,N,high,
+142,Harappa,Inter-Riverine,896,1,H-2122,TAB:I,-,?,None,None,861,N,high,
+142,Harappa,Inter-Riverine,896,2,H-2122,TAB:I,-,N,None,None,000-61,N,high,
+142,Harappa,Inter-Riverine,897,1,H-2089,TAB:I,R/L,Y,None,None,400-740-892-617,N,high,
+142,Harappa,Inter-Riverine,897,2,H-2089,TAB:I,R/L,Y,None,None,869-60-820,N,high,
+143,Harappa,Inter-Riverine,898,1,H-2548,POT:T:g,-,Y,None,None,453-405-856,N,medium,405 Y with small branch rendered as tick
+143,Harappa,Inter-Riverine,898,2,H-2548,POT:T:g,-,Y,None,None,850-700,N,high,
+143,Harappa,Inter-Riverine,899,1,H-2549,POT:T:g,-,Y,None,None,850-825-646-604,N,high,
+143,Harappa,Inter-Riverine,900,1,H-2243,TAB:I,R/L,N,None,None,400-740-000,N,high,
+143,Harappa,Inter-Riverine,900,2,H-2243,TAB:I,R/L,N,None,None,000-741,N,high,
+143,Harappa,Inter-Riverine,901,1,H-1870,TAB:B,R/L,Y,None,None,700-34,N,high,
+143,Harappa,Inter-Riverine,901,2,H-1870,TAB:B,R/L,Y,None,None,158-221,N,high,
+143,Harappa,Inter-Riverine,902,1,H-2020,TAB:B,R/L,Y,Gavi,None,90-740-240-235,N,high,
+143,Harappa,Inter-Riverine,902,2,H-2020,TAB:B,R/L,Y,Gavi,None,690-590-32-220,N,high,
+143,Harappa,Inter-Riverine,903,1,H-2093,TAB:I,R/L,N,None,None,000-700-000,N,high,
+143,Harappa,Inter-Riverine,903,2,H-2093,TAB:I,R/L,?,None,None,820-740,N,high,
+143,Harappa,Inter-Riverine,904,1,H-2019,TAB:B,R/L,Y,Gavi,None,90-740-240-235,N,high,
+143,Harappa,Inter-Riverine,904,2,H-2019,TAB:B,R/L,Y,Gavi,None,690-590-32-220,N,high,
+143,Harappa,Inter-Riverine,905,1,H-2136,TAB:I,R/L,Y,None,None,400-740-717,N,high,
+144,Harappa,Inter-Riverine,906,1,H-2083,TAB:I,L/R,N,None,None,000-824,N,high,
+144,Harappa,Inter-Riverine,906,2,H-2083,TAB:I,L/R,N,None,None,740-390-000,N,high,
+144,Harappa,Inter-Riverine,907,1,H-1959,TAB:B,R/L,Y,-,-,712-840-400-740-440,Y,high,762->712 jar with wheel inside
+144,Harappa,Inter-Riverine,908,1,H-2082,TAB:I,-,?,None,None,824,N,high,
+144,Harappa,Inter-Riverine,908,2,H-2082,TAB:I,R/L,N,None,None,400-740-000,N,high,
+144,Harappa,Inter-Riverine,909,1,H-2092,TAB:I,R/L,?,None,None,400-740,N,high,
+144,Harappa,Inter-Riverine,909,2,H-2092,TAB:I,-,?,None,None,820,N,high,
+144,Harappa,Inter-Riverine,910,1,H-2176,TAB:I,-,?,Fish,None,740,N,high,
+144,Harappa,Inter-Riverine,911,1,H-2045,TAB:I,R/L,N,Bult,None,20-31,N,high,
+144,Harappa,Inter-Riverine,912,1,H-1970,TAB:B,NR,Y,Mult,None,820,N,high,
+144,Harappa,Inter-Riverine,913,1,H-1992,TAB:B,R/L,Y,Bull1,None,520-220-415,N,high,
+144,Harappa,Inter-Riverine,913,2,H-1992,TAB:B,R/L,Y,Bull1,None,520-220-415,N,high,
+144,Harappa,Inter-Riverine,914,1,H-2116,TAB:I,-,N,None,None,000,N,high,
+144,Harappa,Inter-Riverine,914,2,H-2116,TAB:I,-,N,None,None,861-000,N,high,
+145,Harappa,Inter-Riverine,915,1,H-1968,TAB:B,NR,?,Scene,None,135,Y,medium,134->135 short hatched arms
+145,Harappa,Inter-Riverine,915,2,H-1968,TAB:B,-,?,Scene,None,920-318-233,N,high,
+145,Harappa,Inter-Riverine,916,1,H-1811,TAB:B,R/L,Y,None,None,400-525-530-33-705-240,N,high,
+145,Harappa,Inter-Riverine,916,2,H-1811,TAB:B,R/L,Y,None,None,700-33-711-335-575-413,Y,high,578->575 no inner cells
+145,Harappa,Inter-Riverine,917,1,H-1933,TAB:B,R/L,Y,Gavi,None,700-33,N,high,
+145,Harappa,Inter-Riverine,917,2,H-1933,TAB:B,R/L,Y,Gavi,None,400-520-400-352,Y,high,826->352 comb on oval
+145,Harappa,Inter-Riverine,918,1,H-2158,TAB:I,R/L,N,None,None,60-530-000,N,high,
+145,Harappa,Inter-Riverine,918,2,H-2158,TAB:I,R/L,N,None,None,740-900-000,N,high,
+145,Harappa,Inter-Riverine,919,1,H-2044,TAB:I,R/L,?,Bult,None,154-31,Y,high,151->154
+145,Harappa,Inter-Riverine,920,1,H-1678,SEAL:S,R/L,Y,Bull1:W,SAN,520-233-240-220-32,N,high,
+145,Harappa,Inter-Riverine,921,1,H-1929,TAB:B,R/L,Y,Bull2,Te,700-33,N,high,
+145,Harappa,Inter-Riverine,921,2,H-1929,TAB:B,R/L,Y,Bull2,Te,400-740-61-140,N,high,
+145,Harappa,Inter-Riverine,922,1,H-1902,TAB:B,R/L,Y,None,None,700-32,N,high,
+145,Harappa,Inter-Riverine,922,2,H-1902,TAB:B,R/L,Y,None,None,158-3-494,Y,medium,492->494 curved horn two bands base slants
+146,Harappa,Inter-Riverine,923,1,H-1945,TAB:B,R/L,Y,Fish,None,400-740-388-717-705,Y,high,384->388 crossed-top leaf
+146,Harappa,Inter-Riverine,923,2,H-1945,TAB:B,R/L,Y,Fish,None,32-700,N,high,
+146,Harappa,Inter-Riverine,925,1,H-1838,TAB:B,R/L,N,None,None,000-415-176-000,N,high,
+146,Harappa,Inter-Riverine,925,2,H-1838,TAB:B,R/L,N,None,None,220-000-000-000,N,high,
+146,Harappa,Inter-Riverine,926,1,H-1728,POT:T:s,L/R,?,None,None,740-690,N,high,
+146,Harappa,Inter-Riverine,927,1,H-1941,TAB:B,R/L,Y,Bult,None,700-32,N,high,
+146,Harappa,Inter-Riverine,927,2,H-1941,TAB:B,R/L,Y,Bult,None,400-236-220,N,high,
+146,Harappa,Inter-Riverine,928,1,H-1837,TAB:B,R/L,N,None,None,220-000-700,N,high,
+146,Harappa,Inter-Riverine,928,2,H-1837,TAB:B,R/L,N,None,None,000-415-176-792-102,Y,high,832-832->792 pair of dotted ovals
+146,Harappa,Inter-Riverine,929,1,H-1679,SEAL:S,R/L,Y,Bull1:W,SAN,740-400-142-61,N,high,
+146,Harappa,Inter-Riverine,930,1,H-1883,TAB:B,R/L,Y,None,None,700-33,N,high,
+146,Harappa,Inter-Riverine,930,2,H-1883,TAB:B,L/R,Y,None,None,740-790-32,N,high,
+146,Harappa,Inter-Riverine,931,1,H-1727,POT:T:s,R/L,?,None,None,746-140,N,high,
+146,Harappa,Inter-Riverine,932,1,H-1710,SEAL:R,R/L,Y,None,None,90-326-700-920-125-55-920-140,Y,low,113->125 human with bow; extra short tick above 55 unclear

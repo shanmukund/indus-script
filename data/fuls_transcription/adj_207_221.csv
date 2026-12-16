@@ -1,0 +1,10 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+209,1649,1,407-5-741-500-560,408-5-741-500-561,407-5-741-500-560,medium,first sign fork hooks right as in 407; last sign lens narrow and centred on the cross as in 560
+209,1653,1,400-156-435-255,400-154-435-255,400-156-435-255,high,diagonals run from top bar to the lenses: 156 not 154
+210,1664,1,000-700-33-711,000-700-32-711,000-700-33-711,high,three full-height strokes
+211,1667,2,740-803-741-32-716,740-803-741-33-716,740-803-741-31-32-716,medium,three full-height strokes set as 1 then 2 with a clear gap; 32 undercounts
+213,1685,2,400-232-235,400-232-236,400-232-235,high,ticks flank the fish with inner stroke (232); chevron fish has no ticks (235)
+215,1700,2,317-740-335-740-176-2-920-491,317-740-335-740-176-2-920-492,317-740-335-740-176-2-920-491,high,"last sign straight left edge, curved right edge: 491"
+218,1719,2,526-554-2-820,950-554-2-820,526-554-2-820,high,"stem rises on the right, ladder box on left with tail down: 526 not mirror 950"
+221,1754,1,740-407-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-320-220-415-803,740-407-590-690-436-255-920-318-220-415-803,high,"fork hooks right (407); straight posts, bar, two inner strokes below (318)"
+221,1755,1,740-407-590-690-436-255-920-318-220-415-803,740-408-590-690-436-255-920-320-220-415-803,740-407-590-690-436-255-920-318-220-415-803,high,same text as 1754: 407 and 318

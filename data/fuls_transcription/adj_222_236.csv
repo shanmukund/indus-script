@@ -1,0 +1,5 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+223,1771,1,400-226,400-234,400-226,high,"fish head plain, no crossbar (cf. 1770 above with bar = 234); corner ticks as in 226"
+225,1786,1,700-32-890-645-368-817,700-33-900-645-368-817,700-33-900-645-368-817,medium,"three evenly spaced full strokes; arc stands free of third stroke, so 33 + 900 not 32 + D-shaped 890"
+228,1810,1,700-32,700-32,700-32,high,"row cut at bottom but top half shows two strokes, identical to 1806 line 1 (700-32)"
+233,1841,1,000-34,000-33,000-34,high,four full-height strokes beside hatched block; hatching has no solid edge so first stroke is real

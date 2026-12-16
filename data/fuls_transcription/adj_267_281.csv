@@ -1,0 +1,20 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+275,1968,1,215-1-480-306-813-33-60-413-346-706,215-1-480-293-813-33-60-413-346-706,215-1-480-306-813-33-60-413-346-706,medium,sign 4 has 3 top lines and 5 bottom strokes; 293 has only 4; best fit 306
+276,1971,1,740-390-590-220-3-60-840-416,740-390-590-220-2-60-840-416,740-390-590-220-3-60-840-416,high,three full strokes before 60 (pixel count)
+276,1973,1,000-550-551-920-000-632,000-552-920-000-632,000-552-920-000-632,high,bowtie halves have hooked arm tips and narrow internal gap = single sign 552
+277,1980,1,463,460,463,high,three triangles on base line with no stems; 463 in low-res list (not in HR chart)
+279,1987,2,740-760-550-551,740-760-552,740-760-552,high,"hooked arm tips and narrow gap as in 552, same as 1973"
+279,1989,1,520-33-705-233-240-460-492-2-000,520-33-705-233-240-460-491-2-000,520-33-705-233-240-460-491-2-000,high,"left side slanted, right side curved, crossbar slopes down to right = 491"
+280,1993,1,32-832-32-2-415,32-832-32-1-415,32-832-32-2-415,high,two short strokes; the third is the first tine of the 5-tine comb 415
+280,1998,1,390-4-492,390-4-491,390-4-491,high,same orientation as 491 (crossbar slopes down to right)
+280,1999,1,154-142-60-820,156-142-60-820,156-142-60-820,high,diagonals from top center to ovals = 156
+280,2000,1,740-840-13,740-840-13,740-840-13,high,signs agree; dispute was type field only
+281,2014,1,154-3,156-3,156-3,high,diagonals from top center to ovals = 156
+281,2016,1,411-440-236-220-741-633,411-440-236-220-741-634,411-440-236-220-741-634,high,"thin frame, 4 ticks top and 4 bottom = 634"
+278,5250,1,36,33-33,36,medium,"six evenly spaced strokes; narrowest gap is mid-pair, so no 3+3 split"
+267,5274,1,460-350-2-296-000,460-350-2-290-000,460-350-2-296-000,medium,3 top lines and 4 bottom legs; 290 has 2 top lines and 3 legs
+267,5281,1,892-890-417-2-56-91,892-890-417-2-55-55-91,892-890-417-2-56-91,medium,gap between 4x3 blocks matches 56 internal gap ratio (1.43 vs 1.47); wider than inter-sign gap
+268,5290,1,31-31,33,32-31,medium,"three long strokes: close pair then single after a wider gap; 31-31 undercounts, 33 is evenly spaced"
+268,5299,1,34-999-34,33-999-33,34-999-34,high,four strokes in each group (pixel count)
+276,5455,1,390-19-820,390-16-13-820,390-16-13-820,medium,"thin 3-over-3 strokes plus thicker 2-over-1 strokes interleaved = 16 and 13, not 19"
+273,5504,1,839-000,820-000,839-000,medium,oval with X and no vertical = 839 (low-res list); 820 has vertical

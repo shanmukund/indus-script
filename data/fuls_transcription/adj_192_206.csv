@@ -1,0 +1,16 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+192,1433,1,368-000-221,368-000-31-220-31,368-000-31-220-31,medium,straight full-height bars flank plain fish (no curved enclosure as in 221); B
+193,1445,1,520-33-705-2-172-32,520-33-705-2-173-32,520-33-705-2-172-32,high,frame-top sign with two hanging ovals and slanted bar is 172
+196,1484,1,294-350-595-820-2-820,295-350-595-820-2-820,294-350-595-820-2-820,high,"pointed apex, three thin lines matches 294"
+196,1490,1,111-833-528,111-831-528,111-833-528,high,four strokes inside oval = 833
+199,1530,1,740-269-511-60-690,740-267-512-60-690,740-269-511-60-690,high,bird in parentheses with loop head and hatched body = 269; 3-row ladder with stems both ends = 511
+201,1552,2,740-892-590-893-1-615,740-892-590-892-892-1-615,740-892-590-892-892-1-615,medium,"two separate full-size D-diagonal glyphs with normal glyph spacing, not joined 893"
+201,1554,1,407-000-000-705-832-904-845-235-2-717-747,405-000-000-705-832-904-845-235-2-717-747,407-000-000-705-832-904-845-235-2-717-747,high,"right arm bends into hook, prongs parallel = 407"
+201,1557,1,1-306-354-125-812-33,1-297-354-125-812-33,1-304-354-125-812-33,medium,"cap with two strips, left stub at bend, five near-vertical legs = 304 (neither 306 nor 297)"
+201,1558,1,154-388-717-000,156-388-717-000,154-388-717-000,high,no diagonal arms from centre to corners = 154
+202,1569,1,407-61-740-806,405-61-740-806,405-61-740-806,high,right arm continues up-right with prongs = 405
+202,1572,1,407-61-231-235-000,405-61-231-235-000,407-61-231-235-000,high,"right arm hooked, prongs parallel = 407"
+202,1574,1,407-845-140-740-233-240-798-365-263,405-845-140-740-233-240-798-365-264,407-845-140-740-233-240-798-365-263,high,first sign hooked = 407; last bird with beak head and wing = 263
+205,1609,3,000-833,000-831,000-833,high,four strokes inside oval = 833
+206,1619,1,526-550-60-820,527-550-60-820,526-550-60-820,high,"right stem up, left stem down, five horizontals = 526"
+206,1623,1,740-794,740-240,740-794,high,"arms and legs diverge from oval sides, no crossing tail = 794"

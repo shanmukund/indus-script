@@ -1,0 +1,12 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+237,2504,1,000-000-000-000-2-000,000-000-000-2-000,000-000-000-000-2-000,high,"4 hatched blocks of 18px each before the 2 strokes, by pixel profile"
+238,3926,1,407-4-2-285,405-4-2-286,405-4-2-286,medium,Y with plain left arm and tines on right arm = 405; comb tilted right = 286
+238,3927,1,742-440-556,742-442-556,742-440-556,high,left leg about half the right leg = 440
+239,3934,1,34-34,37,36-32,low,"8 full strokes; gaps 5,5,6,4,4,7,5 px; 7px gap splits 6+2; no 8-stroke sign in chart"
+240,3946,1,000-293,000-297,000-298,medium,"wide cap, three upper strokes, middle elbow splits into two legs = 298"
+241,3960,1,400-740-407-590-235-806,400-740-405-590-235-806,400-740-405-590-235-806,high,Y with plain left arm and tines on right arm = 405
+242,3974,2,176-515-515,176-519,176-519,high,two detached arrowheads over strokes = 519
+249,4096,1,140-000-999-407-90,140-000-999-405-90,140-000-999-405-90,high,Y with plain left arm and tines on right arm = 405
+250,4110,1,000-291-740,000-295-740,000-291-740,medium,two inner legs both detached from the outline = 291
+250,4113,1,408-70-32,408-515-32,408-70-32,high,shaft rises above the arms = 70
+250,4114,1,407-70-000,405-515-000,405-70-000,medium,Y with tines on right arm = 405; shaft rises above the arms = 70

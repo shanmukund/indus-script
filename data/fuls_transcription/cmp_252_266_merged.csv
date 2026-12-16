@@ -1,0 +1,190 @@
+book_page,site,region,id,line,cisi,type,dir,cpl,symbol,cult,signs,status,differs,signs_B,uncertain_A,uncertain_B
+258,Kalibangan,Inter-Riverine,1408,1,K-46,SEAL,-,N,-,-,000-220-000,agreed,,000-220-000,,
+257,Hissam-dheri,Upper Indus,1872,1,Hd-3,POT:T:g,-,?,None,None,1-480,agreed,,1-480,1:1/part of 480,1:001/part of 480
+257,Hissam-dheri,Upper Indus,1873,1,Hd-4,POT:T:g,-,Y,None,None,1-480,agreed,,1-480,1:1/part of 480,1:001/part of 480
+257,Hulas,Eastern Headwaters,1874,1,Hls-1,TAG:P,R/L,Y,None,None,740-407-590,agreed,,740-407-590,2:407/408,2:407/408
+258,Jhukar,Lower Indus,1875,1,Jk-2,SEAL:S,R/L,Y,Bull1:J,SAN,740-803-233-2-817,agreed,,740-803-233-2-817,,
+258,Kalibangan,Inter-Riverine,1876,1,K-63,SEAL:R,R/L,Y,None,None,400-740-776-495,agreed,,400-740-776-495,,4:495/494
+259,Kalibangan,Inter-Riverine,1877,1,K-1,SEAL:S,R/L,Y,Bull1:W,SAN,31-504-632-32,agreed,,31-504-632-32,,
+259,Kalibangan,Inter-Riverine,1878,1,K-2,SEAL:S,R/L,N,Bull1:W,RBF,740-585-17-2-000,agreed,,740-585-17-2-000,4:2/part of eroded sign,4:002/part of 742
+259,Kalibangan,Inter-Riverine,1879,1,K-4,SEAL:S,R/L,Y,Bull1:W,SAF,36-267-140-2-741-60-920,disputed,signs,37-267-140-2-741-60-920,2:267/269;3:140/158;4:2/part of 741,2:267/269;3:140/153;7:920/921
+259,Kalibangan,Inter-Riverine,1880,1,K-5,SEAL:S,R/L,Y,Bull1:W,SAN,520-233-240-803-741-125,agreed,,520-233-240-803-741-125,,3:240/220
+259,Kalibangan,Inter-Riverine,1881,1,K-6,SEAL:S,BUS,Y,Bull1:II,RAN,368-861-820-551,agreed,,368-861-820-551,,
+259,Kalibangan,Inter-Riverine,1881,2,K-6,SEAL:S,BUS,Y,Bull1:II,RAN,622-740-717,agreed,,622-740-717,,
+259,Kalibangan,Inter-Riverine,1882,1,K-7,SEAL:S,R/L,Y,Bull1:W,SAF,740-100-176-838-1-220-455-530-741,disputed,signs,740-100-176-838-1-220-455-550-741,7:530/554,2:100/106
+259,Kalibangan,Inter-Riverine,1883,1,K-8,SEAL:S,R/L,N,Bull1:W,SAF,000-000-220-3,agreed,,000-000-220-3,1:000/one eroded sign,
+259,Kalibangan,Inter-Riverine,1884,1,K-9,SEAL:S,R/L,Y,Bull1:W,SAF,70-740-220-3-900,disputed,signs,515-740-220-3-900,,
+259,Kalibangan,Inter-Riverine,1885,1,K-10,SEAL:S,R/L,Y,Bull1:I,RAN,740-690-435-255-2-368-861-590-32-368,agreed,,740-690-435-255-2-368-861-590-32-368,,3:435/436;4:255/264
+259,Kalibangan,Inter-Riverine,1886,1,K-11,SEAL:S,R/L,Y,Bull1:S,RAF,740-717-415-836-900,agreed,,740-717-415-836-900,,
+259,Kalibangan,Inter-Riverine,1887,1,K-12,SEAL:S,R/L,N,Bull1:I,RAN,000-3-2-820,agreed,,000-3-2-820,,
+259,Kalibangan,Inter-Riverine,1888,1,K-13,SEAL:S,R/L,Y,Bull1:J,RAF,740-585-17-741-630,agreed,,740-585-17-741-630,,
+260,Kalibangan,Inter-Riverine,1889,1,K-14,SEAL:S,R/L,N,Bull1:S,RBF,000-220-741-703-632,agreed,,000-220-741-703-632,,4:703/745
+260,Kalibangan,Inter-Riverine,1889,2,K-14,SEAL:S,R/L,N,Bull1:S,RBF,000-31-3,agreed,,000-31-3,,2:031/001
+260,Kalibangan,Inter-Riverine,1890,1,K-15,SEAL:S,R/L,Y,Bull1:II,RBF,400-740-543-350-895-785-220-335,agreed,,400-740-543-350-895-785-220-335,,3:543/544;6:785/784
+260,Kalibangan,Inter-Riverine,1890,2,K-15,SEAL:S,R/L,Y,Bull1:II,RBF,871-947,agreed,,871-947,,2:947/compound of separate signs
+260,Kalibangan,Inter-Riverine,1891,1,K-16,SEAL:S,R/L,Y,Bull1:X,HAF,60-820,agreed,,60-820,,
+260,Kalibangan,Inter-Riverine,1891,2,K-16,SEAL:S,R/L,Y,Bull1:X,HAF,90-740-240,agreed,,90-740-240,1:090/099,
+260,Kalibangan,Inter-Riverine,1892,1,K-17,SEAL:S,R/L,Y,Bull1:I,RBN,740-531,agreed,,740-531,,
+260,Kalibangan,Inter-Riverine,1893,1,K-18,SEAL:S,-,Y,Bull1:X,RAF,307-762-2-460-140,agreed,,307-762-2-460-140,4:460/479;5:140/158,4:460/461;5:140/158
+260,Kalibangan,Inter-Riverine,1894,1,K-19,SEAL:S,R/L,Y,Bull1:W,SAN,405-5,agreed,,405-5,1:405/406,1:405/407
+260,Kalibangan,Inter-Riverine,1895,1,K-20,SEAL:S,R/L,Y,Bull1:J,-,151-216,agreed,,151-216,,
+260,Kalibangan,Inter-Riverine,1896,1,K-22,SEAL:S,R/L,Y,Bull1:I,RAF,866-151-36,agreed,,866-151-36,1:866/862,1:866/863
+260,Kalibangan,Inter-Riverine,1897,1,K-23,SEAL:S,R/L,Y,Bull1:I,RAN,740-441-2-820-33,agreed,,740-441-2-820-33,2:441/440-440,2:441/440-440
+260,Kalibangan,Inter-Riverine,1898,1,K-24,SEAL:S,R/L,Y,Bull1,R,740-760-93-2-252-575,agreed,,740-760-93-2-252-575,,5:252/253
+260,Kalibangan,Inter-Riverine,1899,1,K-25,SEAL:S,R/L,Y,Bull1,-,520-231-2-220-65-132-82,agreed,,520-231-2-220-65-132-82,,6:132/130
+261,Kalibangan,Inter-Riverine,1900,1,K-26,SEAL:S,NR,Y,Bull1:X,Pot,387,agreed,,387,,
+261,Kalibangan,Inter-Riverine,1901,1,K-27,SEAL:S,R/L,Y,Bull2,None,2-817,agreed,,2-817,,
+261,Kalibangan,Inter-Riverine,1902,1,K-28,SEAL:S,R/L,Y,Gaur,None,440-411-740-335-2-285-491,disputed,signs,440-411-740-335-2-286-492,6:285/286,6:286/285;7:492/491
+261,Kalibangan,Inter-Riverine,1903,1,K-29,SEAL:S,-,N,-,Trough,000-44,agreed,,000-44,,
+261,Kalibangan,Inter-Riverine,1904,1,K-30,SEAL:S,-,Y,Gaur,Trough,55-906,agreed,,55-906,,
+261,Kalibangan,Inter-Riverine,1905,1,K-31,SEAL:S,R/L,N,-,-,740-000-350,agreed,,740-000-350,,
+261,Kalibangan,Inter-Riverine,1906,1,K-33,SEAL:S,R/L,Y,Buff,Trough,226-2-861,agreed,,226-2-861,,
+261,Kalibangan,Inter-Riverine,1907,1,K-39,SEAL:S,R/L,Y,Rhin,Flag,590-405,disputed,signs,590-390,2:405/390,
+261,Kalibangan,Inter-Riverine,1908,1,K-40,SEAL:S,R/L,Y,Elep,None,760-31-2-861-790-790-440-717,agreed,,760-31-2-861-790-790-440-717,5:790-790/791,5:790/791 (with next);6:790/791 (with previous)
+261,Kalibangan,Inter-Riverine,1909,1,K-43,SEAL:S,R/L,N,Comp,None,740-760-000-742-000-742,agreed,,740-760-000-742-000-742,,
+261,Kalibangan,Inter-Riverine,1910,1,K-44,SEAL:S,R/L,N,-,-,740-337-176-2-000-000,agreed,,740-337-176-2-000-000,,2:337/336
+261,Kalibangan,Inter-Riverine,1911,1,K-45,SEAL:S,-,Y,-,-,391-741-440-279,disputed,signs,391-741-442-279,,
+261,Kalibangan,Inter-Riverine,1912,1,K-49,SEAL:S,R/L,Y,T-A-T,None,151-17-3,agreed,,151-17-3,,
+261,Kalibangan,Inter-Riverine,1913,1,K-50,SEAL:S,L/R,Y,Comp,None,405-4,disputed,signs,390-4,1:405/390,
+262,Kalibangan,Inter-Riverine,1914,1,K-51,SEAL:S,R/L,Y,None,None,250-255,agreed,,250-255,,1:250/251;2:255/264
+262,Kalibangan,Inter-Riverine,1915,1,K-52,SEAL:S,-,N,None,None,16-000,agreed,,16-000,,
+262,Kalibangan,Inter-Riverine,1915,2,K-52,SEAL:S,-,N,None,None,000-828,agreed,,000-828,,
+262,Kalibangan,Inter-Riverine,1916,1,K-53,SEAL:S,NR,Y,None,None,462,agreed,,462,,
+262,Kalibangan,Inter-Riverine,1917,1,K-54,SEAL:S,L/R,N,None,None,000-2-870,agreed,,000-2-870,,
+262,Kalibangan,Inter-Riverine,1918,1,K-55,SEAL,R/L,N,-,-,90-740-4-000,agreed,,90-740-4-000,1:090/099,
+262,Kalibangan,Inter-Riverine,1919,1,K-56,Oth,L/R,Y,Bull1:I,SAN,740-165-60-550,agreed,,740-165-60-550,,
+262,Kalibangan,Inter-Riverine,1920,1,K-59,SEAL:R,R/L,Y,None,None,15-13-31-892,disputed,signs,14-1-13-31-892,1:15/14;2:13/3,1:014/012;2:001/part of 013 or 014
+262,Kalibangan,Inter-Riverine,1921,1,K-60,SEAL:R,-,Y,None,None,390-143-33,agreed,,390-143-33,1:390/405,
+262,Kalibangan,Inter-Riverine,1922,1,K-61,SEAL:R,L/R,Y,None,None,740-690,agreed,,740-690,,
+262,Kalibangan,Inter-Riverine,1923,1,K-62,SEAL:R,R/L,Y,None,None,740-176-233-803,agreed,,740-176-233-803,,
+262,Kalibangan,Inter-Riverine,1924,1,K-65,SEAL:CY,T/B,Y,Scene,None,405-3,disputed,signs,390-3,1:405/390,
+262,Kalibangan,Inter-Riverine,1925,1,K-67,SEAL:S,NR,Y,Bull3,Pipal,384,agreed,,384,,
+262,Kalibangan,Inter-Riverine,1926,1,K-68,TAB:B,R/L,Y,Bull1,RAN,400-740-263,agreed,,400-740-263,,
+263,Kalibangan,Inter-Riverine,1926,2,K-68,TAB:B,R/L,Y,Bull1,RAN,700-32,agreed,,700-32,,
+263,Kalibangan,Inter-Riverine,1927,1,K-69,TAG,R/L,Y,Bull1,-,892-890-417-2-56-91,agreed,,892-890-417-2-56-91,5:056/055-055,
+263,Kalibangan,Inter-Riverine,1928,1,K-70,TAG,R/L,Y,Bull1,-,892-890-417-2-56-91,agreed,,892-890-417-2-56-91,5:056/055-055,
+263,Kalibangan,Inter-Riverine,1929,1,K-71,TAG,R/L,Y,None,None,892-890-417-2-56-91,agreed,,892-890-417-2-56-91,5:056/055-055,
+263,Kalibangan,Inter-Riverine,1930,1,K-72,TAG,R/L,Y,Bull1,-,892-890-417-2-56-91,agreed,,892-890-417-2-56-91,5:056/055-055,
+263,Kalibangan,Inter-Riverine,1931,1,K-73,TAG,R/L,Y,Bull1,-,892-890-417-2-56-91,agreed,,892-890-417-2-56-91,5:056/055-055,
+263,Kalibangan,Inter-Riverine,1932,1,K-74,TAG,R/L,Y,Bull1,-,892-890-417-2-56-91,agreed,,892-890-417-2-56-91,5:056/055-055,
+263,Kalibangan,Inter-Riverine,1933,1,K-75,TAG,R/L,Y,Bull1,-,892-890-417-2-56-91,agreed,,892-890-417-2-56-91,5:056/055-055,
+263,Kalibangan,Inter-Riverine,1934,1,K-77,TAB:B,L/R,N,None,None,400-740-000,agreed,,400-740-000,,
+263,Kalibangan,Inter-Riverine,1934,2,K-77,TAB:B,-,?,None,None,33,agreed,,33,,
+263,Kalibangan,Inter-Riverine,1935,1,K-78,TAB:B,R/L,Y,Gavi,None,740-817-405-2-820,disputed,signs,740-817-390-2-820,3:405/390,
+263,Kalibangan,Inter-Riverine,1936,1,K-80,TAG:L,R/L,N,Bull1,SAN,154-31-60-368-207-000,disputed,signs,151-31-60-368-206-000,1:154/156;5:207/206,5:206/207
+263,Kalibangan,Inter-Riverine,1937,1,K-81,TAG:L,R/L,N,-,-,740-100-000-717-32-000,agreed,,740-100-000-717-32-000,,2:100/106
+263,Kalibangan,Inter-Riverine,1938,1,K-82,TAG:L,R/L,Y,Bull1,-,390-3-2-861,agreed,,390-3-2-861,,
+264,Kalibangan,Inter-Riverine,1939,1,K-84,TAG,R/L,N,-,-,400-630-000,agreed,,400-630-000,,
+264,Kalibangan,Inter-Riverine,1940,1,K-85,TAG:L,R/L,Y,Elep,None,520-33-2-861,agreed,,520-33-2-861,,
+264,Kalibangan,Inter-Riverine,1941,1,K-86,TAG:L,-,N,Bull,RBN,000,agreed,,000,,
+264,Kalibangan,Inter-Riverine,1941,2,K-86,TAG:L,-,N,Bull,RBN,000,agreed,,000,,
+264,Kalibangan,Inter-Riverine,1941,3,K-86,TAG:L,-,N,Bull,RBN,000,agreed,,000,,
+264,Kalibangan,Inter-Riverine,1941,4,K-86,TAG:L,R/L,N,Bull,RBN,000-000-000-000-550,agreed,,000-000-000-000-550,,
+264,Kalibangan,Inter-Riverine,1942,1,K-87,TAG:L,R/L,N,Mult,-,740-000-000-2-861,agreed,,740-000-000-2-861,,
+264,Kalibangan,Inter-Riverine,1942,2,K-87,TAG:L,R/L,N,Mult,-,740-000,agreed,,740-000,,
+264,Kalibangan,Inter-Riverine,1943,1,K-88,TAG:L,R/L,N,Bull1,?,000-000-000-000,agreed,,000-000-000-000,,
+264,Kalibangan,Inter-Riverine,1943,2,K-88,TAG:L,R/L,N,Bull1,?,740-000-000-000,agreed,,740-000-000-000,,
+264,Kalibangan,Inter-Riverine,1943,3,K-88,TAG:L,R/L,N,Bull1,?,740-000-460-2-861,agreed,,740-000-460-2-861,,3:460/461
+264,Kalibangan,Inter-Riverine,1943,4,K-88,TAG:L,R/L,N,Bull1,?,000-000,agreed,,000-000,,
+264,Kalibangan,Inter-Riverine,1944,1,K-89,TAG:L,R/L,N,Bull1,SAN,000-491-000-000-000,disputed,signs,000-492-000-000-000,,2:492/491
+264,Kalibangan,Inter-Riverine,1944,2,K-89,TAG:L,R/L,N,Bull1,SAN,1-350-2-595-390-000,agreed,,1-350-2-595-390-000,,1:001/part of 350
+265,Kalibangan,Inter-Riverine,1944,3,K-89,TAG:L,R/L,Y,Bull1,SAN,90-740-362-2-360-832,agreed,,90-740-362-2-360-832,1:090/099,
+265,Kalibangan,Inter-Riverine,1944,4,K-89,TAG:L,R/L,N,Bull1,SAN,000-32-705-000-2-000,agreed,,000-32-705-000-2-000,,
+265,Kalibangan,Inter-Riverine,1945,1,K-90,POT:T:g,R/L,Y,None,None,740-798-700,disputed,signs,740-801-700,,2:801/252
+265,Kalibangan,Inter-Riverine,1945,2,K-90,POT:T:g,NR,Y,None,None,32,agreed,,32,1:32/2,
+265,Kalibangan,Inter-Riverine,1946,1,K-91,POT:T:g,R/L,?,None,None,550-742,agreed,,550-742,,
+265,Kalibangan,Inter-Riverine,1947,1,K-93,POT:T:g,R/L,?,None,None,235-68-550,agreed,,235-68-550,,
+265,Kalibangan,Inter-Riverine,1948,1,K-94,POT:T:g,R/L,Y,None,None,411-5,agreed,,411-5,,
+265,Kalibangan,Inter-Riverine,1949,1,K-95,POT:T:g,-,N,None,None,000-227-32-000,disputed,signs,000-220-32-000,,2:220/227
+265,Kalibangan,Inter-Riverine,1950,1,K-96,POT:T:g,R/L,N,None,None,33-220-520-32-000,agreed,,33-220-520-32-000,,
+265,Kalibangan,Inter-Riverine,1951,1,K-97,POT:T:g,R/L,Y,None,None,405-3,agreed,,405-3,1:405/406,1:405/407
+265,Kalibangan,Inter-Riverine,1952,1,K-98,POT:T:g,R/L,?,None,None,400-740-411-590,agreed,,400-740-411-590,,
+265,Kalibangan,Inter-Riverine,1953,1,K-99,POT:T:g,R/L,N,None,None,400-740-000,agreed,,400-740-000,,
+265,Kalibangan,Inter-Riverine,1954,1,K-100,POT:T:g,R/L,?,None,None,740-176-220,agreed,,740-176-220,,
+265,Kalibangan,Inter-Riverine,1955,1,K-101,POT:T:g,R/L,N,None,None,740-000,agreed,,740-000,,
+266,Kalibangan,Inter-Riverine,1956,1,K-102,POT:T:g,-,N,None,None,000-175-000,agreed,,000-175-000,,
+266,Kalibangan,Inter-Riverine,1957,1,K-104,POT:T:g,R/L,Y,None,None,740-180,agreed,,740-180,,
+266,Kalibangan,Inter-Riverine,1958,1,K-105,POT:T:g,-,?,None,None,740,agreed,,740,,
+266,Kalibangan,Inter-Riverine,1959,1,K-106,POT:T:g,R/L,N,None,None,740-000,agreed,,740-000,,
+266,Kalibangan,Inter-Riverine,1960,1,K-107,POT:T:g,-,?,None,None,892,agreed,,892,,
+266,Kalibangan,Inter-Riverine,1961,1,K-108,POT:T:g,R/L,N,None,None,740-354-000,agreed,,740-354-000,,
+266,Kalibangan,Inter-Riverine,1962,1,K-109,POT:T:g,-,N,None,None,877-000-000,agreed,,877-000-000,,
+266,Kalibangan,Inter-Riverine,1963,1,K-115,POT:T:g,-,N,None,None,515-000-000,agreed,,515-000-000,1:515/070,
+266,Kalibangan,Inter-Riverine,1964,1,K-120,POT:T:p,R/L,Y,None,None,390-832-3,agreed,,390-832-3,,
+266,Kalibangan,Inter-Riverine,1965,1,K-121,ROD,T/B,N,None,None,909-000,disputed,signs,900-000,1:909/900|single arch not in chart,"1:900/909 (single arch, not in chart)"
+266,Kalibangan,Inter-Riverine,1965,2,K-121,ROD,T/B,N,None,None,90-740-240-32-000,agreed,,90-740-240-32-000,1:090/099,3:240/220
+266,Kalibangan,Inter-Riverine,1966,1,K-122,IMPL,T/B,Y,None,None,220-628-817,agreed,,220-628-817,,
+266,Kalibangan,Inter-Riverine,1966,2,K-122,IMPL,NR,Y,None,None,5,agreed,,5,,
+266,Kalibangan,Inter-Riverine,1967,1,K-32,SEAL:S,R/L,Y,Zebu,None,520-231,agreed,,520-231,,
+252,Harappa,Inter-Riverine,4136,1,H-1504,MISC,-,?,-,-,37,agreed,,37,,
+252,Harappa,Inter-Riverine,4137,1,H-1505,MISC,NR,Y,-,-,33,agreed,,33,,
+252,Harappa,Inter-Riverine,4138,1,H-1511,TAB:I,R/L,Y,None,None,413-530,disputed,signs,413-550,,1:413/411
+252,Harappa,Inter-Riverine,4139,1,H-1512,TAB:I,R/L,Y,None,None,740-554,agreed,,740-554,,
+252,Harappa,Inter-Riverine,4140,1,H-1514,MISC,NR,Y,None,None,892,agreed,,892,,
+252,Harappa,Inter-Riverine,4141,1,H-1515,MISC,NR,Y,X,-,390,agreed,,390,,
+252,Harappa,Inter-Riverine,4142,1,H-1518,IMPL,R/L,?,-,-,930-632,agreed,,930-632,,2:632/633
+252,Harappa,Inter-Riverine,4143,1,H-1520,IMPL,R/L,Y,None,None,645-3-900,agreed,,645-3-900,,
+252,Harappa,Inter-Riverine,4144,1,H-1501,MISC,T/B,Y,-,-,3-904,agreed,,3-904,,
+252,Harappa,Inter-Riverine,4145,1,H-1503,MISC,R/L,N,-,-,645-000,agreed,,645-000,,
+252,Harappa,Inter-Riverine,4146,1,H-2397,POT:T:g,-,?,-,None,717,agreed,,717,,
+252,Harappa,Inter-Riverine,4147,1,H-2403,POT:T:g,-,?,-,None,740,agreed,,740,,
+252,Harappa,Inter-Riverine,4152,1,H-2589,MISC,R/L,N,None,None,000-165-832-000,agreed,,000-165-832-000,,
+252,Harappa,Inter-Riverine,4409,1,-,TAB:B,NR,Y,Anth,None,742,agreed,,742,,
+253,Harappa,Inter-Riverine,4409,2,-,TAB:B,NR,Y,Anth,None,742,agreed,,742,,
+253,3.26 Harappa,Inter-Riverine,4409,3,-,TAB:B,NR,Y,Anth,None,742,single,only B,,,
+253,Harappa,Inter-Riverine,4431,1,H-1288,TAB:I,L/R,N,None,None,400-000,agreed,,400-000,,
+253,Harappa,Inter-Riverine,4432,1,H-1171,TAB:I,R/L,N,Bult,None,400-000,agreed,,400-000,,
+253,Harappa,Inter-Riverine,4435,1,H-422,SEAL:S,-,N,Bull1,S??,615-000-000,agreed,,615-000-000,,
+253,Harappa,Inter-Riverine,4437,1,H-1136,TAB:B,R/L,?,-,None,416,agreed,,416,,
+253,Harappa,Inter-Riverine,4437,2,H-1136,TAB:B,R/L,?,-,None,740-000,agreed,,740-000,,
+253,Harappa,Inter-Riverine,4438,1,H-1509,TAB:B,R/L,N,-,-,000-590,agreed,,000-590,,
+253,Harappa,Inter-Riverine,4480,1,H-1553,POT:T:g,NR,Y,None,None,32-999-32,agreed,,32-999-32,1:32/2;3:32/2,1:032/002;3:032/002
+253,Harappa,Inter-Riverine,4524,1,H-1118,TAB:I,-,N,-,-,000-105,agreed,,000-105,2:105/107,
+253,Harappa,Inter-Riverine,4530,1,H-1285,TAB:I,L/R,?,-,-,520-400,agreed,,520-400,,
+253,Harappa,Inter-Riverine,4575,1,H-1292,TAB:I,R/L,N,-,-,740-000-390-520,agreed,,740-000-390-520,,
+253,Harappa,Inter-Riverine,4577,1,H-1259,TAB:I,-,?,-,-,840-13,agreed,,840-13,,
+253,Harappa,Inter-Riverine,4580,1,H-1155,TAB:B,R/L,Y,Bull1:I,None,520-240-2-405-501,agreed,,520-240-2-405-501,4:405/390|406,4:405/407
+254,Harappa,Inter-Riverine,4597,1,H-1101,TAB:B,R/L,Y,Mult,None,400-90,agreed,,400-90,,
+254,Harappa,Inter-Riverine,4598,1,H-1011,MISC,NR,Y,None,None,892,agreed,,892,1:892/890,1:892/890 (mirrored form)
+254,Harappa,Inter-Riverine,4599,1,H-1125,TAB:I,-,N,-,-,000-32,agreed,,000-32,2:32/2,2:032/002
+254,Harappa,Inter-Riverine,4602,1,H-980,TAB:I,-,N,Bult,None,000-740,agreed,,000-740,,
+254,Harappa,Inter-Riverine,4602,2,H-980,TAB:I,-,N,Bult,None,700-000,agreed,,700-000,,1:700/740
+254,Harappa,Inter-Riverine,4629,1,H-221,TAB:B,R/L,N,None,None,000-176-000,agreed,,000-176-000,,2:176/177
+254,Harappa,Inter-Riverine,4673,1,H-1015,ROD,R/L,N,None,None,740-000,agreed,,740-000,,
+254,Harappa,Inter-Riverine,4676,1,H-1087,POT:T:s,R/L,Y,None,None,66-33,agreed,,66-33,,1:066/480
+254,Harappa,Inter-Riverine,4690,1,-,TAB:B,NR,Y,Mult,None,820,agreed,,820,,
+254,Harappa,Inter-Riverine,4727,1,-,POT:T:g,-,Y,None,None,35,agreed,,35,,
+254,Harappa,Inter-Riverine,4935,1,H-1141,TAB:B,R/L,Y,Fish,None,690-368-817,agreed,,690-368-817,,2:368/367
+254,Harappa,Inter-Riverine,4935,2,H-1141,TAB:B,R/L,Y,Fish,None,740-32-840-679,agreed,,740-32-840-679,,2:032/002
+254,Harappa,Inter-Riverine,4946,1,H-1139,TAB:B,R/L,N,Fish,None,740-000-000,agreed,,740-000-000,,
+257,Janabiyah,Persian Gulf,5232,1,-,SEAL:C,L/R,Y,Gaur,None,55-99-121-55-831-31-70,disputed,signs,55-99-121-55-831-31-71,,3:121/113;7:071/070
+254,Harappa,Inter-Riverine,5262,1,H-470,SEAL:S,-,N,Bull1:W,RAN,2-000,agreed,,2-000,,
+255,Harappa,Inter-Riverine,5389,1,H-2585,TAB:I,R/L,Y,None,None,400-740-32,agreed,,400-740-32,,3:032/002
+255,Harappa,Inter-Riverine,5396,1,-,TAB:B,R/L,Y,Mult,None,400-137,agreed,,400-137,2:137/139,2:137/139
+255,Harappa,Inter-Riverine,5397,1,-,POT:T:g,-,N,-,-,000-000-220,agreed,,000-000-220,,
+255,Harappa,Inter-Riverine,5398,1,-,POT:T:g,L/R,N,-,-,740-000-000,agreed,,740-000-000,,
+255,Harappa,Inter-Riverine,5399,1,-,POT:T:g,NR,Y,-,-,32,agreed,,32,1:32/2,1:032/002
+255,Harappa,Inter-Riverine,5407,1,H-1090,TAG,-,N,-,None,000-32-000,agreed,,000-32-000,2:32/2,2:032/002
+255,Harappa,Inter-Riverine,5408,1,H-169,SEAL:S,R/L,?,Bull1,?,850-790,agreed,,850-790,,
+255,Harappa,Inter-Riverine,5409,1,H-222,TAB:B,R/L,N,-,-,000-176,agreed,,000-176,,
+255,Harappa,Inter-Riverine,5410,1,H-1160,TAB:I,L/R,N,Gavi,None,400-740-760-000,agreed,,400-740-760-000,,
+255,Harappa,Inter-Riverine,5411,1,H-1464,POT:T:g,-,N,-,-,000-105,agreed,,000-105,2:105/090,2:105/095
+255,Harappa,Inter-Riverine,5445,1,H-1314,TAB:I,-,N,-,-,000-13,agreed,,000-13,,
+255,Harappa,Inter-Riverine,5445,2,H-1314,TAB:I,-,N,-,-,000,agreed,,000,,
+255,Harappa,Inter-Riverine,5457,1,H-1718,SEAL,R/L,N,-,-,000-240-32,agreed,,000-240-32,2:240/220,2:240/220;3:032/002
+255,Harappa,Inter-Riverine,5458,1,-,POT:T:g,-,N,None,None,000-315-851,disputed,signs,000-000-315-851,,"4:851/852 (stroke at lower left, mirrored)"
+256,Harappa,Inter-Riverine,5459,1,H-1674,SEAL:S,R/L,N,Bull1,SA?,104,agreed,,104,,
+256,Harappa,Inter-Riverine,5460,1,H-2247,TAB:I,-,N,Othr,None,740-000,agreed,,740-000,,
+256,Harappa,Inter-Riverine,5461,1,-,POT:T:g,-,Y,None,None,697-31,agreed,,697-31,1:697/700-700-700,1:697/700-700-700
+256,Harappa,Inter-Riverine,5462,1,H-775,TAB:B,R/L,Y,None,None,400-158-805-474,agreed,,400-158-805-474,3:805/806,3:805/806;4:474/473
+256,Harappa,Inter-Riverine,5470,1,H-1304,TAB:I,R/L,Y,None,None,400-740-176,agreed,,400-740-176,,
+256,Harappa,Inter-Riverine,5470,2,H-1304,TAB:I,R/L,Y,None,None,700-33,agreed,,700-33,,
+256,Harappa,Inter-Riverine,5472,1,H-1377,POT:T:g,-,?,-,-,3-31,agreed,,3-31,,
+256,Harappa,Inter-Riverine,5473,1,H-1519,MISC,R/L,N,None,None,740-32-000,agreed,,740-32-000,,2:032/002
+256,Harappa,Inter-Riverine,5474,1,H-1522,POT:T:g,NR,Y,None,None,411-411-411,agreed,,411-411-411,,
+256,Harappa,Inter-Riverine,5476,1,H-2248,TAB:I,-,N,None,None,000-66-64,agreed,,000-66-64,3:064/390,
+256,Harappa,Inter-Riverine,5478,1,H-2559,MISC,-,N,None,None,299-354-000,disputed,signs,295-354-000,1:299/290|300,1:295/291|300
+256,Harappa,Inter-Riverine,5479,1,H-2565,MISC,NR,Y,None,None,790,agreed,,790,,
+256,Harappa,Inter-Riverine,5548,1,-,POT:T:p,R/L,N,-,-,000-530,disputed,signs,000-550,,
+258,Kalba,Persian Gulf,5551,1,-,SEAL:C,NR,Y,None,None,91,agreed,,91,,
+258,Juna Khatiya,Gujarat/Kutch,5564,1,-,POT:T:g,-,N,-,-,000-32-705,agreed,,000-32-705,2:32/2,2:032/002

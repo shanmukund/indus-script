@@ -1,0 +1,22 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+259,1879,1,36-267-140-2-741-60-920,37-267-140-2-741-60-920,36-267-140-2-741-60-920,high,6 full-height strokes by pixel profile = 36
+259,1882,1,740-100-176-838-1-220-455-530-741,740-100-176-838-1-220-455-550-741,740-100-176-838-1-220-455-530-741,high,"sign 8 arms end straight, no hooks = 530"
+259,1884,1,70-740-220-3-900,515-740-220-3-900,70-740-220-3-900,high,"shaft rises above branch junction = 70, not apex 515"
+261,1902,1,440-411-740-335-2-285-491,440-411-740-335-2-286-492,440-411-740-335-2-285-491,medium,sign 6 straight upright stem = 285; sign 7 crossbar falls to right = 491
+261,1907,1,590-405,590-390,590-390,high,middle prong runs to top = 390; 405 has side twigs
+261,1911,1,391-741-440-279,391-741-442-279,391-741-442-279,high,right leg of arch is short = 442
+261,1913,1,405-4,390-4,390-4,high,"symmetric trident, central prong = 390"
+262,1920,1,15-13-31-892,14-1-13-31-892,15-13-31-892,medium,first three upper strokes share height/alignment with 2 lower = 15; last pair over 1 = 13; no 14-1 split evident
+262,1924,1,405-3,390-3,390-3,high,central prong = 390
+263,1935,1,740-817-405-2-820,740-817-390-2-820,740-817-390-2-820,high,central prong = 390
+263,1936,1,154-31-60-368-207-000,151-31-60-368-206-000,156-31-60-368-206-000,high,sign 1 has E-prongs and diagonals to corners = 156; sign 5 spikes top and bottom = 206
+264,1944,1,000-491-000-000-000,000-492-000-000-000,000-491-000-000-000,high,crossbar falls to right = 491
+265,1945,1,740-798-700,740-801-700,740-798-700,high,"oval closed at top, no crossing tail = 798"
+265,1949,1,000-227-32-000,000-220-32-000,000-227-33-000,high,"fish with two fin pairs = 227; three full-height strokes (pixel profile, two views) = 33, both readers had 32"
+266,1965,1,909-000,900-000,900-000,low,"single arch, no single-arch sign in chart; 909 is triple arch; single arc taken as 900"
+252,4138,1,413-530,413-550,413-530,high,arms end straight = 530
+253,4409,3,,742,742,high,single row: entry exists on p253 (second 4409 row there); jar with two inner ticks = 742
+257,5232,1,55-99-121-55-831-31-70,55-99-121-55-831-31-71,55-99-121-55-831-31-71,high,last sign has crossbar on shaft = 71
+255,5458,1,000-315-851,000-000-315-851,000-000-315-851,high,two hatched blocks separated by blank column in both views = 2 eroded signs
+256,5478,1,299-354-000,295-354-000,300-354-000,medium,closed band with four legs springing from inner line = 300; not free strokes (295) or nested chevrons (299)
+256,5548,1,000-530,000-550,000-530,high,arms end straight = 530
