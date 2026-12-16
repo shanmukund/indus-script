@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indus sign families</title>
+<meta name="claude:search" content="A browsable chart of Indus script signs grouped into families: each base sign with the more complex signs that contain it, labelled by what was added. Filter by kind of addition or search a sign number. Sign drawings from the Wells chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f0d);--ink:light-dark(#0b0b10,#e8efe9);--soft:light-dark(#5b6168,#9aa7a0);--line:light-dark(#e3e6e8,#24302a);--band:light-dark(#00a862,#00a862);--mist:light-dark(#eafaf2,#0f2219);--acc:light-dark(#c2410c,#fb923c);--card:light-dark(#fff,#111814)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+img.g{display:block;height:64px;width:auto;mix-blend-mode:multiply}
+:root[data-theme=dark] img.g{filter:invert(1);mix-blend-mode:screen}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) img.g{filter:invert(1);mix-blend-mode:screen}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#fff;padding:28px 0 24px}
+header h1{font-size:clamp(30px,5vw,48px);max-width:900px}
+header p{margin:12px 0 0;max-width:68ch;font-size:16px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:18px}
+.figs b{display:block;font:500 30px/1 "Space Grotesk",sans-serif}
+.figs span{font-size:14px}
+</style>
+<header><div class="wrap">
+<h1>How the Indus signs were grouped into base + mark</h1>
+<p>Each card is one base sign (left) with every sign that was judged to be that base plus something added. Green tags are small strokes, the accent-like marks in your Tamil model. Orange tags are whole added elements (an object held, a frame, a doubled shape), which look more like building a new picture. Number under each sign = how often it occurs in the corpus.</p>
+<div class="figs">
+<div><b>{{families}}</b><span>base signs with marked forms</span></div>
+<div><b>{{forms}}</b><span>marked forms</span></div>
+<div><b>{{stroke}}</b><span>small stroke marks</span></div>
+<div><b>{{compound}}</b><span>whole added elements</span></div>
+</div>
+</div></header>
+
+<style>
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar button,.bar input{font:inherit;font-size:15px;min-height:44px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar input{width:150px;font-size:16px}
+.bar button:focus-visible,.bar input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#count{color:var(--soft);font-size:14px;margin-left:auto}
+</style>
+<div class="bar"><div class="wrap">
+<button id="f-all" aria-pressed="true">All</button>
+<button id="f-stroke" aria-pressed="false">Small strokes only</button>
+<button id="f-compound" aria-pressed="false">Added elements only</button>
+<input id="q" type="search" inputmode="numeric" placeholder="Find sign no." aria-label="Find sign number">
+<span id="count"></span>
+</div></div>
+
+<style>
+main{padding:18px 0 48px}
+.fam{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.base{background:var(--mist);border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:4px;align-self:start}
+.base .no{font:500 22px/1 "Space Grotesk",sans-serif}
+.base small,.f small{color:var(--soft);font-size:13px}
+.base a{font-size:13px;color:var(--acc)}
+.forms{display:flex;flex-wrap:wrap;gap:10px}
+.f{width:118px;border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;background:var(--card);text-align:center}
+.f .no{font-weight:600;font-size:14px}
+.tag{font-size:13px;line-height:1.25;border-radius:6px;padding:2px 6px}
+.stroke .tag{background:#00a86222;color:light-dark(#00703f,#5ee0a0)}
+.compound .tag{background:#c2410c22;color:var(--acc)}
+.missing{height:64px;width:56px;border:1px dashed var(--line);border-radius:6px;display:grid;place-items:center;font-size:12px;color:var(--soft)}
+.f.hit,.base.hit{outline:3px solid var(--acc)}
+@media(max-width:600px){.fam{grid-template-columns:1fr}.base{flex-direction:row;justify-content:flex-start;gap:12px}.f{width:calc(50% - 5px)}}
+footer{color:var(--soft);font-size:14px;padding:0 0 40px}
+</style>
+<main class="wrap" id="list"></main>
+<footer class="wrap">Drawings: Bryan Wells sign chart, numbered as in Fuls, Corpus of Indus Inscriptions. Families found by overlaying line skeletons of the chart drawings, then every pair checked and labelled by eye. Numerals (signs 1-60) left out. Short strokes standing beside a sign in inscriptions are not in this chart view.</footer>
+
+<script>
+{
+const D=__DATA__, I=__IMGS__;
+const list=document.getElementById('list'), cnt=document.getElementById('count'), q=document.getElementById('q');
+let mode='all';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pic=n=>I[n]?`<img class="g" src="${I[n]}" alt="sign ${n}" loading="lazy">`:`<div class="missing">no drawing</div>`;
+function draw(){
+  const want=q.value.trim();
+  let shown=0, forms=0, first=null;
+  list.innerHTML=D.map(fm=>{
+    const fs=fm.forms.filter(f=>mode==='all'||f.k===mode);
+    if(!fs.length) return '';
+    const hitBase=want&&String(fm.b)===want, hitForm=want&&fs.some(f=>String(f.s)===want);
+    if(want&&!hitBase&&!hitForm) return '';
+    shown++; forms+=fs.length;
+    const id='b'+fm.b; if(!first) first=id;
+    return `<section class="fam" id="${id}"><div class="base${hitBase?' hit':''}"><span class="no">${fm.b}</span>${pic(fm.b)}<small>${fm.n} uses</small>${fm.parent?`<a href="#b${fm.parent}">itself from ${fm.parent}</a>`:''}</div><div class="forms">${fs.map(f=>`<div class="f ${f.k}${want&&String(f.s)===want?' hit':''}" title="${esc(f.note)}"><span class="no">${f.s}</span>${pic(f.s)}<span class="tag">${esc(f.w)}</span><small>${f.a==='N'?'free-standing':'touches base'} · ${f.n} uses</small></div>`).join('')}</div></section>`;
+  }).join('') || '<p>No family contains that sign.</p>';
+  cnt.textContent=`${shown} families · ${forms} marked forms`;
+}
+for(const [id,m] of [['f-all','all'],['f-stroke','stroke'],['f-compound','compound']]){
+  document.getElementById(id).addEventListener('click',()=>{mode=m;for(const b of document.querySelectorAll('.bar button'))b.setAttribute('aria-pressed',b.id===id);draw();});
+}
+q.addEventListener('input',draw);
+draw();
+}
+</script>
+</body>
+</html>
