@@ -1,0 +1,211 @@
+book_page,site,region,id,line,cisi,type,dir,cpl,symbol,cult,signs,status,differs,signs_B,uncertain_A,uncertain_B
+343,Mohenjo-daro,Lower Indus,2776,1,M-253,SEAL:S,R/L,Y,Gaur,Trough,526-550-803-2-368-518,disputed,signs,527-550-803-2-368-518,1:526/527;6:518/243,1:527/526
+343,Mohenjo-daro,Lower Indus,2777,1,M-254,SEAL:S,R/L,Y,Gaur,Trough,435-255-390-5,agreed,,435-255-390-5,4:005/035,1:435/436
+343,Mohenjo-daro,Lower Indus,2778,1,M-255,SEAL:S,R/L,Y,Gaur,Trough,740-879-233,disputed,signs,740-877-233,,
+343,Mohenjo-daro,Lower Indus,2779,1,M-256,SEAL:S,R/L,Y,Zebu,-,804-220-60-550,agreed,,804-220-60-550,2:220/226,
+343,Mohenjo-daro,Lower Indus,2779,2,M-256,SEAL:S,R/L,Y,Zebu,-,930,agreed,,930,,
+343,Mohenjo-daro,Lower Indus,2780,1,M-257,SEAL:S,R/L,Y,Zebu,None,600-740-60-920,agreed,,600-740-60-920,,4:920/905
+343,Mohenjo-daro,Lower Indus,2781,1,M-258,SEAL:S,R/L,Y,Zebu,None,892-706-717-2-861,agreed,,892-706-717-2-861,,
+343,Mohenjo-daro,Lower Indus,2781,2,M-258,SEAL:S,R/L,Y,Zebu,None,384-575,agreed,,384-575,,
+343,Mohenjo-daro,Lower Indus,2782,1,M-259,SEAL:S,R/L,Y,Zebu,None,520-231-2-817,agreed,,520-231-2-817,,
+343,Mohenjo-daro,Lower Indus,2783,1,M-260,SEAL:S,R/L,Y,Zebu,None,90-740-220-14-2-820,agreed,,90-740-220-14-2-820,4:014/018;5:002/none,
+343,Mohenjo-daro,Lower Indus,2784,1,M-261,SEAL:S,R/L,Y,Zebu,None,740-61-1-694,agreed,,740-61-1-694,3:001/none,2:061/062
+343,Mohenjo-daro,Lower Indus,2785,1,M-262,SEAL:S,NR,Y,Zebu,None,145,agreed,,145,,
+343,Mohenjo-daro,Lower Indus,2786,1,M-263,SEAL:S,R/L,Y,Zebu,None,90-740-400-350-31-545,agreed,,90-740-400-350-31-545,5:031/001,6:545/544
+343,Mohenjo-daro,Lower Indus,2787,1,M-264,SEAL:S,R/L,Y,Zebu,None,740-515-515,agreed,,740-515-515,2:515/519;3:515/519,2:515/519
+344,Mohenjo-daro,Lower Indus,2788,1,M-265,SEAL:S,R/L,Y,Zebu,None,90-740-35-171-61,agreed,,90-740-35-171-61,,5:061/062
+344,Mohenjo-daro,Lower Indus,2789,1,M-266,SEAL:S,R/L,Y,Buff,Trough,565-740-798-235-233-3-267-632,disputed,signs,565-740-798-235-233-3-269-632,7:267/269,7:269/267
+344,Mohenjo-daro,Lower Indus,2790,1,M-267,SEAL:S,R/L,Y,Buff,Trough,740-630-155-2-679,agreed,,740-630-155-2-679,3:155/153,3:155/154
+344,Mohenjo-daro,Lower Indus,2791,1,M-268,SEAL:S,R/L,Y,Buff,Trough,215-1-480-90-820,agreed,,215-1-480-90-820,2:001/none,
+344,Mohenjo-daro,Lower Indus,2792,1,M-269,SEAL:S,R/L,Y,Buff,None,740-615-495,agreed,,740-615-495,,
+344,Mohenjo-daro,Lower Indus,2793,1,M-272,SEAL:S,R/L,Y,Goat:6,None,2-818,agreed,,2-818,,
+344,Mohenjo-daro,Lower Indus,2794,1,M-273,SEAL:S,NR,Y,Goat:2,None,386,agreed,,386,,
+344,Mohenjo-daro,Lower Indus,2795,1,M-274,SEAL:S,R/L,Y,Rhin,Trough,740-760-264-231-742-315-32,agreed,,740-760-264-231-742-315-32,,
+344,Mohenjo-daro,Lower Indus,2796,1,M-275,SEAL:S,R/L,Y,Rhin,Trough,90-740-760-717-853,agreed,,90-740-760-717-853,,
+344,Mohenjo-daro,Lower Indus,2797,1,M-276,SEAL:S,R/L,Y,Rhin,Trough,520-33-705-176,agreed,,520-33-705-176,,
+344,Mohenjo-daro,Lower Indus,2798,1,M-277,SEAL:S,R/L,N,Rhin,Trough,740-803-220-368-000,agreed,,740-803-220-368-000,,
+344,Mohenjo-daro,Lower Indus,2799,1,M-278,SEAL:S,R/L,Y,Elep,None,621-390-4-2-817,agreed,,621-390-4-2-817,,
+344,Mohenjo-daro,Lower Indus,2800,1,M-279,SEAL:S,R/L,N,Elep,None,520-220-415-2-700-000,agreed,,520-220-415-2-700-000,,
+344,Mohenjo-daro,Lower Indus,2801,1,M-280,SEAL:S,R/L,Y,Elep,None,740-482-240-2-226-575-920-140,disputed,signs,740-482-240-2-944-920-140,5:226/220,5:944/226;7:140/287
+345,Mohenjo-daro,Lower Indus,2802,1,M-281,SEAL:S,R/L,Y,Elep,None,740-460-510-250-853,agreed,,740-460-510-250-853,,
+345,Mohenjo-daro,Lower Indus,2803,1,M-282,SEAL:S,R/L,Y,Elep,None,156-142-368-817,agreed,,156-142-368-817,,1:156/154
+345,Mohenjo-daro,Lower Indus,2804,1,M-283,SEAL:S,R/L,Y,Elep,None,390-18,agreed,,390-18,,
+345,Mohenjo-daro,Lower Indus,2805,1,M-284,SEAL:S,R/L,N,Elep,None,740-760-335-000,agreed,,740-760-335-000,,
+345,Mohenjo-daro,Lower Indus,2806,1,M-285,SEAL:S,R/L,Y,Elep,None,504-350-240-2-861,agreed,,504-350-240-2-861,,
+345,Mohenjo-daro,Lower Indus,2807,1,M-286,SEAL:S,R/L,Y,Elep,None,740-255-705,agreed,,740-255-705,,
+345,Mohenjo-daro,Lower Indus,2808,1,M-288,SEAL:S,R/L,Y,Tigr,S610,90-740-176-741-65-123,agreed,,90-740-176-741-65-123,,
+345,Mohenjo-daro,Lower Indus,2808,2,M-288,SEAL:S,R/L,Y,Tigr,S610,820,agreed,,820,,
+345,Mohenjo-daro,Lower Indus,2809,1,M-289,SEAL:S,R/L,Y,Tigr,Trough,740-176-240-2-817,agreed,,740-176-240-2-817,,
+345,Mohenjo-daro,Lower Indus,2810,1,M-290,SEAL:S,R/L,Y,Tigr,-,400-345-279,agreed,,400-345-279,,
+345,Mohenjo-daro,Lower Indus,2811,1,M-291,SEAL:S,R/L,Y,Othr,None,740-890-692,agreed,,740-890-692,,
+345,Mohenjo-daro,Lower Indus,2812,1,M-292,SEAL:S,R/L,Y,Gavi,None,390-3-60-920,agreed,,390-3-60-920,,
+345,Mohenjo-daro,Lower Indus,2813,1,M-293,SEAL:S,R/L,Y,Gavi,None,151-416-741-851,agreed,,151-416-741-851,,
+345,Mohenjo-daro,Lower Indus,2814,1,M-294,SEAL:S,R/L,Y,Scene,-,740-220-3,agreed,,740-220-3,,
+346,Mohenjo-daro,Lower Indus,2815,1,M-295,SEAL:S,R/L,Y,Comp,None,90-740-2-861,disputed,signs,90-742-861,,
+346,Mohenjo-daro,Lower Indus,2815,2,M-295,SEAL:S,R/L,Y,Comp,None,621,agreed,,621,,
+346,Mohenjo-daro,Lower Indus,2816,1,M-296,SEAL:S,R/L,Y,Othr,None,621-520-220-60-880,agreed,,621-520-220-60-880,,
+346,Mohenjo-daro,Lower Indus,2817,1,M-297,SEAL:S,R/L,Y,Othr,None,90-740-240-575-703-60,agreed,,90-740-240-575-703-60,5:703/702,5:703/702
+346,Mohenjo-daro,Lower Indus,2818,1,M-299,SEAL:S,R/L,N,CompBull,None,000-840-140,agreed,,000-840-140,,
+346,Mohenjo-daro,Lower Indus,2819,1,M-300,SEAL:S,R/L,Y,CompBull,None,60-820,agreed,,60-820,,
+346,Mohenjo-daro,Lower Indus,2819,2,M-300,SEAL:S,R/L,Y,CompBull,None,740-390-592,disputed,signs,740-390-590-1,3:592/590,
+346,Mohenjo-daro,Lower Indus,2820,1,M-301,SEAL:S,R/L,Y,CompBull,-,740-176,agreed,,740-176,,
+346,Mohenjo-daro,Lower Indus,2821,1,M-302,SEAL:S,R/L,Y,CompBull,None,520-231-235,agreed,,520-231-235,,
+346,Mohenjo-daro,Lower Indus,2822,1,M-303,SEAL:S,R/L,Y,CompBull,None,520-33-705-60-820,agreed,,520-33-705-60-820,,
+346,Mohenjo-daro,Lower Indus,2823,1,M-304,SEAL:S,R/L,Y,Scene,None,90-740-220-742-534-550-90,agreed,,90-740-220-742-534-550-90,,
+346,Mohenjo-daro,Lower Indus,2824,1,M-305,SEAL:S,-,N,Anth,None,000-220-241-2-000,agreed,,000-220-241-2-000,,
+346,Mohenjo-daro,Lower Indus,2825,1,M-306,SEAL:S,R/L,Y,T-M-T,None,621-740-798-838-741-92-850,agreed,,621-740-798-838-741-92-850,,
+346,Mohenjo-daro,Lower Indus,2826,1,M-307,SEAL:S,R/L,Y,T-M-T,None,740-904-32-60-550,agreed,,740-904-32-60-550,,
+347,Mohenjo-daro,Lower Indus,2827,1,M-308,SEAL:S,R/L,Y,T-M-T,None,520-220-2-727-317,agreed,,520-220-2-727-317,,
+347,Mohenjo-daro,Lower Indus,2828,1,M-309,SEAL:S,R/L,Y,T-A-T,None,224-740-61-2-824,agreed,,224-740-61-2-824,,3:061/062
+347,Mohenjo-daro,Lower Indus,2829,1,M-310,SEAL:S,R/L,Y,T-A-T,None,740-482-1-550,agreed,,740-482-1-550,3:001/none,3:001/none (tick may belong to 550)
+347,Mohenjo-daro,Lower Indus,2829,2,M-310,SEAL:S,R/L,Y,T-A-T,None,621,agreed,,621,,
+347,Mohenjo-daro,Lower Indus,2830,1,M-311,SEAL:S,R/L,Y,Comp,None,401-2-368-165,agreed,,401-2-368-165,,1:401/400-400
+347,Mohenjo-daro,Lower Indus,2831,1,M-313,SEAL:S,R/L,N,None,None,000-590-233,disputed,signs,000-590-220,,
+347,Mohenjo-daro,Lower Indus,2832,1,M-314,SEAL:S,R/L,Y,None,None,520-231-240-235-2-820,agreed,,520-231-240-235-2-820,,
+347,Mohenjo-daro,Lower Indus,2832,2,M-314,SEAL:S,R/L,Y,None,None,740-760-706-466,agreed,,740-760-706-466,,
+347,Mohenjo-daro,Lower Indus,2832,3,M-314,SEAL:S,R/L,Y,None,None,953-817-390-125-307-809-34,disputed,signs,953-817-390-125-308-809-33,1:953/279,
+347,Mohenjo-daro,Lower Indus,2833,1,M-315,SEAL:S,R/L,Y,None,None,390-34-2-374-228-741,agreed,,390-34-2-374-228-741,,5:228/227
+347,Mohenjo-daro,Lower Indus,2834,1,M-316,SEAL:S,L/R,Y,None,None,367-390-710-2-861,agreed,,367-390-710-2-861,3:710/709,3:710/708
+347,Mohenjo-daro,Lower Indus,2835,1,M-317,SEAL:S,R/L,Y,Bull1,SAN,255-60-692-401-920,agreed,,255-60-692-401-920,,4:401/400-400
+347,Mohenjo-daro,Lower Indus,2836,1,M-318,SEAL:S,R/L,Y,Zebu,None,390-3-2-31-575,agreed,,390-3-2-31-575,,4:031/001
+347,Mohenjo-daro,Lower Indus,2836,2,M-318,SEAL:S,R/L,Y,Zebu,None,31-575,agreed,,31-575,,1:031/001
+348,Mohenjo-daro,Lower Indus,2837,1,M-319,SEAL:S,R/L,Y,Tigr,Trough,740-812-33-240-220-32,agreed,,740-812-33-240-220-32,,2:812/814
+348,Mohenjo-daro,Lower Indus,2838,1,M-320,SEAL:S,R/L,Y,Bull1:W,SAN,740-176-741-390-125,agreed,,740-176-741-390-125,,
+348,Mohenjo-daro,Lower Indus,2839,1,M-321,SEAL:S,R/L,Y,Bull1:J,SAN,615-615-831,disputed,signs,617-831,1:615/617(1-2 compound);2:615/617,1:617/615-615
+348,Mohenjo-daro,Lower Indus,2840,1,M-322,SEAL:S,R/L,Y,Bull1:J,SAN,740-61-60-820,agreed,,740-61-60-820,,2:061/062
+348,Mohenjo-daro,Lower Indus,2841,1,M-323,SEAL:S,R/L,Y,Bull1:L,SAN,520-220-415-235,agreed,,520-220-415-235,,
+348,Mohenjo-daro,Lower Indus,2842,1,M-324,SEAL:S,R/L,Y,Mult,SAN,740-215,agreed,,740-215,,
+348,Mohenjo-daro,Lower Indus,2842,2,M-324,SEAL:S,R/L,Y,Mult,SAN,740-215,agreed,,740-215,,
+348,Mohenjo-daro,Lower Indus,2843,1,M-325,SEAL:S,R/L,Y,Bull1:L,SAN,241-803-2-850-494,disputed,signs,241-803-2-850-493,,5:493/494
+348,Mohenjo-daro,Lower Indus,2843,2,M-325,SEAL:S,R/L,Y,Bull1:L,SAN,241-803-2-850-492,disputed,signs,241-803-2-850-493,5:492/491|494,5:493/494
+348,Mohenjo-daro,Lower Indus,2844,1,M-326,SEAL:S,R/L,Y,Bull1:S,SAN,461-840,agreed,,461-840,,
+348,Mohenjo-daro,Lower Indus,2844,2,M-326,SEAL:S,R/L,N,Bull1:S,SAN,390-111-000,agreed,,390-111-000,,
+348,Mohenjo-daro,Lower Indus,2844,3,M-326,SEAL:S,R/L,N,Bull1:S,SAN,000-000-171-33-171,agreed,,000-000-171-33-171,1:000/000-000 (one or two eroded);4:033/031-032,1:000-000/000 (one wide eroded block);4:033/031-032
+348,Mohenjo-daro,Lower Indus,2844,4,M-326,SEAL:S,R/L,Y,Bull1:S,SAN,820-3-645,agreed,,820-3-645,,
+348,Mohenjo-daro,Lower Indus,2844,5,M-326,SEAL:S,NR,Y,Bull1:S,SAN,511,agreed,,511,,
+349,Mohenjo-daro,Lower Indus,2844,6,M-326,SEAL:S,NR,Y,Bull1:S,SAN,169,agreed,,169,,
+349,Mohenjo-daro,Lower Indus,2844,7,M-326,SEAL:S,R/L,Y,Bull1:S,SAN,740-904-235-741-60-920,agreed,,740-904-235-741-60-920,,
+349,Mohenjo-daro,Lower Indus,2845,1,M-327,SEAL:S,R/L,Y,Bull1:J,RAN,740-519-2-861,disputed,signs,740-515-515-2-861,2:519/515-515,2:515/519;3:515/519
+349,Mohenjo-daro,Lower Indus,2846,1,M-328,SEAL:S,R/L,Y,Zebu,None,157-142,agreed,,157-142,,
+349,Mohenjo-daro,Lower Indus,2847,1,M-329,SEAL:S,R/L,Y,None,None,2-861-700-700,disputed,signs,2-861-698,3:700/698(3-4 compound);4:700/698,3:698/700-700
+349,Mohenjo-daro,Lower Indus,2848,1,M-330,SEAL:S,R/L,Y,None,None,2-861-700-700,disputed,signs,2-861-698,3:700/698(3-4 compound);4:700/698,3:698/700-700
+349,Mohenjo-daro,Lower Indus,2848,2,M-330,SEAL:S,R/L,Y,None,None,156-176,agreed,,156-176,,
+349,Mohenjo-daro,Lower Indus,2849,1,M-331,SEAL:S,-,Y,None,None,900-484-380-900,agreed,,900-484-380-900,1:900/mirrored arc not in chart;4:900/mirrored arc not in chart,1:900/mirrored ( not in chart;4:900/mirrored ( not in chart
+349,Mohenjo-daro,Lower Indus,2849,2,M-331,SEAL:S,NR,Y,None,None,3,agreed,,3,,
+349,Mohenjo-daro,Lower Indus,2849,3,M-331,SEAL:S,-,Y,None,None,1-900,agreed,,1-900,2:900/mirrored arc not in chart,2:900/mirrored ( not in chart
+349,Mohenjo-daro,Lower Indus,2849,4,M-331,SEAL:S,-,Y,None,None,4-492-15,agreed,,4-492-15,2:492/491,2:492/491;3:015/012
+349,Mohenjo-daro,Lower Indus,2849,5,M-331,SEAL:S,-,Y,None,None,600-251-73,agreed,,600-251-73,,
+349,Mohenjo-daro,Lower Indus,2850,1,M-354,SEAL:R,R/L,Y,None,None,740-729-407-845-236-2-906-125,agreed,,740-729-407-845-236-2-906-125,3:407/408,3:407/408
+349,Mohenjo-daro,Lower Indus,2851,1,M-355,SEAL:R,R/L,Y,None,None,740-877-35-705-231-235-2-861-360-520-919-140,agreed,,740-877-35-705-231-235-2-861-360-520-919-140,5:231/220,
+350,Mohenjo-daro,Lower Indus,2852,1,M-356,SEAL:R,R/L,Y,None,None,400-595-420-125-32-820-920-140,agreed,,400-595-420-125-32-820-920-140,,1:400/402;3:420/319
+350,Mohenjo-daro,Lower Indus,2853,1,M-357,SEAL:R,R/L,Y,None,None,740-100-806-473-240-806-1-820,disputed,signs,740-100-805-473-240-805-1-820,3:806/805;6:806/805;7:001/none,2:100/106;4:473/470
+350,Mohenjo-daro,Lower Indus,2854,1,M-358,SEAL:R,R/L,Y,None,None,3-1-520-240-806-2-502-31,disputed,signs,3-1-520-240-805-2-502-31,2:001/none;5:806/805,2:001/part of 003 (004)
+350,Mohenjo-daro,Lower Indus,2855,1,M-359,SEAL:R,R/L,Y,None,None,740-390-590-220-235-803-2-388-385-705-632,disputed,signs,740-407-590-220-235-803-2-388-385-705-632,,2:407/408
+350,Mohenjo-daro,Lower Indus,2856,1,M-360,SEAL:R,R/L,Y,None,None,90-740-717-770-235,agreed,,90-740-717-770-235,,
+350,Mohenjo-daro,Lower Indus,2857,1,M-361,SEAL:R,R/L,Y,None,None,820-64-104,agreed,,820-64-104,,2:064/390
+350,Mohenjo-daro,Lower Indus,2858,1,M-362,SEAL:R,R/L,Y,None,None,740-6-503-2-817,disputed,signs,740-7-503-2-817,2:006/036,
+350,Mohenjo-daro,Lower Indus,2859,1,M-363,SEAL:R,R/L,Y,None,None,740-100-415-745-60-920,agreed,,740-100-415-745-60-920,,2:100/106
+350,Mohenjo-daro,Lower Indus,2860,1,M-364,SEAL:R,R/L,Y,None,None,740-354-2-817,agreed,,740-354-2-817,,
+350,Mohenjo-daro,Lower Indus,2861,1,M-365,SEAL:R,R/L,Y,None,None,526-550-32-705-220-415-60-550,disputed,signs,527-550-32-705-220-415-60-550,1:526/527,
+350,Mohenjo-daro,Lower Indus,2862,1,M-366,SEAL:R,R/L,Y,None,None,422-3-263-104-745-55,agreed,,422-3-263-104-745-55,3:263/262,3:263/264
+350,Mohenjo-daro,Lower Indus,2863,1,M-367,SEAL:R,R/L,N,None,None,000-226-32-2-454,agreed,,000-226-32-2-454,,
+350,Mohenjo-daro,Lower Indus,2864,1,M-368,SEAL:R,R/L,N,None,None,526-550-408-844-55-000,disputed,signs,527-550-407-844-55-000,1:526/527;3:408/407,3:407/408
+350,Mohenjo-daro,Lower Indus,2865,1,M-369,SEAL:R,R/L,Y,None,None,740-690-435-255-240-220-415-806-742-60-920,disputed,signs,740-690-435-255-240-220-415-805-742-60-920,8:806/805,
+351,Mohenjo-daro,Lower Indus,2866,1,M-370,SEAL:R,R/L,Y,None,None,832-904-740-444-388-233-798-806,disputed,signs,832-904-740-444-388-233-798-805,8:806/805,
+351,Mohenjo-daro,Lower Indus,2867,1,M-371,SEAL:R,R/L,Y,None,None,615-615-142-384-32-156-806-467,disputed,signs,617-142-384-32-156-805-467,1:615/617(1-2 compound);2:615/617;7:806/805,1:617/615-615;5:156/154
+351,Mohenjo-daro,Lower Indus,2868,1,M-372,SEAL:R,R/L,Y,None,None,740-338-605-176-1-820,disputed,signs,740-337-605-176-1-820,2:338/337,
+351,Mohenjo-daro,Lower Indus,2869,1,M-373,SEAL:R,R/L,N,None,None,401-823-380-380-920-000,agreed,,401-823-380-380-920-000,1:401/399;3:380/381(3-4 compound);4:380/381,1:401/400-400;3:380-380/381
+351,Mohenjo-daro,Lower Indus,2870,1,M-374,SEAL:R,R/L,Y,None,None,740-900-3-615-503,agreed,,740-900-3-615-503,,
+351,Mohenjo-daro,Lower Indus,2871,1,M-375,SEAL:R,R/L,Y,None,None,740-100-233-220-32-2-820,agreed,,740-100-233-220-32-2-820,,2:100/106
+351,Mohenjo-daro,Lower Indus,2872,1,M-376,SEAL:R,R/L,Y,None,None,740-100-176-2-861-533-717,agreed,,740-100-176-2-861-533-717,,2:100/106
+351,Mohenjo-daro,Lower Indus,2873,1,M-377,SEAL:R,R/L,Y,None,None,740-690-435-255-240-235,agreed,,740-690-435-255-240-235,,
+351,Mohenjo-daro,Lower Indus,2874,1,M-378,SEAL:R,R/L,Y,None,None,408-5-1-746-740-590,disputed,signs,407-5-1-746-740-590,3:001/none (stroke beside jar ear),3:001/part of jar 746;4:746/744
+351,Mohenjo-daro,Lower Indus,2875,1,M-379,SEAL:R,R/L,Y,None,None,156-798-460-353,disputed,signs,154-798-460-353,3:460/479 (three triangles without stems),1:154/156;3:460/three plain triangles
+351,Mohenjo-daro,Lower Indus,2876,1,M-380,SEAL:R,R/L,Y,None,None,137-3-1-740-920-322,agreed,,137-3-1-740-920-322,3:001/none (stroke beside jar ear),3:001/part of jar
+351,Mohenjo-daro,Lower Indus,2877,1,M-381,SEAL:R,R/L,Y,None,None,740-55-220-32-798-2-820,agreed,,740-55-220-32-798-2-820,,
+351,Mohenjo-daro,Lower Indus,2878,1,M-382,SEAL:R,R/L,Y,None,None,615-615-142,disputed,signs,617-142,1:615/617(1-2 compound);2:615/617,1:617/615-615
+351,Mohenjo-daro,Lower Indus,2879,1,M-383,SEAL:R,R/L,Y,None,None,615-615-145,disputed,signs,617-145,1:615/617(1-2 compound);2:615/617,1:617/615-615
+352,Mohenjo-daro,Lower Indus,2880,1,M-384,SEAL:R,R/L,Y,None,None,740-900-3-803-2-820,agreed,,740-900-3-803-2-820,,
+352,Mohenjo-daro,Lower Indus,2881,1,M-385,SEAL:R,R/L,Y,None,None,408-4-2-820,disputed,signs,407-4-2-820,,1:407/408
+352,Mohenjo-daro,Lower Indus,2882,1,M-386,SEAL:R,R/L,Y,None,None,407-4-1-137,agreed,,407-4-1-137,1:407/406;3:001/none,1:407/408
+352,Mohenjo-daro,Lower Indus,2883,1,M-387,SEAL:R,R/L,Y,None,None,226-32-798-742-60-920,agreed,,226-32-798-742-60-920,,
+352,Mohenjo-daro,Lower Indus,2884,1,M-388,SEAL:R,R/L,Y,None,None,740-519,disputed,signs,740-515-515,2:519/515-515,2:515/519;3:515/519
+352,Mohenjo-daro,Lower Indus,2885,1,M-389,SEAL:R,R/L,Y,None,None,740-861-484-31,agreed,,740-861-484-31,,
+352,Mohenjo-daro,Lower Indus,2886,1,M-390,SEAL:R,R/L,Y,None,None,250-605-626-60-820,agreed,,250-605-626-60-820,,
+352,Mohenjo-daro,Lower Indus,2887,1,M-391,SEAL:R,R/L,Y,None,None,408-845-686-740-793-3-233-806-2-861-533-717,disputed,signs,407-845-686-740-793-3-233-805-2-861-533-717,1:408/407;7:806/805,1:407/408;5:793/904
+352,Mohenjo-daro,Lower Indus,2888,1,M-392,SEAL:R,R/L,Y,None,None,740-408-590-220-32-806,disputed,signs,740-407-590-220-32-805,6:806/805,2:407/408
+352,Mohenjo-daro,Lower Indus,2889,1,M-393,SEAL:R,R/L,Y,None,None,679-740-575-17-240-806-2-540,disputed,signs,679-740-575-17-240-805-2-540,6:806/805,
+352,Mohenjo-daro,Lower Indus,2890,1,M-394,SEAL:R,R/L,Y,None,None,740-752-1-33-706,agreed,,740-752-1-33-706,3:001/none (tick beside jar ear),3:001/part of jar 752
+352,Mohenjo-daro,Lower Indus,2891,1,M-395,SEAL:R,R/L,Y,None,None,520-220-415-798,agreed,,520-220-415-798,,
+352,Mohenjo-daro,Lower Indus,2892,1,M-396,SEAL:R,R/L,Y,None,None,204-630-233-832-904-794-630-235-60-550,agreed,,204-630-233-832-904-794-630-235-60-550,,
+352,Mohenjo-daro,Lower Indus,2893,1,M-397,SEAL:R,R/L,Y,None,None,740-752-55-233,agreed,,740-752-55-233,,
+353,Mohenjo-daro,Lower Indus,2894,1,M-398,SEAL:R,R/L,Y,None,None,740-920-322,agreed,,740-920-322,3:322/323,
+353,Mohenjo-daro,Lower Indus,2895,1,M-399,SEAL:R,R/L,Y,None,None,740-55-33-706-235,agreed,,740-55-33-706-235,,
+353,Mohenjo-daro,Lower Indus,2896,1,M-400,SEAL:R,R/L,Y,None,None,615-615-142-3-820,disputed,signs,617-142-3-820,1:615/617(1-2 compound);2:615/617,1:617/615-615
+353,Mohenjo-daro,Lower Indus,2897,1,M-401,SEAL:R,R/L,Y,None,None,615-615-550-3,disputed,signs,617-550-3,1:615/617(1-2 compound);2:615/617,1:617/615-615
+353,Mohenjo-daro,Lower Indus,2898,1,M-402,SEAL:R,R/L,Y,None,None,494-615-179-100-1-33-426,disputed,signs,493-615-179-100-1-33-426,5:001/034 (short stroke beside three long);6:033/034,1:493/494;5:001/part of 034
+353,Mohenjo-daro,Lower Indus,2899,1,M-403,SEAL:R,R/L,Y,None,None,408-61-520-95,disputed,signs,407-61-520-95,,1:407/408;2:061/062
+353,Mohenjo-daro,Lower Indus,2900,1,M-404,SEAL:R,R/L,Y,None,None,407-5,agreed,,407-5,1:407/406,1:407/408
+353,Mohenjo-daro,Lower Indus,2901,1,M-405,SEAL:R,R/L,Y,None,None,740-923-240-235-806,disputed,signs,740-923-240-235-805,5:806/805,
+353,Mohenjo-daro,Lower Indus,2902,1,M-406,SEAL:R,R/L,N,None,None,000-220-415-832,agreed,,000-220-415-832,,
+353,Mohenjo-daro,Lower Indus,2903,1,M-407,SEAL:R,R/L,Y,None,None,740-923-235-742-380,agreed,,740-923-235-742-380,,
+353,Mohenjo-daro,Lower Indus,2904,1,M-408,SEAL:R,R/L,Y,None,None,408-61-2-817,disputed,signs,407-61-2-817,,1:407/408;2:061/062
+353,Mohenjo-daro,Lower Indus,2905,1,M-409,SEAL:R,R/L,Y,None,None,32-410-740-806,disputed,signs,32-410-740-805,2:410/408;4:806/805,2:410/408
+353,Mohenjo-daro,Lower Indus,2906,1,M-410,SEAL:R,NR,Y,Gavi,None,220,agreed,,220,,
+353,Mohenjo-daro,Lower Indus,2907,1,M-411,SEAL:R,R/L,Y,None,None,390-840-233-240-744-33-272,agreed,,390-840-233-240-744-33-272,,5:744/746
+354,Mohenjo-daro,Lower Indus,2908,1,M-412,SEAL:R,R/L,Y,None,None,31-625-140-220-415,agreed,,31-625-140-220-415,,
+354,Mohenjo-daro,Lower Indus,2909,1,M-413,SEAL:R,R/L,?,None,None,415-798-2-354-4,agreed,,415-798-2-354-4,,
+354,Mohenjo-daro,Lower Indus,2910,1,M-414,SEAL:R,-,Y,None,None,220-786-255,agreed,,220-786-255,,
+354,Mohenjo-daro,Lower Indus,2911,1,M-415,SEAL:C,R/L,Y,Gaur,Trough,256-832,agreed,,256-832,,
+354,Mohenjo-daro,Lower Indus,2912,1,M-416,SEAL:C,R/L,Y,Gaur,Trough,324-255-1-407-16,agreed,,324-255-1-407-16,3:001/none;4:407/406,4:407/408
+354,Mohenjo-daro,Lower Indus,2913,1,M-417,SEAL:C,-,N,Comp,None,000-140,agreed,,000-140,,
+354,Mohenjo-daro,Lower Indus,2914,1,M-420,POT:T:s,L/R,Y,None,None,407-4-747,agreed,,407-4-747,1:407/406,1:407/408
+354,Mohenjo-daro,Lower Indus,2915,1,M-421,POT:T:s,-,N,None,None,000-000-590-705,agreed,,000-000-590-705,1:000/000-000 (one or two eroded),
+354,Mohenjo-daro,Lower Indus,2916,1,M-422,POT:T:s,R/L,N,None,None,692-904-000-31-000,agreed,,692-904-000-31-000,,
+354,Mohenjo-daro,Lower Indus,2917,1,M-423,POT:T:s,R/L,N,None,None,000-000-904-692-000,agreed,,000-000-904-692-000,1:000/000-000 (one or two eroded),
+354,Mohenjo-daro,Lower Indus,2918,1,M-424,POT:T:s,R/L,Y,None,None,740-792,agreed,,740-792,2:792/two separate dotted ovals,
+354,Mohenjo-daro,Lower Indus,2920,1,M-426,TAG:W,-,N,-,-,595-705-000,agreed,,595-705-000,,
+354,Mohenjo-daro,Lower Indus,2920,2,M-426,TAG:W,-,N,-,-,595-705-000,agreed,,595-705-000,,
+354,Mohenjo-daro,Lower Indus,2920,3,M-426,TAG:W,-,N,-,-,000-000-530-000,agreed,,000-000-530-000,1:000/000-000 (one or two eroded),3:530/550
+355,Mohenjo-daro,Lower Indus,2921,1,M-427,TAG:P,R/L,Y,Bull1,RA,740-100-415-741-60-920,agreed,,740-100-415-741-60-920,,2:100/106
+355,Mohenjo-daro,Lower Indus,2922,1,M-428,TAB:B,R/L,N,Bull1,-,90-740-176-000,agreed,,90-740-176-000,4:000/000-000 (one or two eroded),
+355,Mohenjo-daro,Lower Indus,2923,1,M-429,TAG:L,R/L,Y,Bull1,SAN,156-3,agreed,,156-3,,1:156/154
+355,Mohenjo-daro,Lower Indus,2924,1,M-430,TAB:B,R/L,N,-,-,740-390-590-32-705-000,disputed,signs,740-390-590-33-705-000,,
+355,Mohenjo-daro,Lower Indus,2925,1,M-431,TAB:B,R/L,Y,-,-,740-390-590-32-705,disputed,signs,740-390-590-33-705,,
+355,Mohenjo-daro,Lower Indus,2926,1,M-432,TAB:B,R/L,Y,None,None,740-390-590-32-705,disputed,signs,740-390-590-33-705,,
+355,Mohenjo-daro,Lower Indus,2927,1,M-433,TAB:B,R/L,N,-,-,740-390-590-32-705-000,disputed,signs,740-390-590-33-705-000,,
+355,Mohenjo-daro,Lower Indus,2928,1,M-434,MDLN,R/L,N,None,None,000-820,agreed,,000-820,,
+355,Mohenjo-daro,Lower Indus,2928,2,M-434,MDLN,R/L,N,None,None,400-000-000-220,agreed,,400-000-000-220,2:000/000-000 is one or two eroded,1:400/402;2:000-000/000 (one wide eroded block)
+355,Mohenjo-daro,Lower Indus,2929,1,M-437,TAG:P,R/L,Y,Zebu,None,740-390-590-2-820,agreed,,740-390-590-2-820,,
+355,Mohenjo-daro,Lower Indus,2930,1,M-444,SEAL,R/L,Y,None,None,740-100,agreed,,740-100,,2:100/106
+355,Mohenjo-daro,Lower Indus,2931,1,M-445,TAB:B,R/L,Y,Bull1,SAN,740-176-235,agreed,,740-176-235,,
+355,Mohenjo-daro,Lower Indus,2932,1,M-446,TAB:B,NR,Y,Rhin,None,943,agreed,,943,,1:943/942
+355,Mohenjo-daro,Lower Indus,2933,1,M-447,TAB:B,NR,Y,Rhin,None,942,agreed,,942,,1:942/943
+356,Mohenjo-daro,Lower Indus,2933,2,M-447,TAB:B,NR,Y,Rhin,None,942,agreed,,942,,1:942/943
+356,Mohenjo-daro,Lower Indus,2934,1,M-449,TAB:B,R/L,Y,Mult,-,167-706,agreed,,167-706,,
+356,Mohenjo-daro,Lower Indus,2934,2,M-449,TAB:B,R/L,Y,Mult,-,167-706,agreed,,167-706,,
+356,Mohenjo-daro,Lower Indus,2935,1,M-450,TAB:B,R/L,?,Gavi,None,740-100-415,agreed,,740-100-415,,2:100/106
+356,Mohenjo-daro,Lower Indus,2935,2,M-450,TAB:B,R/L,?,Gavi,None,740-100-415,agreed,,740-100-415,,2:100/106
+356,Mohenjo-daro,Lower Indus,2936,1,M-451,TAB:B,R/L,N,Mult,-,000-2-520-000-000-906-388,disputed,signs,000-2-520-000-000-000-906-388,4:000/000-000 is one or two eroded,4:000-000-000/000-000 (eroded block width)
+356,Mohenjo-daro,Lower Indus,2937,1,M-452,TAB:B,-,N,Mult,-,000,disputed,signs,000-000,1:000/000-000 (one or two eroded),1:000-000/000
+356,Mohenjo-daro,Lower Indus,2937,2,M-452,TAB:B,-,N,Mult,-,856-000-368,disputed,signs,856-000-000-368,,2:000-000/000
+356,Mohenjo-daro,Lower Indus,2938,1,M-453,TAB:B,R/L,Y,Scene,None,740-32-840-220-2-861,agreed,,740-32-840-220-2-861,,
+356,Mohenjo-daro,Lower Indus,2939,1,M-454,TAB:B,R/L,N,Scene,-,740-32-840-240-2-000,agreed,,740-32-840-240-2-000,,
+356,Mohenjo-daro,Lower Indus,2940,1,M-455,TAB:B,R/L,Y,Scene,None,740-690-435-255,agreed,,740-690-435-255,,
+356,Mohenjo-daro,Lower Indus,2941,1,M-456,TAB:B,R/L,?,-,-,740-760,agreed,,740-760,,
+356,Mohenjo-daro,Lower Indus,2943,1,M-458,TAB:B,-,?,Crs,None,740,agreed,,740,,
+356,Mohenjo-daro,Lower Indus,2944,1,M-459,TAB:B,R/L,Y,Crs,None,740-630,agreed,,740-630,,
+357,Mohenjo-daro,Lower Indus,2945,1,M-460,TAB:B,R/L,Y,Crs,None,740-630,agreed,,740-630,,
+357,Mohenjo-daro,Lower Indus,2946,1,M-461,TAB:B,R/L,Y,Cros,None,740-630,agreed,,740-630,,
+357,Mohenjo-daro,Lower Indus,2947,1,M-462,TAB:B,-,?,Mult,None,740,agreed,,740,,
+357,Mohenjo-daro,Lower Indus,2948,1,M-463,TAB:B,R/L,Y,Xcrs,None,740-630,agreed,,740-630,,
+357,Mohenjo-daro,Lower Indus,2949,1,M-464,TAB:B,R/L,Y,Cros,None,90-740-240-235-590-645-104,agreed,,90-740-240-235-590-645-104,,
+357,Mohenjo-daro,Lower Indus,2950,1,M-465,TAB:B,R/L,Y,Cros,None,90-740-240-235-590-645-104,agreed,,90-740-240-235-590-645-104,,
+357,Mohenjo-daro,Lower Indus,2951,1,M-466,TAB:B,R/L,Y,Cros,None,90-740-240-235-590-645-104,agreed,,90-740-240-235-590-645-104,,
+357,Mohenjo-daro,Lower Indus,2952,1,M-467,TAB:B,R/L,Y,Cros,None,90-740-240-235-590-645-104,agreed,,90-740-240-235-590-645-104,,
+357,Mohenjo-daro,Lower Indus,2953,1,M-468,TAB:B,R/L,Y,Box,None,400-740-220-415-798,agreed,,400-740-220-415-798,,1:400/402
+357,Mohenjo-daro,Lower Indus,2954,1,M-469,TAB:B,R/L,Y,Xhch,None,400-740-220-415-798,agreed,,400-740-220-415-798,,1:400/402
+357,Mohenjo-daro,Lower Indus,2955,1,M-470,TAB:B,NR,Y,None,None,540,agreed,,540,,
+357,Mohenjo-daro,Lower Indus,2955,2,M-470,TAB:B,R/L,Y,None,None,400-158-806-473,disputed,signs,400-158-805-473,3:806/805,1:400/402;4:473/470
+357,Mohenjo-daro,Lower Indus,2956,1,M-471,TAB:B,R/L,Y,None,None,400-740-904-798-460-350,agreed,,400-740-904-798-460-350,,1:400/402
+357,Mohenjo-daro,Lower Indus,2956,2,M-471,TAB:B,R/L,Y,None,None,740-100-415-191-2-817,agreed,,740-100-415-191-2-817,4:191/190-190,2:100/106;4:191/190-190

@@ -1,0 +1,30 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+298,2193,1,740-32-845-240-2-267-892-810-33,740-32-845-240-2-269-892-810-33,740-32-845-240-2-269-892-810-33,medium,"bird body hatched to tail, no leg stem = 269"
+298,2197,1,90-740-101-908-545,90-740-102-908-545,90-740-101-908-545,high,both brackets open ) X ) = 101
+299,2208,1,2-861-105,2-861-132,2-861-105,medium,"flag strokes at top of head, no comb teeth = 105"
+299,2211,1,158-705,140-705,140-705,high,crossed loops with plain ends and head stub = 140
+300,2218,1,155-806-467-1-692,153-806-467-1-692,155-806-467-1-692,high,"shoulder bar with tall hanging ovals, double-F head = 155"
+301,2222,1,400-400-700-700,401-698,401-698,low,tight E-E and V-V pairs read as paired signs 401/698 per paired-glyph convention; spacing uniform so 400-400-700-700 possible
+301,2225,2,32,43,43,medium,"two long strokes with four corner ticks, not plain 32; 43 not in high-res chart"
+301,2230,1,390-840-158-740-176,64-840-140-740-176,64-840-140-740-176,high,plain Y without central prong = 64; plain crossed loops = 140
+302,2242,1,740-190-190,740-191,740-191,high,two 190 forms set as one joined pair = 191
+303,2250,1,400-130-746,400-130-744,400-130-746,high,three diagonal strokes inside jar = 746
+303,2255,1,215-31-480-158-632-705-2-93-33,215-31-480-140-632-705-2-142-33,215-31-480-140-632-705-2-93-33,medium,plain crossed loops = 140; short stroke between legs and only 3 strokes after man = 93-33
+303,2256,1,740-760-515-515-240-2-861,740-760-70-70-240-2-861,740-760-519-240-2-861,high,two arrowheads detached from shafts = 519 (precedent)
+303,2260,1,615-615-255-158,615-615-255-140,615-615-255-140,high,crossed loops with plain ends = 140
+304,2269,1,000-33-104,000-34-104,000-34-104,medium,4 evenly spaced full strokes after hatched block (pixel profile)
+305,2280,1,427-3-1-165-532,427-3-1-165-309,427-3-1-165-309,high,last sign vertical with zigzag and trailing curved lines = 309
+305,2284,2,407-32-520-90-585-17-220,407-32-520-95-585-17-220,407-32-520-95-585-17-220,high,man with right arm raised = 95
+307,2310,1,740-100-158-3-2-154-920,740-100-140-3-2-154-920,740-100-140-3-2-154-920,high,plain crossed loops = 140
+307,2313,1,416-1-565-740-220-32-2-856,416-565-740-220-32-2-856,416-1-565-740-220-32-2-856,medium,"short stroke stands outside comb base, higher start = separate 1"
+308,2316,1,740-838-741-390-900-158,740-838-741-390-900-140,740-838-741-390-900-140,high,plain crossed loops = 140
+308,2317,1,615-615-142-746-158,615-615-142-744-140,615-615-142-746-140,high,three strokes in jar = 746; plain crossed loops = 140
+308,2318,1,2-861-105,2-861-132,2-861-105,medium,same glyph as 2208: flag at head = 105
+309,2332,1,565-31-416-158-220-1,565-31-416-140-220-1,565-31-416-140-220-1,high,plain crossed loops = 140
+310,2342,1,520-70-220-220-2-861-32-520-919-158,520-70-220-220-2-861-32-520-919-140,520-70-220-220-2-861-32-520-919-140,high,plain crossed loops = 140
+310,2350,1,924-130-2-861,924-132-2-861,924-132-2-861,medium,arm angled up ending in tilted comb = 132
+311,2356,1,400-740-176-158,400-740-176-140,400-740-176-140,high,plain crossed loops = 140
+311,2359,1,527-555-32-706-235-2-817,527-555-33-706-235-2-817,527-555-33-706-235-2-817,high,3 strokes between X sign and U (pixel profile)
+311,2360,1,000-550-32-706-220-415-798,000-550-33-706-220-415-798,000-550-33-706-220-415-798,high,3 strokes between X sign and U (pixel profile)
+311,2364,1,740-927-32-817,740-927-33-817,740-927-33-817,high,3 evenly spaced strokes before oval
+312,2370,1,913-39-154-803,913-39-151-803,913-39-151-803,high,"diagonal arms to shoulder bar, single head stub = 151"

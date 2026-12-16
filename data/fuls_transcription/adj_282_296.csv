@@ -1,0 +1,30 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+295,180,1,740-900-000-408-000-000-000,740-900-000-407-000-000-000,740-900-000-407-000-000-000,medium,"right arm hooks back up-left with one twig, left arm plain = 407"
+295,278,1,617-142-597-95,617-142-1-595-95,617-142-1-595-95,medium,lone short stroke stands free between staff of 142 and box; box has single stem = 595
+283,2034,1,000-3-742-000,000-3-742-000-1,000-3-742-000-1,medium,"separate short stroke visible at right edge, after last hatched block"
+284,2042,1,405-5-1-63-615-262,407-5-1-61-615-262,405-5-1-63-615-262,medium,"Y has two twigs on right arm, no hook (4 tips) = 405; lower stroke joins long stroke mid-way = 63"
+284,2044,1,422-3-60-405-140,422-3-60-407-140,422-3-60-407-140,medium,right arm ends in up-left hook plus one twig = 407
+284,2046,1,520-70-255-832-2-817,520-515-255-832-2-817,520-70-255-832-2-817,medium,"shaft rises above wide drooping arms = 70, not apex 515"
+284,2053,1,390-700-790-32-63,390-700-790-32-61,390-700-790-32-63,high,"short stroke joins long stroke at mid-height = 63, not detached 61"
+285,2063,1,740-408-590-904-220-32-803-60-920,740-407-590-904-220-32-803-60-920,740-407-590-904-220-32-803-60-920,medium,"left arm plain, right arm twig plus upturned end = 407"
+285,2064,1,575-705-56-31,575-705-55-55-31,575-705-56-31,high,"two 4x3 blocks of 24 strokes, matches chart 056"
+286,2068,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+286,2069,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+286,2070,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+286,2071,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+286,2072,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+286,2080,1,520-70-2-000,520-515-2-000,520-70-2-000,medium,shaft rises above wide arms = 70
+287,2084,1,140-15-1-31-692,140-15-31-692,140-15-1-31-692,medium,3 over 2 numeral (015) plus one shorter detached stroke before full stroke
+287,2088,1,520-33-705,520-32-705,520-33-705,high,three full-height strokes clearly visible
+288,2106,1,617-899-700,617-900-700,617-900-700,medium,"single plain arc, no tick; printed opening right; 899 not in chart, nearest chart sign 900"
+289,2110,3,33-000,32-000,33-000,medium,three evenly spaced full strokes; third abuts hatching but hatching has no solid edge
+289,2112,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+289,2113,2,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+289,2115,1,125-70,125-515,125-70,medium,shaft rises above arm junction = 70
+289,2115,3,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+290,2117,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+291,2125,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+295,2154,1,000-32-000,000-33-000,000-33-000,medium,three evenly spaced strokes between hatched blocks; hatching has no solid edge
+295,2158,1,31-46,33-407,31-46,medium,free full stroke then two strokes plus branched stroke with two-tip fork = 046; branch shares stem so not 407
+293,5388,1,90-740-220-55-2-741-500-705,90-740-220-55-1-741-500-705,90-740-220-55-1-741-500-705,high,12-stroke grid (055) then one separate short stroke (pixel check: single column) = 1; single inner stroke = 741
+294,5509,1,901-839,1-900-839,1-900-839,medium,"short vertical stroke detached from arc, not a crossing tick = 1 + 900"

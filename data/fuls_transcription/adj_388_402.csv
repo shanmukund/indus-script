@@ -1,0 +1,38 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+388,3345,1,740-690-435-255,740-690-436-255,740-690-435-255,high,"zigzag matches 435 drawing, not mirrored 436"
+389,3351,1,400-520-33-705-233,400-520-32-705-233,400-520-33-705-233,high,three strokes counted = 33
+389,3354,1,520-33-705-236-803,520-32-705-236-803,520-33-705-236-803,high,three strokes counted = 33
+389,3357,1,520-240-240-235,520-220-240-235,520-220-240-235,high,sign 2 has no top arms = 220; sign 3 crossed arms = 240
+389,3360,1,401-861-440-220,400-400-861-440-220,401-861-440-220,low,E pair spacing matches 401 drawing; 400-400 possible
+390,3363,1,000-90-240,000-100-240,000-100-240,medium,"figure has extra head strokes = 100, not plain 90"
+390,3364,1,740-417-741-60-920,740-416-741-60-920,740-416-741-60-920,high,"two rows of upward tines, stem below only = 416"
+390,3368,1,680-293-741-910,680-292-741-910,680-297-741-910,medium,neither: pointed chevron 3 lines plus extra leg matches 297 drawing
+390,3373,1,740-615-615-550-61-435-93-740-100-415,740-615-615-550-61-436-93-740-100-415,740-617-550-61-435-93-740-100-415,medium,two 3x5 grids = 617 (known rule); zigzag = 435
+391,3378,1,520-70-33-705-233-235-803,520-70-32-705-233-235-803,520-70-33-705-233-235-803,high,three strokes counted = 33
+391,3383,1,151-31-133,156-31-133,156-31-133,high,ear-mark top plus diagonal braces = 156
+391,3385,1,435-1-31,436-1-31,435-1-31,high,zigzag matches 435 drawing
+391,3387,1,154-31,156-31,156-31,high,ear-mark top plus diagonal braces = 156
+392,3399,1,842-391-293-705-717,842-391-292-705-717,842-391-297-705-717,medium,neither: pointed chevron 3 lines plus extra leg = 297
+392,3400,1,740-798-231,740-798-232,740-798-231,high,"fish with central bar, no side ticks = 231"
+392,3403,1,740-690-435-000,740-690-436-000,740-690-435-000,high,zigzag matches 435 drawing
+393,3405,1,740-554-1-220,740-554-220,740-554-1-220,medium,separate short stroke after 554 tail = 1
+393,3409,1,740-176-220-415-2-435-000,740-176-220-415-2-436-000,740-176-220-415-2-435-000,high,zigzag matches 435 drawing
+394,3427,1,679-740-220-32-806-1-595-575-1-95,679-740-220-32-806-597-575-95,679-740-220-32-806-1-595-575-1-95,medium,"single detached tick before stem sign = 1 + 595, not 597; tick before 95 = 1"
+395,3442,1,520-33-705-240,520-32-705-240,520-33-705-240,high,three strokes counted = 33
+395,3443,1,740-690-435,740-690-436,740-690-435,high,zigzag matches 435 drawing
+396,3447,1,740-32-000,740-33-000,740-33-000,high,three strokes by pixel profile = 33
+397,3461,1,527-554-1-293-190,527-554-292-190,527-554-1-297-190,medium,neither: tick after 554 = 1 (A); chevron with extra leg = 297
+397,3465,1,241-154-590-706-253-732,241-156-590-706-794-732,241-156-590-706-794-732,high,diagonal braces = 156; oval with four arms = 794
+397,3467,1,861-293-590-520-70-503,861-292-590-520-70-503,861-292-590-520-70-503,medium,"three nested chevron lines, no extra leg = 292"
+397,3470,1,390-35-140-000,390-5-140-000,390-5-140-000,high,"five short half-height strokes = 5, not full-height 35"
+399,3487,1,520-741-253-324,520-1-741-794-324,520-1-741-794-324,medium,detached tick before 741 = 1 (no 74x variant has it); oval with four arms = 794
+399,3487,2,874-540-350,874-543-350,874-543-350,high,bow-tie with inner vertical line = 543
+399,3488,1,855-293-892,855-292-892,855-297-892,medium,neither: pointed chevron with extra leg = 297
+399,3494,1,154-390-390-390-390,156-390-390-390-390,156-390-390-390-390,high,ear-mark top plus diagonal braces = 156
+400,3497,1,900-388,920-388,920-388,high,arc with small loop = 920
+400,3499,1,401-65,400-400-65,401-65,low,E pair spacing matches 401 drawing; 400-400 possible
+400,3503,1,740-717-240-2-820,740-717-241-2-820,740-717-240-2-820,high,"crossed top arms, no side ticks = 240"
+401,3517,1,740-690-435-255-233,740-690-436-255-233,740-690-435-255-233,high,zigzag matches 435 drawing
+401,3519,1,232-226-32-2-168-32,232-220-32-2-168-32,232-220-32-2-168-32,high,ticks belong to sign 1 (232); sign 2 plain = 220
+402,3529,1,231-72-2-270-634-32,231-72-2-270-635-32,231-72-2-270-633-32,high,"neither: bold box, 4 top and 3 bottom ticks = 633"
+402,3529,2,520-33-705-220-32,520-32-705-220-32,520-33-705-220-32,high,three strokes counted = 33

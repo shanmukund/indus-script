@@ -1,0 +1,14 @@
+p299 id2201: agreed 000-34-705 may be 000-35-705 (5 strokes after hatched block?) - recheck
+p177/p221 ids 1278,1279: agreed 405 may be 407 (same glyph as 1300) - recheck
+p131 id818: 34-31 vs 35 low
+p239 id3934: 8 strokes -> 36-32 low
+p146 id932 low; p142? ; p161 id1066 low
+Recurring families to harmonize corpus-wide: 405/407/408; 229/240/253; 151/154/156; 805/806/803; 615-615 vs 617 and other pairs (698,697,893,381,792,791,821,519,56); 140/148/158; 901/920/921; 742/745/748/752; 33/34 next to hatched blocks; lone tick 1/2 vs part of sign
+Recapture list: p137 (after id 860), p177 (id 1291), p182 (id 1340 line 1), p221 (after id 1755), p228 (id 1810 line 1)
+RULE CANDIDATE: paired grids - single 615 is 3x4 cells; 617 halves are 3x5. A pair of 3x5 grids => 617 regardless of gap. Verify against chart drawings in final pass.
+E-comb: book often draws 3 or 4 arms; chart 400 has 5, 402 exists - check which number fits each arm count in final pass.
+KEY: adjudicator found the book prints the SAME drawings as the Wells chart: correct sign scores 0.97-0.999 image correlation vs candidates. => Final pass should be a deterministic code check: segment each text cell into sign glyphs, correlate each with all chart drawings, flag every token where the transcribed number is not the top match (or margin small). Also 156 vs 154 spot check (agreed rows).
+- 617 sweep: rows both readers agreed as 615-615 never reached an adjudicator (e.g. 3374, 3454). Check every agreed 615-615 in the corpus by grid count (3x5 pair = 617).
+- 401 vs 400-400 (3360, 3499, 2222): spacing ambiguous; harmonise in final pass.
+- Chevron family 292/293/297: extra leg = 297; re-check agreed rows.
+- 435 vs 436 zigzag: adjudication 388-402 found 435 each time; re-check agreed rows.

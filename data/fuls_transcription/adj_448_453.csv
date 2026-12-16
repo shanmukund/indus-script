@@ -1,0 +1,4 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+451,3889,1,740-740-1-550-467,740-741-550-467,740-740-1-550-467,high,both jars pointed-base 740 (no mid tick of 741); separate short stroke 001 before X 550
+452,3894,1,555-233-2-820,550-233-2-820,555-233-2-820,high,"X has extra short stroke at bottom right = 555, not plain 550"
+453,5231,1,405-90,407-90,405-90,medium,"left arm long to top, right arm straight with two short prongs = 405; 407 has short left arm and hooked right tip"
