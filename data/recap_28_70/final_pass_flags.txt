@@ -1,0 +1,34 @@
+p299 id2201: agreed 000-34-705 may be 000-35-705 (5 strokes after hatched block?) - recheck
+p177/p221 ids 1278,1279: agreed 405 may be 407 (same glyph as 1300) - recheck
+p131 id818: 34-31 vs 35 low
+p239 id3934: 8 strokes -> 36-32 low
+p146 id932 low; p142? ; p161 id1066 low
+Recurring families to harmonize corpus-wide: 405/407/408; 229/240/253; 151/154/156; 805/806/803; 615-615 vs 617 and other pairs (698,697,893,381,792,791,821,519,56); 140/148/158; 901/920/921; 742/745/748/752; 33/34 next to hatched blocks; lone tick 1/2 vs part of sign
+Recapture list: p137 (after id 860), p177 (id 1291), p182 (id 1340 line 1), p221 (after id 1755), p228 (id 1810 line 1)
+RULE CANDIDATE: paired grids - single 615 is 3x4 cells; 617 halves are 3x5. A pair of 3x5 grids => 617 regardless of gap. Verify against chart drawings in final pass.
+E-comb: book often draws 3 or 4 arms; chart 400 has 5, 402 exists - check which number fits each arm count in final pass.
+KEY: adjudicator found the book prints the SAME drawings as the Wells chart: correct sign scores 0.97-0.999 image correlation vs candidates. => Final pass should be a deterministic code check: segment each text cell into sign glyphs, correlate each with all chart drawings, flag every token where the transcribed number is not the top match (or margin small). Also 156 vs 154 spot check (agreed rows).
+- 617 sweep: rows both readers agreed as 615-615 never reached an adjudicator (e.g. 3374, 3454). Check every agreed 615-615 in the corpus by grid count (3x5 pair = 617).
+- 401 vs 400-400 (3360, 3499, 2222): spacing ambiguous; harmonise in final pass.
+- Chevron family 292/293/297: extra leg = 297; re-check agreed rows.
+- 435 vs 436 zigzag: adjudication 388-402 found 435 each time; re-check agreed rows.
+- 910 corner-tick rule (adj 373-387): an extra short stroke beside 910's corner tick = numeral 1. Re-check Kalibangan K-419 (id 5334, p271), agreed as 740-910-2-000, probably 740-910-1-000.
+- 617 sweep candidates (adj 418-432): 3778-3781, 3782 line 2, 3818, 3735 (p423 grids look 3x5).
+- 423 vs 424: ID 3000 (adj 358-372) read 423-3-1-900-740-690-435-255; ID 3741 (adj 418-432) read 424 for the same text. Compare both glyphs side by side.
+- 3074: 297 chosen for a glyph with 2 top lines and 4 legs; recheck.
+- 3693: reader B said 3x4 grids; adjudicator measured 3x5 twice and coded 617. Confirm in the 617 sweep.
+- 401 vs 400-400 also 3559 line 2.
+- New look-alike families from verify 71-85 (check corpus-wide on agreed rows): 140 vs 228/158 (crossed loops over figure); 705 vs 707 (plain shaft, no triangle); 706 vs 712/704 (shaft ends in small oval); 692 vs 690 (outlined X closed at ends); 519 (detached arrowheads); 103 (figure in wavy brackets).
+- 319 (p78) low: last sign bracket + separate short stroke read 900-1.
+- Verify 86-100: 505 L1 low (805 vs 806). Second look: 498/1 (146 -> 90-892, one sign became two), 431/1 (3 vs 33), 433/1 last 32, 405 at 409/2, 430/1, 502/1. Family 761 vs 711 (plain jar posts = 711).
+- 617 sweep DONE: 35 pairs -> 617 (sweep617_result.csv), apply at assembly. Not checked: p43 ID 137 (pages 28-49 verifier covers it). 1063 still open (745 vs 742). Independently eyeballed pairs_0.png: grids are 3x5.
+- CONFLICT 125 vs 90-892 vs 146: verify 50-70 merged figure+D-with-diagonal into single 125 (4280,3769,4155,5219); verify 86-100 split 498/1 into 90-892. Settle by drawing 125 and harmonise corpus-wide.
+- 805/806 rule correction (verify 50-70): per sharp drawings 805 = shallow fan of tines pointing up, 806 = steeper comb with tines turned sideways; 803 = upright symmetric fork; 804 = with corner marks. Re-check all 805/806 rows against drawings, not the "tines right" shorthand.
+- Families from 50-70: 229 -> 240 (raised V arms, 12 rows); 242 (crossbar); 760 vs 775/781 (Y-tipped sides); 906 for )(; 519 vs 515-515; 893 double D; 100 vs 98 (forked head strokes); 130 vs 133 (hand-held comb). Stray tick left of 740 handle treated as part of jar (4265, 4274 medium).
+- SETTLED from drawings (checked by main session): 125 = figure whose arm JOINS a straight-backed D with diagonal; 90-892 = same two shapes NOT touching; 146 = figure holding an arc with no straight back. Re-check 498/1 for contact.
+- SETTLED from drawings: 803 = upright symmetric 3-tine fork in oval; 804 = 803 plus four corner ticks outside; 805 = tines rising from a slanted bar (fan up-right); 806 = hooked spine with tines turned sideways (backward-E look). My earlier "tines pointing right = 806" shorthand was imprecise; every 805/806 call goes to the coded template check.
+- Verify 28-49: 100/261 changed, ~115 medium (low-res early captures). Low: row 40 p32 (428). 806-for-805 calls there used the old shorthand -> coded check. 514 (2942) and 547 (4201) checked only against old list.
+- Recapture: 860 L3 (p137) = 154-3 confirmed; 1291 (p177) = 817 confirmed, row complete.
+- Recapture: 1340 L1 (p182) = 33 confirmed.
+- Recapture: 1755 (p221) printed identical to 1754; reading confirmed.
+- Recapture: 1810 L1 (p228) = 700-32 confirmed. All five cut-off rows now verified on full captures; no changes.

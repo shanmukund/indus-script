@@ -37,5 +37,5 @@ Build: `scripts/assemble_corpus.py`, then `scripts/apply_review.py`.
 
 ## Known gaps
 
-- Five rows were cut off the captures: pages 137, 177, 182, 221 and 228. Their readings come from the visible part of the row.
+- The five rows that were cut off the original captures (IDs 860, 1291, 1340, 1755 and 1810, on pages 137, 177, 182, 221 and 228) were confirmed on full recaptures.
 - Page 311 was read from separate images.
