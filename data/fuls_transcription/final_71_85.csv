@@ -1,0 +1,211 @@
+book_page,site,region,id,line,cisi,type,dir,cpl,symbol,cult,signs_final,changed,confidence,note
+71,Harappa,Inter-Riverine,255,1,H-1319,TAB:I,R/L,Y,None,None,400-678,N,high,
+71,Harappa,Inter-Riverine,256,1,H-1038,SEAL:S,R/L,N,Bull1:I,-,740-519-2-297-000,Y,medium,detached-caret arrow pair is single sign 519; capped chevron with extra leg 297
+71,Harappa,Inter-Riverine,257,1,H-1309,TAB:I,L/R,Y,None,None,700-32,N,high,
+71,Harappa,Inter-Riverine,257,2,H-1309,TAB:I,L/R,Y,None,None,156-176-741-60-920,N,high,
+71,Harappa,Inter-Riverine,258,1,H-1121,TAB:B,L/R,Y,None,None,400-520-220-16,N,high,
+71,Harappa,Inter-Riverine,258,2,H-1121,TAB:B,L/R,N,None,None,700-33-711-817-000,Y,high,three strokes by pixel columns; jar plain 711
+71,Harappa,Inter-Riverine,259,1,H-1051,SEAL:S,R/L,Y,Bull1:I,SAN,400-740-575-17-920-320-798-2-861,N,high,
+71,Harappa,Inter-Riverine,260,1,-,TAB:I,R/L,Y,None,None,700-33,N,high,
+71,Harappa,Inter-Riverine,260,2,-,TAB:I,R/L,Y,None,None,400-740-176,N,high,
+71,Harappa,Inter-Riverine,261,1,H-1052,SEAL:S,R/L,Y,Bull1,SAN,503-233-240,N,high,A reading confirmed
+71,Harappa,Inter-Riverine,262,1,H-1196,TAB:I,R/L,?,None,None,700-33,N,high,
+71,Harappa,Inter-Riverine,262,2,H-1196,TAB:I,R/L,N,None,None,000-1-31-790,Y,medium,short stroke touching hatched block counted as 1
+71,Harappa,Inter-Riverine,263,1,H-1293,TAB:I,R/L,?,None,None,700-34,N,high,
+71,Harappa,Inter-Riverine,263,2,H-1293,TAB:I,R/L,?,None,None,742-217,N,high,
+72,Harappa,Inter-Riverine,264,1,H-1287,TAB:I,R/L,Y,None,None,700-33,N,high,
+72,Harappa,Inter-Riverine,264,2,H-1287,TAB:I,R/L,Y,None,None,400-156-140-32,Y,high,third sign is 140 (crossed loops over figure)
+72,Harappa,Inter-Riverine,265,1,H-1273,TAB:I,R/L,Y,None,None,700-34,N,high,
+72,Harappa,Inter-Riverine,265,2,H-1273,TAB:I,R/L,Y,None,None,400-740-176,N,high,
+72,Harappa,Inter-Riverine,266,1,H-1158,TAB:I,L/R,Y,Gavi,None,400-740-760-605,N,high,
+72,Harappa,Inter-Riverine,267,1,-,TAB:I,L/R,N,None,None,000-700,N,high,
+72,Harappa,Inter-Riverine,267,2,-,TAB:I,L/R,Y,None,None,400-740-176,N,high,
+72,Harappa,Inter-Riverine,268,1,H-1188,TAB:I,R/L,Y,None,None,700-33,N,high,
+72,Harappa,Inter-Riverine,268,2,H-1188,TAB:I,R/L,N,None,None,869-000,N,high,
+72,Harappa,Inter-Riverine,269,1,H-1109,TAB:B,R/L,?,Phyt,None,740-390-590,N,high,
+72,Harappa,Inter-Riverine,270,1,H-1156,TAB:B,-,Y,None,None,700-32,N,high,
+72,Harappa,Inter-Riverine,270,2,H-1156,TAB:B,-,Y,None,None,200-705-380,Y,high,"jar has plain shaft, no triangle: 705"
+72,Harappa,Inter-Riverine,271,1,H-1289,TAB:I,-,N,None,None,000,N,high,
+72,Harappa,Inter-Riverine,271,2,H-1289,TAB:I,-,?,None,None,455-710,N,high,
+73,Harappa,Inter-Riverine,272,1,H-1129,TAB:B,-,?,-,-,700,N,high,
+73,Harappa,Inter-Riverine,273,1,H-1102,TAB:B,R/L,Y,None,None,700-32,N,high,
+73,Harappa,Inter-Riverine,273,2,H-1102,TAB:B,R/L,Y,None,None,400-740-382,N,high,
+73,Harappa,Inter-Riverine,274,1,-,TAB:I,R/L,Y,None,None,700-34,N,high,
+73,Harappa,Inter-Riverine,274,2,-,TAB:I,R/L,Y,None,None,156-435-255,Y,high,zigzag matches 435; hatched fish 255
+73,Harappa,Inter-Riverine,275,1,-,TAB:I,-,N,None,None,000,N,high,
+73,Harappa,Inter-Riverine,275,2,-,TAB:I,R/L,N,None,None,700-000,N,high,
+73,Harappa,Inter-Riverine,277,1,H-1184,TAB:I,R/L,?,None,None,520-220,N,high,
+73,Harappa,Inter-Riverine,277,2,H-1184,TAB:I,R/L,N,None,None,000-892-413,N,high,
+73,Harappa,Inter-Riverine,279,1,H-1167,TAB:I,-,N,None,None,817-000,N,high,
+73,Harappa,Inter-Riverine,280,1,-,TAB:B,R/L,Y,Bull,SAN,700-32,N,high,
+73,Harappa,Inter-Riverine,280,2,-,TAB:B,R/L,Y,Bull,SAN,740-904-240-2-817,N,high,
+73,Harappa,Inter-Riverine,281,1,H-1331,TAB:I,R/L,Y,None,None,400-98,N,high,
+73,Harappa,Inter-Riverine,282,1,H-1330,TAB:I,R/L,Y,None,None,700-32,N,high,
+74,Harappa,Inter-Riverine,282,2,H-1330,TAB:I,R/L,Y,None,None,520-220,N,high,
+74,Harappa,Inter-Riverine,283,1,H-1349,TAB:I,R/L,?,Bult,None,33-700,N,high,
+74,Harappa,Inter-Riverine,283,2,H-1349,TAB:I,-,N,Bult,None,80-000,N,high,
+74,Harappa,Inter-Riverine,284,1,H-1030,SEAL:S,R/L,Y,Bull1:W,RAF,95-740-103-2-861,Y,high,figure in wavy brackets is single sign 103
+74,Harappa,Inter-Riverine,285,1,-,TAB:I,R/L,N,None,None,000-33,N,high,A reading confirmed
+74,Harappa,Inter-Riverine,285,2,-,TAB:I,R/L,?,None,None,740-840,N,high,
+74,Harappa,Inter-Riverine,286,1,H-1272,TAB:I,R/L,N,None,None,000-33,N,high,A reading confirmed
+74,Harappa,Inter-Riverine,286,2,H-1272,TAB:I,R/L,N,None,None,740-000,N,high,
+74,Harappa,Inter-Riverine,287,1,H-1179,TAB:I,-,N,None,None,000-000,N,high,
+74,Harappa,Inter-Riverine,287,2,H-1179,TAB:I,L/R,N,None,None,868-435-255-000,Y,high,zigzag 435
+74,Harappa,Inter-Riverine,288,1,H-1402,POT:T:g,R/L,Y,None,None,740-798-820,N,high,
+74,Harappa,Inter-Riverine,289,1,-,POT:T:g,R/L,N,None,None,740-000-828,N,high,
+74,Harappa,Inter-Riverine,290,1,H-1112,TAB:B,R/L,Y,None,None,33-700,N,high,
+74,Harappa,Inter-Riverine,290,2,H-1112,TAB:B,R/L,N,None,None,520-000-255,N,high,hatched fish 255
+75,Harappa,Inter-Riverine,291,1,-,TAB:B,R/L,Y,Gavi,None,740-407-590-690-435-255-920-318-220-415-803,Y,high,zigzag 435
+75,Harappa,Inter-Riverine,292,1,H-1032,SEAL:S,R/L,Y,Bull1:W,SAN,740-100-140-3,Y,high,third sign 140
+75,Harappa,Inter-Riverine,293,1,H-1033,SEAL:S,R/L,Y,Bull1:W,-,220-500-520-2-862-32,N,high,triangle with plain vertical 500
+75,Harappa,Inter-Riverine,294,1,H-161,SEAL:R,R/L,Y,None,None,740-760-515-921-315-233,N,medium,fish has crossbar 233
+75,Harappa,Inter-Riverine,295,1,H-1187,TAB:I,R/L,Y,Bult,None,824-892-413,N,high,
+75,Harappa,Inter-Riverine,295,2,H-1187,TAB:I,R/L,Y,Bult,None,740-924,N,high,
+75,Harappa,Inter-Riverine,296,1,H-1058,SEAL,R/L,N,-,-,740-19-2-000,N,high,
+75,Harappa,Inter-Riverine,297,1,H-874,TAB:B,R/L,Y,None,None,520-233-240,N,high,fish has crossbar 233
+75,Harappa,Inter-Riverine,297,2,H-874,TAB:B,R/L,Y,None,None,400-740-455,N,high,
+75,Harappa,Inter-Riverine,298,1,-,TAB:I,R/L,N,Bult,None,000-000-000,N,high,
+75,Harappa,Inter-Riverine,298,2,-,TAB:I,R/L,N,Bult,None,400-740-000-000,Y,medium,hatched block width equals two blocks
+75,Harappa,Inter-Riverine,299,1,H-400,SEAL:S,-,?,Bull1,-,407,N,high,
+75,Harappa,Inter-Riverine,300,1,-,TAB:B,R/L,Y,None,None,740-48-741-851,N,high,
+75,Harappa,Inter-Riverine,300,2,-,TAB:B,R/L,Y,None,None,700-33-711-335-575-413,Y,high,three strokes by pixel columns; jar plain 711
+76,Harappa,Inter-Riverine,301,1,H-1278,TAB:I,R/L,?,None,None,700-31,N,high,
+76,Harappa,Inter-Riverine,301,2,H-1278,TAB:I,L/R,N,None,None,400-740-000,N,high,
+76,Harappa,Inter-Riverine,302,1,H-1152,TAB:B,R/L,?,None,None,220-700,N,high,
+76,Harappa,Inter-Riverine,302,2,H-1152,TAB:B,R/L,?,None,None,740-840,N,high,
+76,Harappa,Inter-Riverine,303,1,H-1043,SEAL:S,R/L,Y,Bull1:W,HBF,156-760-220-3-2-861,N,high,diagonal braces 156
+76,Harappa,Inter-Riverine,304,1,H-1190,TAB:I,R/L,?,None,None,255-33,N,high,hatched fish 255
+76,Harappa,Inter-Riverine,304,2,H-1190,TAB:I,R/L,?,None,None,416-590-33,N,high,
+76,Harappa,Inter-Riverine,305,1,H-1113,TAB:B,NR,Y,None,None,413,N,high,
+76,Harappa,Inter-Riverine,305,2,H-1113,TAB:B,NR,Y,None,None,692,Y,high,outlined X with closed ends 692
+76,Harappa,Inter-Riverine,306,1,H-1080,SEAL:R,R/L,Y,None,None,740-100-176,N,high,figure matches 100
+76,Harappa,Inter-Riverine,307,1,H-1122,TAB:B,-,?,None,None,34,N,high,
+76,Harappa,Inter-Riverine,307,2,H-1122,TAB:B,R/L,N,None,None,000-760-382,N,high,
+76,Harappa,Inter-Riverine,308,1,-,TAB:I,R/L,Y,None,None,700-33,N,high,
+76,Harappa,Inter-Riverine,308,2,-,TAB:I,R/L,N,None,None,000-220,N,high,
+77,Harappa,Inter-Riverine,309,1,-,TAB:I,L/R,Y,Pipal,None,740-785-4,Y,high,jar with three round-headed stalks 785
+77,Harappa,Inter-Riverine,310,1,H-911,TAB:I,R/L,Y,None,None,33-255,N,high,hatched fish 255
+77,Harappa,Inter-Riverine,310,2,H-911,TAB:I,R/L,Y,None,None,416-590-33,N,high,
+77,Harappa,Inter-Riverine,311,1,H-1192,TAB:I,R/L,Y,None,None,700-220-4,N,high,
+77,Harappa,Inter-Riverine,311,2,H-1192,TAB:I,R/L,Y,None,None,400-740-767-220-416,N,high,
+77,Harappa,Inter-Riverine,312,1,H-1491,POT:T:g,NR,Y,None,None,39,N,high,
+77,Harappa,Inter-Riverine,313,1,H-1123,TAB:B,R/L,Y,None,None,700-32,N,high,
+77,Harappa,Inter-Riverine,313,2,H-1123,TAB:B,R/L,Y,None,None,525-550-220,N,high,
+77,Harappa,Inter-Riverine,314,1,H-524,SEAL:S,R/L,?,Bull,-,740-441,N,high,
+77,Harappa,Inter-Riverine,315,1,H-1517,ROD,R/L,Y,None,None,407-5-2,N,high,
+77,Harappa,Inter-Riverine,316,1,-,TAB:B,R/L,Y,None,None,33-700,N,high,
+77,Harappa,Inter-Riverine,316,2,-,TAB:B,R/L,Y,None,None,740-904-240,N,high,
+77,Harappa,Inter-Riverine,317,1,H-1321,TAB:B,R/L,Y,None,None,700-32,N,high,
+77,Harappa,Inter-Riverine,317,2,H-1321,TAB:B,R/L,Y,None,None,400-226-32,Y,medium,fish has no inner bar: 226
+78,Harappa,Inter-Riverine,318,1,H-1028,SEAL:S,R/L,Y,Bull1:W,SAN,220-16,N,high,
+78,Harappa,Inter-Riverine,319,1,H-1077,SEAL:R,R/L,Y,None,None,400-255-400-165-900-1,Y,low,bracket plain with separate short stroke at top right; not 903 tines
+78,Harappa,Inter-Riverine,320,1,H-1506,MISC,R/L,?,None,None,820-595-32-115-550,N,high,
+78,Harappa,Inter-Riverine,322,1,H-1027,SEAL:S,R/L,Y,Bull1:W,SAN,520-33-706-231-415-803,Y,medium,jar shaft ends in small oval 706; fish has inner bar 231
+78,Harappa,Inter-Riverine,323,1,H-1421,POT:T:g,R/L,?,None,None,2-861,N,high,
+78,Harappa,Inter-Riverine,324,1,H-1789,TAB:B,R/L,N,None,?AN,400-740-000,N,high,
+78,Harappa,Inter-Riverine,325,1,-,POT:T:g,R/L,N,None,None,000-740,N,high,
+78,Harappa,Inter-Riverine,326,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+78,Harappa,Inter-Riverine,327,1,H-2399,POT:T:g,NR,Y,None,None,740,N,high,
+78,Harappa,Inter-Riverine,328,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+78,Harappa,Inter-Riverine,329,1,-,POT:T:g,R/L,?,None,None,155-33,N,high,A reading confirmed
+78,Harappa,Inter-Riverine,330,1,-,POT:T:g,NR,Y,None,None,700,N,high,
+78,Harappa,Inter-Riverine,331,1,H-1557,POT:T:g,NR,Y,None,None,31,N,high,
+78,Harappa,Inter-Riverine,332,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+79,Harappa,Inter-Riverine,333,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+79,Harappa,Inter-Riverine,334,1,-,POT:T:g,NR,Y,None,None,34,N,high,
+79,Harappa,Inter-Riverine,335,1,-,POT:T:g,NR,Y,None,None,550,N,high,
+79,Harappa,Inter-Riverine,336,1,-,POT:T:g,NR,?,None,None,705,Y,high,plain shaft jar 705
+79,Harappa,Inter-Riverine,337,1,-,POT:T:g,NR,Y,None,None,33,N,high,
+79,Harappa,Inter-Riverine,338,1,-,POT:T:g,R/L,N,None,None,740-66-90-400,N,high,A reading confirmed
+79,Harappa,Inter-Riverine,339,1,-,POT:T:g,NR,Y,None,None,1,N,high,
+79,Harappa,Inter-Riverine,340,1,-,POT:T:g,NR,Y,None,None,1,N,high,
+79,Harappa,Inter-Riverine,341,1,-,POT:T:g,NR,Y,None,None,2,N,high,
+79,Harappa,Inter-Riverine,342,1,-,POT:T:g,NR,Y,None,None,2,N,high,
+79,Harappa,Inter-Riverine,343,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+79,Harappa,Inter-Riverine,344,1,-,POT:T:g,NR,Y,None,None,4,N,high,
+79,Harappa,Inter-Riverine,345,1,-,POT:T:g,NR,Y,None,None,3,N,high,
+79,Harappa,Inter-Riverine,346,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+80,Harappa,Inter-Riverine,347,1,-,POT:T:g,NR,Y,None,None,33,N,high,
+80,Harappa,Inter-Riverine,348,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+80,Harappa,Inter-Riverine,349,1,-,POT:T:g,NR,Y,None,None,2,N,high,
+80,Harappa,Inter-Riverine,350,1,-,POT:T:g,NR,Y,None,None,2,N,high,
+80,Harappa,Inter-Riverine,351,1,-,POT:T:g,NR,Y,None,None,31,N,high,
+80,Harappa,Inter-Riverine,352,1,-,POT:T:g,NR,Y,None,None,31,N,high,
+80,Harappa,Inter-Riverine,353,1,-,POT:T:g,NR,Y,None,None,4,N,high,
+80,Harappa,Inter-Riverine,354,1,-,POT:T:g,NR,Y,None,None,33,N,high,
+80,Harappa,Inter-Riverine,355,1,-,POT:T:g,NR,Y,None,None,31-999-32,N,high,
+80,Harappa,Inter-Riverine,356,1,-,POT:T:g,NR,Y,None,None,2,N,high,
+80,Harappa,Inter-Riverine,357,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+80,Harappa,Inter-Riverine,358,1,-,POT:T:g,NR,Y,None,None,31,N,high,
+80,Harappa,Inter-Riverine,359,1,-,POT:T:g,NR,Y,None,None,33,N,high,
+80,Harappa,Inter-Riverine,360,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+81,Harappa,Inter-Riverine,361,1,-,POT:T:g,NR,Y,None,None,4,N,high,
+81,Harappa,Inter-Riverine,362,1,-,POT:T:g,-,N,None,None,3-000,N,high,
+81,Harappa,Inter-Riverine,363,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+81,Harappa,Inter-Riverine,364,1,-,POT:T:g,-,Y,None,None,3,N,high,
+81,Harappa,Inter-Riverine,364,2,-,POT:T:g,-,Y,None,None,3,N,high,
+81,Harappa,Inter-Riverine,365,1,-,POT:T:g,NR,Y,None,None,698,Y,medium,paired V jars match single sign 698
+81,Harappa,Inter-Riverine,366,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+81,Harappa,Inter-Riverine,367,1,-,POT:T:g,NR,Y,None,None,32,N,high,
+81,Harappa,Inter-Riverine,368,1,-,POT:T:g,R/L,N,None,None,400-520-000,N,high,
+81,Harappa,Inter-Riverine,369,1,H-2181,TAB:I,NR,?,None,None,687,N,high,
+81,Harappa,Inter-Riverine,369,2,H-2181,TAB:I,R/L,?,None,None,740-630,N,high,A reading confirmed
+81,Harappa,Inter-Riverine,370,1,H-2016,TAB:B,R/L,Y,None,None,317-740-335-740-176-2-920-491,N,high,A reading confirmed
+81,Harappa,Inter-Riverine,370,2,H-2016,TAB:B,R/L,Y,None,None,700-32-740-335-575-413,N,high,
+81,Harappa,Inter-Riverine,371,1,H-1771,TAB:B,L/R,Y,Goat:4,None,700-32,N,high,
+82,Harappa,Inter-Riverine,371,2,H-1771,TAB:B,L/R,Y,Goat:4,None,740-31-1-140,Y,high,last sign 140
+82,Harappa,Inter-Riverine,372,1,H-1715,SEAL:R,NR,Y,None,None,47,N,high,
+82,Harappa,Inter-Riverine,373,1,H-1924,TAB:B,R/L,Y,None,None,33-700,N,high,
+82,Harappa,Inter-Riverine,373,2,H-1924,TAB:B,R/L,Y,None,None,550-3-435,Y,high,zigzag 435
+82,Harappa,Inter-Riverine,374,1,H-1893,TAB:B,R/L,N,None,None,000-151-97-1-820,Y,medium,frame with post above and diagonal braces 151
+82,Harappa,Inter-Riverine,374,2,H-1893,TAB:B,R/L,Y,None,None,390-3-60-550,N,high,
+82,Harappa,Inter-Riverine,375,1,H-1881,TAB:B,R/L,Y,None,None,700-36,N,high,
+82,Harappa,Inter-Riverine,375,2,H-1881,TAB:B,R/L,Y,None,None,415-700-33-171,N,high,A reading confirmed
+82,Harappa,Inter-Riverine,376,1,H-1800,TAB:B,R/L,?,None,None,700-33,N,high,
+82,Harappa,Inter-Riverine,376,2,H-1800,TAB:B,R/L,N,None,None,400-740-390-000,N,high,
+82,Harappa,Inter-Riverine,377,1,H-1878,TAB:B,-,Y,None,None,33-700,N,high,
+82,Harappa,Inter-Riverine,377,2,H-1878,TAB:B,R/L,Y,None,None,167-705,Y,high,plain shaft jar 705
+82,Harappa,Inter-Riverine,378,1,H-1776,TAB:B,R/L,Y,Elep,None,740-390-590-60-550,N,high,
+82,Harappa,Inter-Riverine,379,1,H-1996,TAB:B,R/L,Y,None,None,407-5,N,high,
+83,Harappa,Inter-Riverine,380,1,H-1848,TAB:B,-,N,None,None,000-34,N,high,
+83,Harappa,Inter-Riverine,380,2,H-1848,TAB:B,R/L,N,None,None,740-636-000,N,high,
+83,Harappa,Inter-Riverine,381,1,H-1900,TAB:B,-,N,Maze,None,000,N,high,
+83,Harappa,Inter-Riverine,381,2,H-1900,TAB:B,R/L,N,Maze,None,000-60-692,Y,high,outlined X 692
+83,Harappa,Inter-Riverine,382,1,H-1894,TAB:B,R/L,Y,None,None,700-34,N,high,
+83,Harappa,Inter-Riverine,382,2,H-1894,TAB:B,R/L,Y,None,None,400-740-61-140,Y,high,long / with detached short stroke 61; last sign 140
+83,Harappa,Inter-Riverine,383,1,H-1773,TAB:B,L/R,Y,Goat:4,None,700-32,N,high,
+83,Harappa,Inter-Riverine,383,2,H-1773,TAB:B,L/R,Y,Goat:4,None,740-31-1-140,Y,high,last sign 140
+83,Harappa,Inter-Riverine,384,1,H-2578,BNGL,NR,Y,None,None,790,N,high,
+83,Harappa,Inter-Riverine,385,1,H-95,SEAL,-,?,Hare,None,200,N,high,
+83,Harappa,Inter-Riverine,386,1,H-1853,TAB:B,R/L,Y,None,None,700-32,N,high,
+83,Harappa,Inter-Riverine,386,2,H-1853,TAB:B,R/L,Y,None,None,400-617-829,Y,high,two side-by-side 3x5 grids are single sign 617
+83,Harappa,Inter-Riverine,387,1,H-1847,TAB:B,-,N,None,None,000-700,N,high,
+83,Harappa,Inter-Riverine,387,2,H-1847,TAB:B,-,N,None,None,000-000-000,N,high,
+84,Harappa,Inter-Riverine,388,1,H-1874,TAB:B,R/L,Y,None,None,700-34,N,high,
+84,Harappa,Inter-Riverine,388,2,H-1874,TAB:B,R/L,N,None,None,2-220-455-000,N,high,
+84,Harappa,Inter-Riverine,389,1,H-2049,TAB:I,R/L,Y,Bult,None,167-705,Y,high,plain shaft jar 705
+84,Harappa,Inter-Riverine,390,1,H-2063,TAB:I,R/L,Y,None,None,868-706-590,Y,medium,jar shaft ends in small oval 706
+84,Harappa,Inter-Riverine,390,2,H-2063,TAB:I,R/L,Y,None,None,400-156-435-255,Y,high,zigzag 435
+84,Harappa,Inter-Riverine,391,1,H-2041,TAB:I,-,N,Fish,None,100-000,Y,medium,"figure with raised arms matches 100, not 105 or 98"
+84,Harappa,Inter-Riverine,392,1,H-1858,TAB:B,R/L,Y,None,None,33-700,N,high,
+84,Harappa,Inter-Riverine,392,2,H-1858,TAB:B,R/L,Y,None,None,400-137,N,high,A reading confirmed
+84,Harappa,Inter-Riverine,393,1,H-1981,TAB:B,R/L,Y,Tri4,None,700-34,N,high,
+84,Harappa,Inter-Riverine,393,2,H-1981,TAB:B,R/L,N,Tri4,None,000-4-745-590,N,high,three ticks in jar 745
+84,Harappa,Inter-Riverine,394,1,H-1987,TAB:B,R/L,Y,None,None,700-34,N,high,
+84,Harappa,Inter-Riverine,394,2,H-1987,TAB:B,R/L,Y,None,None,390-4-455-371-741-590,N,high,
+84,Harappa,Inter-Riverine,395,1,H-1994,TAB:B,-,Y,None,None,700-33,N,high,
+84,Harappa,Inter-Riverine,395,2,H-1994,TAB:B,-,Y,None,None,200-705-380,Y,high,plain shaft jar 705
+85,Harappa,Inter-Riverine,396,1,H-1877,TAB:B,R/L,Y,None,None,34-700,N,high,
+85,Harappa,Inter-Riverine,396,2,H-1877,TAB:B,R/L,Y,None,None,400-775-516,Y,medium,jar with loops on both arms 775
+85,Harappa,Inter-Riverine,397,1,H-2141,TAB:I,R/L,Y,None,None,700-34,N,high,
+85,Harappa,Inter-Riverine,397,2,H-2141,TAB:I,R/L,Y,None,None,565-740-176-231,N,high,A reading confirmed
+85,Harappa,Inter-Riverine,398,1,H-1962,TAB:B,R/L,N,Gavi,None,000-740-904-240,N,high,
+85,Harappa,Inter-Riverine,399,1,H-1901,TAB:B,-,?,None,None,32,N,high,
+85,Harappa,Inter-Riverine,399,2,H-1901,TAB:B,R/L,?,None,None,60-692,Y,high,outlined X 692
+85,Harappa,Inter-Riverine,400,1,H-1772,TAB:B,R/L,Y,Goat:4,None,700-32,N,high,
+85,Harappa,Inter-Riverine,400,2,H-1772,TAB:B,L/R,Y,Goat:4,None,740-31-1-140,Y,high,last sign 140
+85,Harappa,Inter-Riverine,401,1,H-2003,TAB:B,R/L,Y,Mult,None,390-4-2-817,N,high,
+85,Harappa,Inter-Riverine,402,1,H-2015,TAB:B,L/R,N,None,None,33-705-235-000,Y,high,plain shaft jar 705
+85,Harappa,Inter-Riverine,402,2,H-2015,TAB:B,L/R,Y,None,None,520-33-705-235-832-2-817,Y,medium,plain shaft jar 705; oval with single dash 832
+85,Harappa,Inter-Riverine,403,1,H-1920,TAB:B,R/L,Y,None,None,740-515-126,Y,high,bow-and-figure sign 126
+85,Harappa,Inter-Riverine,404,1,H-2164,TAB:I,-,?,None,None,700,N,high,

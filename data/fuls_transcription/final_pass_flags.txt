@@ -18,3 +18,5 @@ KEY: adjudicator found the book prints the SAME drawings as the Wells chart: cor
 - 3074: 297 chosen for a glyph with 2 top lines and 4 legs; recheck.
 - 3693: reader B said 3x4 grids; adjudicator measured 3x5 twice and coded 617. Confirm in the 617 sweep.
 - 401 vs 400-400 also 3559 line 2.
+- New look-alike families from verify 71-85 (check corpus-wide on agreed rows): 140 vs 228/158 (crossed loops over figure); 705 vs 707 (plain shaft, no triangle); 706 vs 712/704 (shaft ends in small oval); 692 vs 690 (outlined X closed at ends); 519 (detached arrowheads); 103 (figure in wavy brackets).
+- 319 (p78) low: last sign bracket + separate short stroke read 900-1.
