@@ -1,0 +1,131 @@
+{
+ "lines": 5626,
+ "tokens": 17974,
+ "family_pairs": 377,
+ "A_grid": {
+  "bases_with_stroke_marks": 97,
+  "bases_with_2plus": 26,
+  "fill_among_2plus": 0.351,
+  "bases_per_mark": {
+   "cap": 9,
+   "crossing": 22,
+   "inner_bar": 30,
+   "loop": 22,
+   "tick_inside": 14,
+   "tick_outside": 5,
+   "ticks_around": 18,
+   "ticks_inside": 24
+  },
+  "tamil_reference": "18 consonants x 12 vowel marks, fill 1.0"
+ },
+ "B_systematic": {
+  "observed_mean_jaccard": 0.216,
+  "p_value": 0.9239,
+  "n_marked_pairs": 179
+ },
+ "C_usage": {
+  "share_stroke_marked": 0.261,
+  "share_compound_marked": 0.286,
+  "share_bases_of_stroke_marks": 0.491,
+  "non_numeral_tokens": 14399
+ },
+ "D_same_slot_stroke": {
+  "pairs": 40,
+  "mean_share_of_random_signs_further_in_position": 0.515,
+  "mean_share_of_random_signs_further_in_neighbours": 0.696,
+  "note": "0.5 = no different from a random sign of similar frequency; near 1 = marked form behaves like its base"
+ },
+ "D_same_slot_compound": {
+  "pairs": 28,
+  "mean_share_of_random_signs_further_in_position": 0.545,
+  "mean_share_of_random_signs_further_in_neighbours": 0.554,
+  "note": "0.5 = no different from a random sign of similar frequency; near 1 = marked form behaves like its base"
+ },
+ "E_uyir_like": {
+  "never_marked_signs": 31,
+  "family_signs": 136,
+  "mean_start_share_never_minus_family": -0.084,
+  "p_value": 0.9641,
+  "top_never_marked_by_start_share": [
+   [
+    347,
+    10,
+    0.9
+   ],
+   [
+    413,
+    57,
+    0.77
+   ],
+   [
+    503,
+    82,
+    0.72
+   ],
+   [
+    391,
+    10,
+    0.5
+   ],
+   [
+    140,
+    110,
+    0.46
+   ],
+   [
+    243,
+    12,
+    0.42
+   ],
+   [
+    66,
+    17,
+    0.35
+   ],
+   [
+    519,
+    13,
+    0.33
+   ],
+   [
+    924,
+    10,
+    0.3
+   ],
+   [
+    354,
+    15,
+    0.29
+   ],
+   [
+    921,
+    16,
+    0.29
+   ],
+   [
+    798,
+    151,
+    0.28
+   ],
+   [
+    463,
+    19,
+    0.25
+   ],
+   [
+    61,
+    99,
+    0.25
+   ],
+   [
+    350,
+    48,
+    0.23
+   ]
+  ]
+ },
+ "direction_check": {
+  "jar740_share_first_printed": 0.245,
+  "jar740_share_last_printed": 0.033
+ }
+}

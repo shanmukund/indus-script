@@ -1,0 +1,596 @@
+sign,base,valid,mark,attached,better_base,note,source
+20,19,Y,other,N,,numeral 9 to 10: one more stroke in lower row (count increment),proposed
+39,577,N,,,37,nine long strokes (numeral); 577 is a jar between strokes; 37 (seven strokes) is the nearest stroke-group,proposed
+45,29,N,,,33,three long strokes with comb on the third; base is 33,proposed
+46,45,N,,,33,three strokes with forked twig; sibling of 45 (both 33 + branch),proposed
+58,41,N,,,,stroke-box-stroke frame; lacks 41's short middle stroke,proposed
+70,392,N,,,,arrow; 392 is a fork on a stem,proposed
+71,80,N,,,70,arrow 70 with crossbar on stem (crossing),proposed
+75,515,Y,loop,Y,,arrow apex closed into a loop; arms droop,proposed
+80,392,N,,,,X on stem vs fork on stem,proposed
+81,80,Y,other,Y,,small triangular pennant at left arm tip,proposed
+83,391,N,,,80,X-on-stem 80 under chevron cap,proposed
+84,83,N,,,80,80 under rounded arch (not chevron),proposed
+93,98,N,,,90,man 90 with tick between legs (tick_outside),proposed
+94,90,Y,held_object,Y,,frame/table shape held at waist,proposed
+95,98,N,,,90,man 90 with one arm bent upward,proposed
+97,41,N,,,90,man 90 between two long strokes (enclosure),proposed
+98,90,Y,held_object,Y,,object across shoulder,proposed
+99,93,N,,,90,man 90 with extra stroke from hip (branch),proposed
+100,98,N,,,90,man 90 with raised prongs at head/arms (branch),proposed
+105,100,N,,,90,man 90 with cap-like object on head,proposed
+106,107,N,,,90,man 90 with striped cap on head; 107 has a different head object and raised arm,proposed
+107,100,N,,,95,man with raised arm (95) plus hook object at head,proposed
+112,145,N,,,111,man holding U (111) with a stroke inside the U,proposed
+113,111,N,,,90,man holding hatched curved object (held_object of 90),proposed
+117,112,N,,,90,man holding oval shield (held_object of 90),proposed
+121,133,N,,,90,man holding hatched bow (held_object of 90),proposed
+125,111,N,,,90,man with crossed D-shaped bow (held_object of 90),proposed
+128,130,N,,,90,differently drawn man holding loop object,proposed
+130,132,N,,,90,man holding trident; 132 holds a comb,proposed
+132,95,Y,held_object,Y,,raised arm of 95 carries comb teeth,proposed
+133,132,N,,,90,"man holding laddered staff, not a comb",proposed
+134,132,N,,,133,laddered staff on both arms (doubled object of 133),proposed
+135,98,N,,,90,man with crossing ticks on both arms,proposed
+136,94,N,,,90,man with toothed bar at waist and feet; 94's frame has only two legs,proposed
+137,93,N,,,90,man with crossed bar object at the legs,proposed
+139,93,N,,,90,man with crossed bar object at the legs (variant of 137),proposed
+142,95,N,,,90,man holding a long staff (held_object of 90),proposed
+143,142,Y,held_object,Y,,second staff on the other side,proposed
+144,142,Y,ticks_around,N,,four ticks at the corners,proposed
+145,132,N,,,90,man with four strokes beside the hand,proposed
+150,107,N,,,90,man 90 with box frame at shoulders,proposed
+151,154,N,,,,simpler than 154 (no headdress); 154 is not contained in 151,proposed
+152,645,N,,,90,man 90 with E-pronged headdress; 645 X is not the figure,proposed
+155,154,N,,,,variant of 154 (ovals joined to frame); nothing added,proposed
+156,154,Y,other,Y,,two diagonal struts inside the frame,proposed
+157,576,N,,,,man with headdress in frame with one pendant; 576 jar not present,proposed
+160,135,N,,,90,man with triangle head and triangles on arms,proposed
+165,790,N,,,,open curl; 790 closed oval not present,proposed
+166,165,Y,branch,Y,,short stroke on upper right of curl,proposed
+168,838,N,,,,arch with inner Y and hanging loops; different object,proposed
+170,791,Y,other,Y,169,two ovals joined by bar and flanked by slant strokes; 169 (ovals plus bar) is the closer base,proposed
+190,647,N,,,,oval with radiating legs; 647 asterisk not present,proposed
+192,190,Y,loop,N,,dot inside the body; legs drawn curved,proposed
+201,202,N,,,200,stacked double oval with ladder branch; 202's inner chevrons absent,proposed
+202,200,Y,ticks_inside,Y,,two short chevron strokes inside at the waist,proposed
+204,287,N,,,200,stacked double oval with fringe strokes top and bottom,proposed
+205,207,N,,,,variant: right leaves replaced by long double curve,proposed
+206,202,N,,,207,207 with fringe strokes on top,proposed
+208,207,N,,,,"variant: ovals with inner stroke, crossing curves on right",proposed
+209,207,N,,,,hatched variant with diagonal double lines; not 207 plus mark,proposed
+215,444,N,,,,three stacked circles; no shared shape with 444,proposed
+216,44,N,,,215,215 with a vertical line through the circles (crossing),proposed
+217,58,N,,,215,215 between two long strokes (enclosure),proposed
+223,425,N,,,220,fish 220 drawn in reverse inside a dark box (enclosure),proposed
+225,224,N,,,,fish between double strokes; 224's flagged stroke absent (siblings),proposed
+226,220,Y,ticks_around,N,,four ticks at the corners,proposed
+227,229,N,,,220,fish 220 with a second pair of fins (branch),proposed
+228,227,Y,branch,Y,,third pair of fins,proposed
+229,370,N,,,220,fish 220 with three ticks above the head,proposed
+230,229,N,,,220,fish 220 with attached fringe at the head (branch); 229's ticks are free,proposed
+231,220,Y,tick_inside,N,,one stroke inside the body,proposed
+232,226,Y,tick_inside,N,,one stroke inside the body,proposed
+233,220,Y,inner_bar,Y,,bar across the body,proposed
+234,226,Y,inner_bar,Y,,bar across the body,proposed
+236,235,Y,ticks_around,N,,four ticks at the corners,proposed
+240,220,Y,crossing,Y,,lines crossing at the head,proposed
+241,226,Y,crossing,Y,,lines crossing at the head,proposed
+242,227,N,,,240,crossed-head fish 240 with inner bar; lacks 227's double fins,proposed
+243,518,N,,,,hatched fish with tail under chevron cap; 518 has a stem,proposed
+244,385,N,,,,winged fish shape; 385 leaf not present,proposed
+266,264,N,,,,bird variant on a three-stroke stand; 264's triangle head absent,proposed
+268,264,N,,,,heavier drawing of the same hatched bird; nothing added,proposed
+269,267,N,,,,different hatched body in parentheses; 267 bird not contained,proposed
+272,268,Y,other,Y,,two fringed half-ovals on the right side of the bird,proposed
+279,518,N,,,,hatched curved body with feet; 518 arrow-leaf absent,proposed
+280,204,N,,,,bent hatched band; unrelated to 204,proposed
+285,368,N,,,,oval with fork head and four legs; 368 absent,proposed
+291,290,Y,branch,Y,,one more lower stroke (3 to 4 legs),proposed
+295,290,Y,branch,Y,,one more lower stroke (3 to 4 legs),proposed
+296,301,Y,branch,Y,,one more parallel stroke in the upper band,proposed
+297,299,Y,branch,Y,,one more parallel stroke in the upper band,proposed
+298,292,Y,branch,Y,,one more lower stroke (3 to 4 legs),proposed
+299,291,N,,,,same stroke count as 291 (2 upper 4 lower); drawing variant,proposed
+300,291,N,,,,same stroke count as 291; drawing variant,proposed
+301,295,N,,,,same stroke count as 295; drawing variant,proposed
+302,297,Y,branch,Y,,one more lower stroke (4 to 5 legs),proposed
+303,297,Y,branch,Y,,one more lower stroke (4 to 5 legs),proposed
+304,296,Y,branch,Y,,one more lower stroke (4 to 5 legs),proposed
+305,297,Y,branch,Y,,one more lower stroke (4 to 5 legs),proposed
+306,297,Y,branch,Y,,one more lower stroke (4 to 5 legs),proposed
+308,295,Y,loop,Y,,knob (loop) at the top of the bend,proposed
+311,296,N,,,,ladder band with tangled legs; 296 not contained,proposed
+317,360,N,,,315,two-rail ladder; 315 (H) plus more rungs (inner_bar),proposed
+318,41,N,,,315,H 315 with two strokes hanging below the bar,proposed
+319,41,N,,,315,H 315 with second bar and short strokes between the bars,proposed
+323,322,Y,branch,Y,,one or two more legs under the bar,proposed
+324,320,N,,,,chair variant with strokes between the bars; 320's inner legs absent,proposed
+325,322,Y,ticks_inside,Y,,slanted hatching strokes between the bars,proposed
+326,420,N,,,,box top with verticals and crossbar; 420's closed bottom absent,proposed
+328,716,N,,,,U with two strokes in the lower part; 716 slanted bar absent,proposed
+329,328,Y,branch,Y,,hooked extension at top right (and one more inner stroke),proposed
+330,318,Y,cap,Y,,flat bar closing the top,proposed
+336,591,N,,,,horned box with hatching; 591 absent,proposed
+337,336,Y,ticks_inside,Y,,hatching inside the two horns,proposed
+338,347,N,,,336,narrower horned box with hatched horns; 347 animal absent,proposed
+341,342,N,,,,341 is the simpler animal; direction reversed,proposed
+342,318,N,,,340,animal 340 with triangle-cross head,proposed
+343,341,N,,,342,342 with hatched body and two ticks below; 341's arrow head absent,proposed
+345,344,N,,,,naturalistic animal; drawing variant not derived,proposed
+348,318,N,,,,animal with forked feet and feather head; not 318 plus mark,proposed
+360,315,Y,cap,Y,,top bar closing the H,proposed
+365,65,Y,loop,Y,,side branch closed back to the stem as a triangle,proposed
+368,61,N,,,,long stroke with hatched lobe; 61's free short stroke absent,proposed
+372,391,N,,,,stem topped by an oval with inner oval; 391 trident and cap absent,proposed
+373,370,N,,,,diamond on stem with prongs on top; 370's oval not present,proposed
+374,71,N,,,,looped stem with ring; 71 arrow absent,proposed
+383,482,Y,ticks_inside,Y,,hatching strokes along both arms of the band,proposed
+385,384,N,,,,"arrowhead hatched leaf; variant of 384, nothing added",proposed
+388,384,Y,doubled,Y,,second smaller pair of hatched leaves on top,proposed
+390,405,N,,,,direction reversed: 405 is 390 plus a prong,proposed
+391,407,N,,,,trident on stem under chevron cap; 407 comb fork absent,proposed
+393,42,Y,branch,Y,390,Y fork added on the stem of 42; equally 390 plus ticks_around,proposed
+405,64,Y,branch,Y,,third prong on the fork,proposed
+406,408,N,,,405,four-prong curved fork; 405 plus one more prong,proposed
+410,365,N,,,65,stem with four side branches; 65 plus more branches,proposed
+411,511,N,,,,feather-like stem with chevron branches; 511 box absent,proposed
+413,374,N,,,,stem with six crossbars; 374 absent,proposed
+415,406,N,,,,stem with flat four-tooth comb; 406 curved fork not contained,proposed
+416,415,Y,doubled,Y,,second comb stacked above,proposed
+418,611,N,,,416,416 between two long strokes (enclosure),proposed
+420,58,N,,,,closed three-tine comb; 58 absent,proposed
+421,420,Y,branch,Y,,slanting twigs on the stems (plus a second bottom bar),proposed
+422,428,N,,,421,twigged stems with crossed cells (421 plus cell crosses); 428's Y tips absent,proposed
+423,426,N,,,421,twigged stems with crossed cells; 426's Y tips absent,proposed
+425,85,N,,,,three Y-tipped stems closed at bottom; 85 absent,proposed
+426,420,Y,branch,Y,,Y tips on the stems and a cell bar at the bottom,proposed
+427,426,Y,crossing,Y,,slanting lines across the stems near the top,proposed
+428,420,Y,branch,Y,426,Y tips and crossed cells; closer base is 426 (plus cell crosses),proposed
+429,426,Y,ticks_inside,Y,,extra dividers in the bottom cells,proposed
+430,426,Y,inner_bar,Y,,extra bars in the bottom band,proposed
+443,440,Y,tick_inside,N,,one stroke inside under the roof,proposed
+444,442,N,,,440,narrow 440 with a slanted tick inside; 442 has the short leg on the other side,proposed
+468,467,Y,tick_outside,N,,one more tick in the row below (3 to 4),proposed
+471,469,Y,tick_outside,N,,one more tick in the row below (4 to 5),proposed
+472,468,N,,,,A with three-prong comb on the crossbar; 468's free ticks absent,proposed
+473,469,N,,,,A with four-tooth comb on the crossbar; 469's free ticks absent,proposed
+474,469,N,,,,A with E-shaped comb attached; 469's free ticks absent,proposed
+475,62,N,,,,A with crossbar and hanging three-prong; 62 not the base,proposed
+481,480,Y,ticks_inside,N,,two short strokes inside the chevron,proposed
+484,482,Y,ticks_inside,Y,,hatching strokes along both arms,proposed
+490,66,N,,,,closed spike shape; 66 open angle with short leg,proposed
+491,490,Y,inner_bar,Y,,one bar across,proposed
+493,491,Y,inner_bar,Y,,second bar across,proposed
+494,492,Y,inner_bar,Y,,second bar across,proposed
+495,493,Y,inner_bar,Y,,third bar across,proposed
+501,500,Y,ticks_inside,Y,,three short strokes across the central line,proposed
+503,502,N,,,,triangle with many bars and no central line; 502 not contained,proposed
+510,370,N,,,,square on stem vs oval on stem,proposed
+511,94,N,,,510,510 with grid bars inside,proposed
+512,513,N,,,511,direction reversed; 512 is 511 with more cells,proposed
+513,511,Y,branch,Y,,two hooked legs at the bottom (and one more cell column),proposed
+515,70,N,,,,thicker drawing of arrow 70; same sign variant,proposed
+516,75,N,,,70,arrow 70 with second chevron over it (cap),proposed
+517,70,Y,loop,Y,,small diamond on the stem,proposed
+518,517,Y,ticks_inside,Y,,diamond enlarged into a hatched lozenge,proposed
+526,525,Y,inner_bar,Y,,extra bars inside the box,proposed
+534,530,Y,other,Y,,one diagonal drawn as a double-line band,proposed
+540,530,Y,doubled,Y,,right triangle closed (mirror of left),proposed
+541,542,N,,,540,540 with oval across the waist (loop); 542's tick absent,proposed
+542,540,Y,tick_inside,N,,stroke inside left triangle,proposed
+543,542,N,,,540,540 with an inner line parallel to the left side (inner_bar); 542's free tick absent,proposed
+544,543,Y,inner_bar,Y,,matching inner line in the right triangle,proposed
+545,544,Y,other,Y,,extra small lined triangle attached at the right,proposed
+550,530,Y,branch,Y,,hooks at the right tips of the X,proposed
+555,550,Y,branch,Y,,short stroke at the lower right,proposed
+556,550,Y,crossing,Y,,vertical line through the centre,proposed
+560,555,N,,,550,550 with an oval at the crossing (loop); 555's extra stroke absent,proposed
+561,560,N,,,,drawing variant of 560 (oval drawn wider); nothing added,proposed
+562,561,Y,ticks_around,N,,ticks at the four sides,proposed
+563,550,Y,inner_bar,Y,,inner lines inside the triangle and at the right,proposed
+565,532,Y,branch,Y,,comb-like prongs at the right tips,proposed
+578,575,Y,inner_bar,Y,,band of cells across the top of the body,proposed
+579,578,Y,inner_bar,Y,,bars inside the top square,proposed
+591,592,N,,,590,590 between two long strokes (enclosure),proposed
+592,590,Y,ticks_around,N,,four ticks at the corners,proposed
+593,595,N,,,590,590 with a crossed-triangle sign inside,proposed
+595,590,Y,inner_bar,Y,,two bars across the box,proposed
+597,595,Y,ticks_around,N,,two ticks flanking the stem,proposed
+602,603,N,,,600,narrow rectangle with a small box inside at the left,proposed
+603,600,Y,inner_bar,Y,,two bars across,proposed
+604,603,Y,inner_bar,Y,,two more bars across,proposed
+605,604,Y,other,Y,,small box attached on the right side,proposed
+615,427,N,,,,grid rectangle; 427 absent,proposed
+616,326,N,,,615,grid 615 with a side stroke joined by a diagonal,proposed
+620,601,N,,,600,600 with a vertical divider (inner_bar),proposed
+621,620,Y,inner_bar,Y,,horizontal bar in the left cell,proposed
+622,620,Y,inner_bar,Y,,horizontal bar in the right cell,proposed
+623,58,N,,,621,621 with a U inside the right cell,proposed
+626,625,Y,inner_bar,Y,,cross dividers making four cells each with a stroke,proposed
+627,626,Y,branch,Y,,stroke attached on the left by a diagonal,proposed
+630,637,N,,,,direction reversed: 637 is 630 plus two inner ticks,proposed
+631,642,N,,,625,625 with slanted ticks at top and bottom inside,proposed
+632,642,N,,,630,630 with one more tick top and bottom,proposed
+633,632,Y,ticks_inside,Y,,one more tick at the top edge,proposed
+634,631,N,,,633,box with four ticks top and bottom; 631's slanted ticks absent,proposed
+635,632,Y,ticks_inside,Y,,more ticks at top and bottom edges,proposed
+636,638,N,,,630,630 with two inner bars; 638 has three,proposed
+637,702,N,,,630,630 with two inner ticks,proposed
+638,640,N,,,630,630 with three inner bars; 640's paired curves absent,proposed
+639,642,N,,,630,box with semicircle on the left side and gapped right side,proposed
+640,637,N,,,632,632 with paired curves inside; 637's inner ticks absent,proposed
+641,638,N,,,633,ticked box with crossed-triangle sign inside; 638's bars absent,proposed
+647,646,N,,,645,645 with a vertical line through (crossing); 646's free ticks absent,proposed
+680,646,N,,,645,645 with pairs of ticks on four sides; 646's single ticks differ,proposed
+681,679,Y,crossing,Y,,vertical and horizontal lines through the X,proposed
+684,647,Y,loop,Y,,loops at the ends of all strokes,proposed
+686,647,Y,crossing,Y,,toothed bar across the strokes,proposed
+688,685,Y,enclosure,N,,parentheses on both sides,proposed
+689,647,Y,ticks_around,N,685,pairs of ticks at the corners; drawn with two verticals so 685 is the closer base,proposed
+703,702,Y,ticks_inside,N,,two more short strokes at the top inside (2 to 4),proposed
+704,705,Y,loop,Y,,triangle at the lower end of the central stroke,proposed
+706,704,N,,,705,705 with an oval at the end of the stroke (loop),proposed
+710,709,Y,branch,Y,,more prongs on the twig,proposed
+712,711,N,,,700,U with a spoked wheel inside; 711's crossing lines absent,proposed
+717,716,Y,ticks_inside,Y,,vertical strokes in the bottom band,proposed
+718,712,N,,,,bracketed shield with V and stripes; 712's wheel absent,proposed
+720,702,N,,,,shield with gapped top and V at the bottom; 702's ticks absent,proposed
+721,702,N,,,,squared container with cells at top; 702 absent,proposed
+728,64,N,,,80,X on stem (80) with a tick above,proposed
+729,445,N,,,,fork with arms and bar on top; 445 hook absent,proposed
+731,726,N,,,,capped U-jar with three legs; 726 hooked fork absent,proposed
+732,726,N,,,700,U with four splayed legs below,proposed
+733,707,N,,,705,705 with splayed legs below (branch),proposed
+734,732,Y,branch,Y,,one more leg (4 to 5),proposed
+735,734,Y,tick_inside,N,,long central stroke inside,proposed
+736,733,Y,loop,Y,,loop at the lower end of the central stroke,proposed
+741,740,Y,tick_inside,N,,one stroke between the handles,proposed
+742,741,Y,tick_inside,N,,second stroke between the handles,proposed
+743,741,N,,,,jar with forked handles and two slanted strokes; 741's flat handles and tick absent,proposed
+744,741,N,,,740,740 with two slanted strokes inside (ticks_inside),proposed
+745,741,Y,ticks_inside,N,,two more strokes between the handles (1 to 3),proposed
+746,744,Y,tick_inside,N,,third slanted stroke,proposed
+748,742,Y,ticks_inside,N,,two more strokes between the handles (2 to 4),proposed
+750,740,N,,,,right handle drawn as curved double prong; variant not addition,proposed
+751,786,N,,,,ticked jar with comb tree and wheel inside; 786 absent,proposed
+752,760,N,,,,jar with hatched flag handles; 760 fork tips absent,proposed
+753,782,N,,,,jar with hatched flags and large wheel; 782 absent,proposed
+760,740,N,,,,fork-tipped jar; 740's hook handles absent,proposed
+761,720,N,,,,jar with small fork tips and crossing lines at bottom; 720's bracket top absent,proposed
+762,760,Y,other,N,,arrow-chevron sign inside the jar,proposed
+763,706,Y,other,Y,,inner lines doubling both walls,proposed
+764,760,Y,branch,Y,,hooked bracket on the right side,proposed
+765,760,Y,branch,Y,,extra post joined to the left side by a bar,proposed
+766,795,N,,,,fork jar with crossing oval; 795 not contained,proposed
+767,775,N,,,,left loop tip replaced by fork plus crossing loop; variant,proposed
+768,705,Y,loop,Y,,loops on the central stroke and left wall plus a fork tip,proposed
+770,773,N,,,,hatched flag instead of slanting strokes; sibling of 773,proposed
+772,416,Y,other,Y,,416's double comb joined to a curved jar wall with fork tip,proposed
+776,705,Y,loop,Y,,loops at the wall tips and on the central stroke,proposed
+777,778,Y,ticks_inside,Y,,hatching inside the heart-shaped tips,proposed
+778,780,N,,,,heart tips and fish sign inside; 780's arrow tips and tick absent,proposed
+780,750,N,,,,arrow-tipped jar with inner stroke; 750 handles absent,proposed
+781,775,N,,,,jar with feathered arrow tips; 775's loop tips absent,proposed
+782,780,N,,,,feathered tips and fish sign inside; 780's tick absent,proposed
+783,706,N,,,,three-pronged jar with loop heads; 706 absent,proposed
+784,783,Y,crossing,Y,,crossbars on each prong,proposed
+785,784,N,,,,loop heads with drooping arms; variant of 784,proposed
+786,763,N,,,,three-pronged jar with triple crossbars; 763 absent,proposed
+795,856,N,,,790,oval 790 with three short prongs at the top right (branch),proposed
+803,812,N,,,790,oval 790 with a trident inside; 812's box absent,proposed
+804,803,Y,ticks_around,N,,four ticks at the corners,proposed
+805,811,N,,,790,oval with comb tree inside; 811's arrow absent,proposed
+806,833,N,,,790,oval with comb tree inside; 833's slanted strokes absent,proposed
+807,806,Y,ticks_around,N,,four ticks at the corners,proposed
+808,831,N,,,790,oval with small oval inside (loop); 831's strokes absent,proposed
+809,812,N,,,790,oval with upright square inside; different inner sign,proposed
+810,812,N,,,790,oval with diamond inside; different inner sign,proposed
+811,833,N,,,790,oval with arrow inside; different inner sign,proposed
+812,831,N,,,790,oval with tilted box inside; different inner sign,proposed
+813,816,N,,,790,oval with grid square inside; different inner sign,proposed
+814,810,N,,,790,oval with divided tilted box inside; different inner sign,proposed
+815,814,N,,,790,oval with E-sign and box inside; different inner sign,proposed
+816,808,N,,,790,oval with comb-box sign inside; different inner sign,proposed
+817,831,N,,,790,oval with chevron at the top inside,proposed
+820,837,Y,crossing,Y,,X lines crossing the central line,proposed
+821,792,N,,,791,two ovals with spokes (crossing); 792's dots absent,proposed
+822,544,N,,,820,spoked oval between pairs of strokes (enclosure),proposed
+823,810,Y,ticks_inside,Y,,radial strokes from diamond to oval,proposed
+824,830,N,,,790,oval with thick X inside; 830's strokes absent,proposed
+825,879,N,,,790,oval with grid lines inside (crossing),proposed
+826,795,N,,,790,oval with notch and prongs at the top; 795's three ticks differ,proposed
+827,795,N,,,790,oval with diagonal bar and prongs top and bottom,proposed
+828,832,N,,,790,oval with one slanted stroke inside; 832's stroke is vertical,proposed
+829,828,Y,tick_inside,N,,second slanted stroke,proposed
+830,832,Y,tick_inside,N,,second vertical stroke below the first,proposed
+831,832,N,,,790,oval with three slanted strokes; 832's vertical stroke absent,proposed
+832,790,Y,tick_inside,N,,one stroke inside,proposed
+833,831,Y,tick_inside,N,,fourth slanted stroke,proposed
+834,831,N,,,832,832 with a small hook at the top right; 831's slanted strokes absent,proposed
+835,790,Y,ticks_inside,Y,,ticks on the inner edge at top and bottom,proposed
+836,832,N,,,790,oval with a diagonal bar across (inner_bar),proposed
+837,811,N,,,790,oval with a vertical line across (inner_bar),proposed
+838,165,N,,,790,oval with a stroke rising from the bottom,proposed
+841,840,Y,branch,Y,,comb at the top right,proposed
+842,845,Y,ticks_around,N,,four ticks at the corners,proposed
+844,840,Y,ticks_inside,N,,three short strokes inside,proposed
+845,844,N,,,840,840 with diagonal bars across; 844's ticks absent,proposed
+851,850,Y,crossing,Y,,one stroke crossing the lower corner,proposed
+852,851,Y,crossing,Y,,second crossing stroke,proposed
+853,852,Y,crossing,Y,,pairs of crossing strokes at all four corners,proposed
+854,850,Y,ticks_around,N,,four ticks at the corners,proposed
+857,831,N,,,850,diamond with tilted box inside; 831 oval absent,proposed
+858,859,N,,,850,diamond with T-box sign inside; different inner sign,proposed
+859,857,N,,,850,diamond with hooked-stroke sign inside; different inner sign,proposed
+860,850,Y,branch,Y,,fork at the right corner,proposed
+861,856,N,,,850,diamond with chevron inside the top; 856's dot absent,proposed
+862,869,N,,,861,861 with combed lines rising from the top; 869's inner arrow absent,proposed
+866,863,N,,,861,861 with ladders on top; 863's one-sided prongs differ,proposed
+868,874,N,,,861,861 with an inner line along the lower left (inner_bar),proposed
+869,857,N,,,861,861 with an arrow-like sign in the lower part,proposed
+870,869,Y,ticks_around,N,,four ticks at the corners,proposed
+871,861,N,,,,inner curved strokes and side notch; 861's chevron absent,proposed
+872,861,Y,other,Y,,E-like sign rising from the lower edge,proposed
+873,859,N,,,869,869 with small half-loop at the right corner,proposed
+874,861,Y,crossing,Y,,short strokes crossing the lower left edge,proposed
+875,871,N,,,861,861 with ticks and a small box at the right corner,proposed
+876,850,Y,other,Y,,inner strokes at top and bottom and hooks at the side corners,proposed
+877,875,N,,,850,diamond with double-line X dividing it,proposed
+878,877,Y,ticks_around,N,,four ticks at the corners,proposed
+879,873,N,,,850,diamond with inner cross lines and short strokes,proposed
+880,858,N,,,850,diamond with wheel inside and filled corners; 858's T-box absent,proposed
+892,890,Y,crossing,Y,,diagonal line crossing the D,proposed
+896,517,N,,,,hatched bow shape; 517 arrow absent,proposed
+901,900,Y,crossing,Y,,short stroke crossing the top of the arc,proposed
+907,906,Y,ticks_around,N,,three ticks above and three below between the arcs,proposed
+919,904,Y,loop,Y,,half-loop on each arc,proposed
+922,920,Y,crossing,Y,,short stroke crossing the top of the arc,proposed
+928,927,Y,loop,Y,,small loop at the top of the right stroke,proposed
+942,943,Y,ticks_inside,Y,,hatching inside the bird body,proposed
+42,31,Y,ticks_around,N,,pairs of ticks at the four corners,missed
+44,33,Y,cap,N,,chevron roof over three strokes,missed
+47,33,Y,enclosure,N,,three strokes in parentheses,missed
+48,17,Y,enclosure,N,,four-over-three strokes in parentheses,missed
+49,7,Y,enclosure,N,,seven short strokes in parentheses,missed
+51,19,Y,cap,N,,five-over-four strokes under a bracket roof,missed
+56,55,Y,doubled,N,,4x3 stroke block repeated,missed
+57,55,Y,enclosure,N,,4x3 stroke block in parentheses,missed
+69,70,Y,doubled,N,,arrow repeated,missed
+72,70,Y,loop,Y,,loop at the top of the arrow,missed
+82,80,Y,branch,Y,,long diagonal staff with triangle tip from the top,missed
+85,80,Y,enclosure,N,,X-on-stem in parentheses,missed
+91,90,Y,doubled,Y,,two men joined at the hands,missed
+101,100,Y,enclosure,N,,100 in parentheses,missed
+102,100,Y,enclosure,N,,100 in parentheses,missed
+103,100,Y,enclosure,N,,100 between wavy lines,missed
+104,90,Y,branch,Y,,extra leg (inverted V) beside the figure,missed
+111,90,Y,held_object,Y,,man holding a U,missed
+115,111,Y,held_object,Y,,oval held in the other hand,missed
+118,90,Y,held_object,Y,,spoked wheels at the feet,missed
+119,90,Y,held_object,Y,,man holding a diamond,missed
+122,90,Y,held_object,Y,,man holding a zigzag,missed
+126,90,Y,held_object,Y,,man holding a crossed D-shaped bow,missed
+127,91,Y,held_object,Y,,two joined men with bows on both sides,missed
+131,132,Y,tick_outside,N,,comb man with a tick between the legs (comb drawn with more teeth),missed
+138,137,Y,held_object,Y,,crossed bar object at both feet,missed
+146,90,Y,held_object,Y,,man holding a bow arc,missed
+147,142,Y,held_object,Y,,staff man with a hatched triangle,missed
+153,152,Y,held_object,Y,,pendant ovals at both sides,missed
+154,152,Y,held_object,Y,,frame with pendant ovals,missed
+169,791,Y,other,Y,,bar joining the two ovals,missed
+171,169,Y,branch,Y,,stem hanging from the joining bar,missed
+176,175,Y,branch,Y,,comb strokes on the right,missed
+191,190,Y,doubled,N,,190 repeated,missed
+203,200,Y,branch,Y,,stroke with a bar attached at left,missed
+207,200,Y,branch,Y,,hooks and leaves on both sides,missed
+219,220,Y,doubled,N,,fish repeated,missed
+221,220,Y,enclosure,N,,fish in parentheses,missed
+222,221,Y,other,N,,small hook at the top right,missed
+235,220,Y,cap,N,,chevron cap over the fish,missed
+251,250,Y,cap,Y,,bar across the top stroke,missed
+256,255,Y,branch,Y,,stroke attached by a bar on the left,missed
+261,260,Y,doubled,N,,bird repeated,missed
+267,266,Y,enclosure,N,,266 in parentheses,missed
+293,292,Y,branch,Y,,one more lower stroke (3 to 4 legs),missed
+321,320,Y,branch,Y,,side bar attached on the left,missed
+361,360,Y,cap,N,,bracket roof over 360,missed
+371,370,Y,loop,N,,dot inside the oval,missed
+375,374,Y,enclosure,N,,374 between two long strokes,missed
+381,380,Y,doubled,N,,heart repeated,missed
+382,380,Y,branch,Y,,stem below the heart,missed
+389,390,Y,doubled,N,,Y-on-stem repeated four times,missed
+394,390,Y,branch,Y,,toothed bar at the base of the stem,missed
+399,402,Y,doubled,N,,reversed E repeated,missed
+401,400,Y,doubled,N,,E repeated,missed
+408,407,Y,branch,Y,,one more prong on the fork,missed
+417,415,Y,doubled,Y,,second comb mirrored below,missed
+441,440,Y,doubled,N,,440 repeated,missed
+456,455,Y,cap,N,,bracket roof over 455,missed
+457,455,Y,branch,Y,,forked stem attached at right,missed
+458,455,Y,cap,N,,chevron cap over 455,missed
+466,465,Y,ticks_around,N,,pairs of ticks at four corners (465's crossbar shorter here),missed
+479,480,Y,doubled,N,,chevron repeated,missed
+492,490,Y,inner_bar,Y,,one bar across,missed
+502,500,Y,inner_bar,Y,,bars across the triangle,missed
+521,520,Y,enclosure,N,,520 inside a U bracket,missed
+531,530,Y,doubled,Y,,530 stacked twice on a shared line,missed
+532,530,Y,branch,Y,,comb hooked onto the left side,missed
+533,530,Y,doubled,Y,,530 joined with its mirror,missed
+546,543,Y,branch,Y,,hanging hatched triangle on a stroke,missed
+552,551,Y,doubled,N,,551 repeated small,missed
+554,530,Y,branch,Y,,hooked extension at the right tip,missed
+564,530,Y,branch,Y,,combs at the tips,missed
+572,70,Y,enclosure,N,,arrow under a frame,missed
+576,575,Y,other,N,,arrow inside the jar,missed
+577,575,Y,enclosure,N,,575 between pairs of strokes,missed
+596,595,Y,doubled,N,,595 repeated,missed
+599,600,Y,doubled,N,,rectangle repeated three times,missed
+601,600,Y,other,Y,,bar and stub attached inside,missed
+617,615,Y,doubled,N,,grid repeated,missed
+642,630,Y,ticks_inside,Y,,two slanted strokes on the right inner edge,missed
+646,645,Y,ticks_around,N,,ticks above and below the crossing,missed
+678,645,Y,cap,N,,chevron cap over X,missed
+679,645,Y,cap,N,,bracket roof over X,missed
+683,645,Y,loop,Y,,ovals at the four ends,missed
+685,647,Y,crossing,Y,,second vertical through the X,missed
+687,685,Y,enclosure,N,,685 under a frame,missed
+693,692,Y,branch,Y,,stick with fork attached,missed
+694,692,Y,branch,Y,,triangle flags attached,missed
+697,700,Y,doubled,N,,U repeated three times,missed
+698,700,Y,doubled,N,,U repeated,missed
+699,705,Y,doubled,N,,705 repeated,missed
+702,700,Y,ticks_inside,N,,two short strokes inside at the top,missed
+705,700,Y,tick_inside,N,,central stroke inside,missed
+707,705,Y,other,Y,,small V at the bottom of the central stroke,missed
+711,700,Y,crossing,Y,,crossing lines at the bottom,missed
+716,700,Y,inner_bar,Y,,slanted bar across the bottom,missed
+740,700,Y,branch,Y,,hooked handles at the top,missed
+775,700,Y,loop,Y,,loops at the wall tips,missed
+791,790,Y,doubled,N,,oval repeated,missed
+792,791,Y,loop,N,,dot in each oval,missed
+793,790,Y,enclosure,N,,small oval in parentheses,missed
+794,790,Y,crossing,Y,,crossing curves above and below,missed
+796,795,Y,enclosure,N,,795 under a hooked frame,missed
+797,790,Y,branch,Y,,chevron arms on the left side,missed
+801,790,Y,crossing,Y,,crossing strokes at top and bottom with hooks,missed
+843,840,Y,enclosure,N,,840 between pairs of strokes,missed
+855,850,Y,enclosure,N,,diamond between pairs of strokes,missed
+856,850,Y,loop,N,,dot inside,missed
+865,861,Y,crossing,Y,,lines crossing over the top,missed
+891,890,Y,branch,Y,,fringe at the top,missed
+893,892,Y,doubled,N,,892 repeated,missed
+895,892,Y,ticks_around,N,,pairs of ticks at four corners,missed
+902,900,Y,other,Y,,small triangle flag at the top,missed
+903,900,Y,branch,Y,,fringe at the top,missed
+904,900,Y,doubled,N,,arc repeated,missed
+905,904,Y,loop,Y,,small loop at the top of the right arc,missed
+906,900,Y,doubled,N,,arc with its mirror,missed
+908,900,Y,doubled,N,,arc repeated five times,missed
+910,900,Y,ticks_around,N,,ticks at the ends and corners,missed
+918,920,Y,doubled,N,,920 repeated three times,missed
+920,900,Y,loop,Y,,half-loop on the arc,missed
+50,37,Y,enclosure,N,,seven long strokes in parentheses,missed
+39,37,Y,other,N,,two more long strokes (numeral 7 to 9),corrected
+45,33,Y,branch,Y,,comb attached to the third stroke,corrected
+46,33,Y,branch,Y,,forked twig attached to the third stroke,corrected
+71,70,Y,crossing,Y,,crossbar across the stem below the head,corrected
+83,80,Y,cap,N,,chevron roof over the X,corrected
+84,80,Y,cap,N,,rounded arch over the X,corrected
+93,90,Y,tick_outside,N,,tick between the legs,corrected
+95,90,Y,branch,Y,,arm end bent upward,corrected
+97,90,Y,enclosure,N,,long stroke on each side,corrected
+99,90,Y,branch,Y,,extra stroke from the hip,corrected
+100,90,Y,branch,Y,,raised prongs at the head and arms,corrected
+105,90,Y,held_object,Y,,cap-like object at the head,corrected
+106,90,Y,held_object,Y,,striped cap on the head,corrected
+107,95,Y,held_object,Y,,hook object at the head,corrected
+112,111,Y,tick_inside,N,,stroke inside the U,corrected
+113,90,Y,held_object,Y,,hatched curved object at the hand,corrected
+117,90,Y,held_object,Y,,oval shield at the hand,corrected
+121,90,Y,held_object,Y,,hatched bow at the hand,corrected
+125,90,Y,held_object,Y,,crossed D-shaped bow at the hand,corrected
+128,90,Y,held_object,Y,,loop object at the hand; figure drawn with round head and feet,corrected
+130,90,Y,held_object,Y,,trident at the hand,corrected
+133,90,Y,held_object,Y,,laddered staff at the hand,corrected
+134,133,Y,held_object,Y,,second laddered staff on the other arm,corrected
+135,90,Y,crossing,Y,,short strokes crossing both arms,corrected
+136,90,Y,held_object,Y,,toothed bar at the waist (feet also hooked),corrected
+137,90,Y,held_object,Y,,crossed bar object at the legs,corrected
+139,90,Y,held_object,Y,,crossed bar object at the legs,corrected
+142,90,Y,held_object,Y,,long staff at the hand,corrected
+145,90,Y,held_object,Y,,four strokes at the hand,corrected
+150,90,Y,held_object,Y,,box frame at the shoulders,corrected
+152,90,Y,held_object,Y,,pronged headdress (arms drawn crossing),corrected
+160,90,Y,other,Y,,triangle head and triangles on the arms,corrected
+201,200,Y,branch,Y,,ladder attached at the waist (lobes drawn rounder),corrected
+204,200,Y,branch,Y,,fringe strokes at top and bottom,corrected
+206,207,Y,branch,Y,,fringe strokes at the top,corrected
+216,215,Y,crossing,Y,,vertical line through the circles,corrected
+217,215,Y,enclosure,N,,long stroke on each side,corrected
+223,220,Y,enclosure,Y,,fish drawn in reverse inside a dark box,corrected
+227,220,Y,branch,Y,,second pair of fins,corrected
+229,220,Y,ticks_around,N,,three ticks above the head,corrected
+230,220,Y,branch,Y,,fringe attached at the head,corrected
+242,240,Y,inner_bar,Y,,bar across the body,corrected
+317,315,Y,inner_bar,Y,,two more rungs,corrected
+318,315,Y,branch,Y,,two strokes hanging from the bar,corrected
+319,315,Y,inner_bar,Y,,second bar with short strokes between the bars,corrected
+338,336,Y,ticks_inside,Y,,hatching inside the horns (drawn narrower),corrected
+342,340,Y,other,Y,,triangle-cross head on the front post,corrected
+343,342,Y,ticks_inside,Y,,hatching across the body (plus two free ticks below),corrected
+406,405,Y,branch,Y,,fourth prong,corrected
+410,65,Y,branch,Y,,three more side branches,corrected
+418,416,Y,enclosure,N,,long stroke on each side,corrected
+422,421,Y,inner_bar,Y,,diagonals across the bottom cells,corrected
+423,421,Y,inner_bar,Y,,diagonals across the bottom cells (twigs on the other side),corrected
+444,440,Y,tick_inside,N,,slanted tick inside (drawn narrower),corrected
+511,510,Y,inner_bar,Y,,grid bars inside the box,corrected
+512,511,Y,inner_bar,Y,,more rows of cells,corrected
+516,70,Y,cap,N,,second chevron over the arrow head,corrected
+541,540,Y,loop,Y,,oval across the waist,corrected
+543,540,Y,inner_bar,Y,,inner line parallel to the left side,corrected
+560,550,Y,loop,Y,,oval across the crossing,corrected
+591,590,Y,enclosure,N,,long stroke on each side,corrected
+593,590,Y,other,N,,crossed-triangle sign inside the box,corrected
+602,600,Y,other,Y,,small box attached inside on the left,corrected
+616,615,N,,,,grid has two columns not three; 615 is not contained,corrected
+620,600,Y,inner_bar,Y,,vertical divider,corrected
+623,621,Y,other,Y,,U inside the right cell (left bar drawn short),corrected
+631,625,Y,ticks_inside,Y,,slanted ticks on the top and bottom inner edges,corrected
+632,630,Y,ticks_inside,Y,,one more tick top and bottom (2 to 3),corrected
+634,633,Y,ticks_inside,Y,,one more tick at the bottom (3 to 4),corrected
+636,630,Y,inner_bar,N,,two bars inside,corrected
+637,630,Y,ticks_inside,N,,two short strokes in the middle,corrected
+638,630,Y,inner_bar,N,,three bars inside (and one more top tick),corrected
+639,630,Y,loop,Y,,semicircle on the left side; right side drawn with gaps,corrected
+640,632,Y,other,N,,paired curves inside,corrected
+641,633,Y,other,N,,crossed-triangle sign inside,corrected
+647,645,Y,crossing,Y,,vertical line through the crossing,corrected
+680,645,Y,ticks_around,N,,pairs of ticks on four sides,corrected
+706,705,Y,loop,Y,,oval at the lower end of the central stroke,corrected
+712,700,Y,loop,Y,,spoked wheel inside the U,corrected
+728,80,Y,tick_outside,N,,tick above the X,corrected
+732,700,Y,branch,Y,,four splayed legs below the base,corrected
+733,705,Y,branch,Y,,splayed legs below the base,corrected
+744,740,Y,ticks_inside,N,,two slanted strokes between the handles,corrected
+795,790,Y,branch,Y,,three short prongs at the top right,corrected
+803,790,Y,other,Y,,trident rising from the bottom edge inside,corrected
+805,790,Y,other,Y,,comb tree rising from the bottom edge inside,corrected
+806,790,Y,other,Y,,comb tree rising from the bottom edge inside,corrected
+808,790,Y,loop,N,,small oval inside,corrected
+809,790,Y,other,N,,upright square inside,corrected
+810,790,Y,other,N,,diamond inside,corrected
+811,790,Y,other,Y,,arrow rising from the bottom edge inside,corrected
+812,790,Y,other,N,,tilted divided box inside,corrected
+813,790,Y,other,N,,grid square inside,corrected
+814,790,Y,other,N,,tilted divided box inside,corrected
+815,790,Y,other,N,,E-sign and box inside,corrected
+816,790,Y,other,N,,comb-box sign inside,corrected
+817,790,Y,inner_bar,Y,,chevron line across the top inside,corrected
+821,791,Y,crossing,Y,,spokes crossing each oval,corrected
+822,820,Y,enclosure,N,,pairs of long strokes on both sides (spokes drawn finer),corrected
+824,790,Y,crossing,Y,,thick X across the inside,corrected
+825,790,Y,crossing,Y,,grid lines crossing the inside,corrected
+826,790,Y,branch,Y,,notch and prongs at the top,corrected
+827,790,Y,other,Y,,diagonal bar across plus prongs at top and bottom,corrected
+828,790,Y,tick_inside,N,,one slanted stroke inside,corrected
+831,790,Y,ticks_inside,N,,three slanted strokes inside,corrected
+834,832,Y,loop,Y,,small hook-loop at the top right,corrected
+836,790,Y,inner_bar,Y,,diagonal bar across,corrected
+837,790,Y,inner_bar,Y,,vertical line across,corrected
+838,790,Y,tick_inside,Y,,stroke rising from the bottom edge,corrected
+845,840,Y,inner_bar,Y,,diagonal bars across both ovals,corrected
+857,850,Y,other,N,,tilted box inside,corrected
+858,850,Y,other,Y,,T-box sign with stem to the bottom corner,corrected
+859,850,Y,other,N,,hooked-stroke sign inside,corrected
+861,850,Y,inner_bar,Y,,chevron line across the top inside,corrected
+862,861,Y,branch,Y,,chevron lines extended above the diamond with combs,corrected
+866,861,Y,branch,Y,,ladders rising from the top,corrected
+868,861,Y,inner_bar,Y,,inner line along the lower left side,corrected
+869,861,Y,other,Y,,arrow-like sign in the lower part,corrected
+873,869,Y,loop,Y,,small half-loop at the right corner,corrected
+875,861,Y,other,Y,,ticks inside and a small box at the right corner,corrected
+877,850,Y,crossing,Y,,double-line X dividing the inside,corrected
+879,850,Y,crossing,Y,,cross lines dividing the inside plus short strokes in each cell,corrected
+880,850,Y,other,Y,,wheel inside and filled corner triangles,corrected
