@@ -8,12 +8,14 @@ from collections import Counter, defaultdict
 from PIL import Image
 
 LAB, COR, SIG, OUT = sys.argv[1:5]
+MERGES = sys.argv[5] if len(sys.argv) > 5 else None
 WORDS = {'tick_inside': 'one tick inside', 'ticks_inside': 'ticks inside', 'tick_outside': 'tick beside',
          'ticks_around': 'ticks around', 'cap': 'cap or roof', 'crossing': 'crossing lines',
          'inner_bar': 'bar inside', 'loop': 'loop or dot', 'branch': 'extra prong or arm',
          'held_object': 'object held', 'enclosure': 'set inside a frame', 'doubled': 'doubled',
-         'other': 'other'}
-STROKE = {'tick_inside', 'ticks_inside', 'tick_outside', 'ticks_around', 'cap', 'crossing', 'inner_bar', 'loop'}
+         'other': 'other', 'form_variant': 'same sign redrawn', 'fill': 'striped or hatched body',
+         'ticks_outside': 'ticks beside'}
+STROKE = {'tick_inside', 'ticks_inside', 'tick_outside', 'ticks_outside', 'ticks_around', 'cap', 'crossing', 'inner_bar', 'loop'}
 
 freq = Counter()
 for r in csv.DictReader(open(COR)):
@@ -24,6 +26,11 @@ pairs = {}
 for r in csv.DictReader(open(LAB)):
     if r['valid'] == 'Y' and r['base'] and int(r['sign']) > 60 and int(r['base']) > 60:
         pairs[int(r['sign'])] = (int(r['base']), r['mark'], r['attached'], r['note'])
+if MERGES:
+    for r in csv.DictReader(open(MERGES)):
+        a, b = int(r['sign']), int(r['base'])
+        if a > 60 and b > 60 and a not in pairs:
+            pairs[a] = (b, r['mark'], r['attached'], r['note'])
 def root_of(n):
     seen = set()
     while n in pairs and n not in seen:
@@ -32,7 +39,7 @@ def root_of(n):
     return n
 fam = defaultdict(list)
 for s, (b, m, a, n) in pairs.items():
-    fam[root_of(s)].append(dict(s=s, via=b, m=m, w=WORDS.get(m, m), k='stroke' if m in STROKE else 'compound', a=a, n=freq.get(s, 0), note=n))
+    fam[root_of(s)].append(dict(s=s, via=b, m=m, w=WORDS.get(m, m), k='redrawn' if m == 'form_variant' else ('stroke' if m in STROKE else 'compound'), u='unsure' in (n or '').lower(), a=a, n=freq.get(s, 0), note=n))
 imgs = {}
 for n in sorted(set(pairs) | set(fam)):
     p = os.path.join(SIG, 'sign_%03d.png' % n)
@@ -50,7 +57,9 @@ for b, forms in sorted(fam.items(), key=lambda x: (-len(x[1]), x[0])):
     data.append(dict(b=b, n=freq.get(b, 0), parent=None, forms=forms))
 stats = dict(families=len(data), forms=len(pairs),
              stroke=sum(1 for p in pairs.values() if p[1] in STROKE),
-             compound=sum(1 for p in pairs.values() if p[1] not in STROKE))
+             compound=sum(1 for p in pairs.values() if p[1] not in STROKE and p[1] != 'form_variant'),
+             redrawn=sum(1 for p in pairs.values() if p[1] == 'form_variant'),
+             unsure=sum(1 for p in pairs.values() if 'unsure' in (p[3] or '').lower()))
 tpl = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'family_page_template.html')).read()
 html = tpl.replace('__DATA__', json.dumps(data)).replace('__IMGS__', json.dumps(imgs)).replace('__STATS__', json.dumps(stats))
 for k, v in stats.items():
