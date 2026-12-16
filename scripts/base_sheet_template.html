@@ -56,6 +56,7 @@ footer{color:var(--soft);font-size:14px;padding:8px 0 40px}
 <button id="s-num" aria-pressed="true">By sign number</button>
 <button id="s-use" aria-pressed="false">Most used first</button>
 <button id="s-fam" aria-pressed="false">Family heads only</button>
+<button id="s-alone" aria-pressed="false">Never marked only</button>
 </div></div>
 <main class="wrap">
 <div class="grid" id="g"></div>
@@ -68,16 +69,18 @@ footer{color:var(--soft);font-size:14px;padding:8px 0 40px}
 const R=__ROWS__, N=__NUMS__;
 const card=r=>`<div class="c${r.fam?' fam':''}"><b>${r.s}</b>${r.i?`<img class="g" src="${r.i}" alt="sign ${r.s}" loading="lazy">`:'<div class="missing">no drawing</div>'}${r.fam?`<span class="k">+${r.fam} marked</span>`:''}<small>${r.n} uses</small></div>`;
 const g=document.getElementById('g');
-let mode='num';
+let mode=location.hash==='#never-marked'?'alone':'num';
 function draw(){
   let L=R.slice();
   if(mode==='use')L.sort((a,b)=>b.n-a.n||a.s-b.s);
   if(mode==='fam')L=L.filter(r=>r.fam).sort((a,b)=>b.fam-a.fam||a.s-b.s);
+  if(mode==='alone')L=L.filter(r=>!r.fam).sort((a,b)=>b.n-a.n||a.s-b.s);
   g.innerHTML=L.map(card).join('');
 }
 document.getElementById('nums').innerHTML=N.map(card).join('');
-for(const [id,m] of [['s-num','num'],['s-use','use'],['s-fam','fam']])
+for(const [id,m] of [['s-num','num'],['s-use','use'],['s-fam','fam'],['s-alone','alone']])
   document.getElementById(id).addEventListener('click',()=>{mode=m;for(const b of document.querySelectorAll('.bar button'))b.setAttribute('aria-pressed',b.id===id);draw();});
+for(const b of document.querySelectorAll('.bar button'))b.setAttribute('aria-pressed',b.id===(mode==='alone'?'s-alone':'s-num'));
 draw();
 }
 </script>
