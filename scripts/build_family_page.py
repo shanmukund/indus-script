@@ -14,7 +14,7 @@ WORDS = {'tick_inside': 'one tick inside', 'ticks_inside': 'ticks inside', 'tick
          'inner_bar': 'bar inside', 'loop': 'loop or dot', 'branch': 'extra prong or arm',
          'held_object': 'object held', 'enclosure': 'set inside a frame', 'doubled': 'doubled',
          'other': 'other', 'form_variant': 'same sign redrawn', 'fill': 'striped or hatched body',
-         'ticks_outside': 'ticks beside'}
+         'ticks_outside': 'ticks beside', 'fusion': 'fusion of two signs'}
 STROKE = {'tick_inside', 'ticks_inside', 'tick_outside', 'ticks_outside', 'ticks_around', 'cap', 'crossing', 'inner_bar', 'loop'}
 
 freq = Counter()

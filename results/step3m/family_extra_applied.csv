@@ -1,0 +1,12 @@
+sign,base,mark,attached,note
+224,220,enclosure,N,"between two vertical strokes, one with a small flag"
+225,220,enclosure,N,between double vertical strokes
+237,226,tick_inside,N,corner-ticked fish with a mark inside (read from the low-resolution list); unsure
+243,235,fill,,striped body under the chevron cap
+244,220,branch,Y,hatched wings at both sides; body split by a stroke
+250,220,form_variant,,open body; strokes cross at the head
+252,250,form_variant,,"open body drawn with curved strokes, hooked head"
+253,252,form_variant,,curved open body with strokes crossing at both ends
+255,220,fill,,striped body; drawn tilted with angular head and tail
+257,256,form_variant,,cursive; striped fish touching the stroke directly
+151,90,fusion,Y,Shan: fusion or marked. Man 90 with an oval (790) hanging on each side; like 118
