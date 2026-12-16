@@ -1,0 +1,231 @@
+[
+ {
+  "system": "Indus, all marks",
+  "distinct_pairs": 264,
+  "bases": 152,
+  "bases_2plus": 52,
+  "marks": 13,
+  "jaccard": 0.17,
+  "null_mean": 0.165,
+  "p_systematic": 0.265,
+  "top_mark": "branch",
+  "top_coverage_2plus": 0.442,
+  "depth": {
+   "K2": {
+    "bases": 52,
+    "mean": 0.299,
+    "lo": 0.25,
+    "hi": 0.365
+   },
+   "K3": {
+    "bases": 24,
+    "mean": 0.49,
+    "lo": 0.417,
+    "hi": 0.583
+   }
+  },
+  "mark_coverage_2plus": {
+   "branch": 0.442,
+   "inner_bar": 0.365,
+   "doubled": 0.327,
+   "crossing": 0.327,
+   "loop": 0.308,
+   "other": 0.308,
+   "ticks_inside": 0.269,
+   "enclosure": 0.212,
+   "ticks_around": 0.192,
+   "tick_inside": 0.192,
+   "cap": 0.115,
+   "held_object": 0.058,
+   "tick_outside": 0.038
+  }
+ },
+ {
+  "system": "Indus, without other",
+  "distinct_pairs": 240,
+  "bases": 144,
+  "bases_2plus": 48,
+  "marks": 12,
+  "jaccard": 0.183,
+  "null_mean": 0.175,
+  "p_systematic": 0.2301,
+  "top_mark": "branch",
+  "top_coverage_2plus": 0.458,
+  "depth": {
+   "K2": {
+    "bases": 48,
+    "mean": 0.326,
+    "lo": 0.271,
+    "hi": 0.396
+   },
+   "K3": {
+    "bases": 20,
+    "mean": 0.53,
+    "lo": 0.45,
+    "hi": 0.6
+   }
+  },
+  "mark_coverage_2plus": {
+   "branch": 0.458,
+   "inner_bar": 0.396,
+   "doubled": 0.354,
+   "crossing": 0.354,
+   "loop": 0.333,
+   "ticks_inside": 0.25,
+   "enclosure": 0.208,
+   "ticks_around": 0.208,
+   "tick_inside": 0.208,
+   "cap": 0.125,
+   "held_object": 0.062,
+   "tick_outside": 0.042
+  }
+ },
+ {
+  "system": "Indus, small stroke marks",
+  "distinct_pairs": 144,
+  "bases": 97,
+  "bases_2plus": 26,
+  "marks": 8,
+  "jaccard": 0.271,
+  "null_mean": 0.258,
+  "p_systematic": 0.2325,
+  "top_mark": "inner_bar",
+  "top_coverage_2plus": 0.577,
+  "depth": {
+   "K2": {
+    "bases": 26,
+    "mean": 0.439,
+    "lo": 0.385,
+    "hi": 0.538
+   },
+   "K3": {
+    "bases": 13,
+    "mean": 0.744,
+    "lo": 0.615,
+    "hi": 0.846
+   }
+  },
+  "mark_coverage_2plus": {
+   "inner_bar": 0.577,
+   "crossing": 0.538,
+   "loop": 0.5,
+   "ticks_inside": 0.346,
+   "tick_inside": 0.308,
+   "ticks_around": 0.269,
+   "cap": 0.192,
+   "tick_outside": 0.077
+  }
+ },
+ {
+  "system": "Graffiti, all marks",
+  "distinct_pairs": 102,
+  "bases": 41,
+  "bases_2plus": 30,
+  "marks": 11,
+  "jaccard": 0.356,
+  "null_mean": 0.282,
+  "p_systematic": 0.0123,
+  "top_mark": "branch",
+  "top_coverage_2plus": 0.767,
+  "depth": {
+   "K2": {
+    "bases": 30,
+    "mean": 0.559,
+    "lo": 0.467,
+    "hi": 0.667
+   },
+   "K3": {
+    "bases": 19,
+    "mean": 0.78,
+    "lo": 0.684,
+    "hi": 0.895
+   }
+  },
+  "mark_coverage_2plus": {
+   "branch": 0.767,
+   "doubled": 0.7,
+   "crossing": 0.533,
+   "inner_bar": 0.267,
+   "cap": 0.2,
+   "loop": 0.167,
+   "other": 0.167,
+   "tick_inside": 0.067,
+   "ticks_inside": 0.067,
+   "ticks_around": 0.067,
+   "enclosure": 0.033
+  }
+ },
+ {
+  "system": "Graffiti, without other",
+  "distinct_pairs": 96,
+  "bases": 40,
+  "bases_2plus": 30,
+  "marks": 10,
+  "jaccard": 0.375,
+  "null_mean": 0.306,
+  "p_systematic": 0.0214,
+  "top_mark": "branch",
+  "top_coverage_2plus": 0.767,
+  "depth": {
+   "K2": {
+    "bases": 30,
+    "mean": 0.578,
+    "lo": 0.5,
+    "hi": 0.667
+   },
+   "K3": {
+    "bases": 17,
+    "mean": 0.845,
+    "lo": 0.706,
+    "hi": 0.941
+   }
+  },
+  "mark_coverage_2plus": {
+   "branch": 0.767,
+   "doubled": 0.7,
+   "crossing": 0.533,
+   "inner_bar": 0.267,
+   "cap": 0.2,
+   "loop": 0.167,
+   "tick_inside": 0.067,
+   "ticks_inside": 0.067,
+   "ticks_around": 0.067,
+   "enclosure": 0.033
+  }
+ },
+ {
+  "system": "Graffiti, small stroke marks",
+  "distinct_pairs": 41,
+  "bases": 25,
+  "bases_2plus": 13,
+  "marks": 7,
+  "jaccard": 0.306,
+  "null_mean": 0.302,
+  "p_systematic": 0.4242,
+  "top_mark": "crossing",
+  "top_coverage_2plus": 0.769,
+  "depth": {
+   "K2": {
+    "bases": 13,
+    "mean": 0.706,
+    "lo": 0.615,
+    "hi": 0.769
+   },
+   "K3": {
+    "bases": 2,
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   }
+  },
+  "mark_coverage_2plus": {
+   "crossing": 0.769,
+   "cap": 0.462,
+   "inner_bar": 0.385,
+   "loop": 0.231,
+   "ticks_inside": 0.154,
+   "tick_inside": 0.154,
+   "ticks_around": 0.077
+  }
+ }
+]
