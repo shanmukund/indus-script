@@ -1,0 +1,27 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+420,3737,1,35,34,35,high,5 evenly spaced full-height strokes
+420,3738,1,615-615-142-597-95-717-747,615-615-142-597-142-717-747,617-142-597-95-717-747,high,"two 3x5 grids = 617; 5th figure arm raised, no full staff = 95"
+420,3739,1,597-95-717-747,597-142-717-747,597-142-717-747,high,figure holds full-height staff = 142
+420,3741,1,421-3-1-900-740-690-435-255,420-3-1-900-740-690-435-255,424-3-1-900-740-690-435-255,medium,"4 verticals + plain cell row, no branches = 424 in book sign list"
+420,3742,1,428-3-900-740-690-435-255,422-3-900-740-690-435-255,422-3-900-740-690-435-255,high,"branches up-right + hatched cells = 422, not Y-forks"
+420,3745,1,428-3-900-740-690-435-255,422-3-900-740-690-435-255,422-3-900-740-690-435-255,high,same glyph as 3742 = 422
+420,3746,1,428-3-900-740-690-435-255,422-3-900-740-690-435-255,422-3-900-740-690-435-255,high,same glyph as 3742 = 422
+421,3757,1,740-100-176-428-3,740-100-176-422-3,740-100-176-422-3,high,branched verticals hatched cells = 422
+421,3759,1,740-100-176-428-3,740-100-176-422-3,740-100-176-422-3,high,branched verticals hatched cells = 422
+422,3776,1,407-585-33-705-233-235-806,407-585-32-705-233-235-806,407-585-33-705-233-235-806,high,3 full-height strokes
+423,3777,1,407-585-33-705-233-235-806,407-585-32-705-233-235-806,407-585-33-705-233-235-806,high,3 full-height strokes
+423,3788,1,740-690-435-255-231,740-690-435-255-220,740-690-435-255-231,high,last sign has inner vertical = 231
+425,3799,1,000-61-32-000-31-550-741,000-61-32-000-31-530-742,000-61-32-000-31-530-742,high,straight right arms = 530; two ticks on U = 742
+425,3803,1,699,705-705,699,medium,"paired stemmed U as one glyph, NR single-sign entry"
+425,3804,1,35-33-5,34-34-5,35-33-5,medium,8 long strokes with narrow gap after 5th: 5+3; 5 short
+425,3807,1,33,34,34,high,4 evenly spaced full-height strokes
+427,3824,1,790-743-253,790-743-140,790-743-140,high,stem and legs = 140
+427,3825,1,2-790-291-741,2-790-290-741,2-790-290-741,high,one inner line only = 290
+429,3984,1,520-515-503-240,520-70-503-240,520-70-503-240,high,stem rises above branch point = 70
+430,3994,1,000-000-35,000-000-36,000-000-33-33,medium,"6 strokes, narrow gap after 3rd: two numerals 3+3"
+430,3995,1,520-220-1-820-220-61-315,520-220-1-820-220-63-315,520-220-1-820-220-63-315,medium,short stroke joins long stroke = 63
+431,4008,1,527-550-233-235,527-555-233-235,527-555-233-235,high,extra hook at lower right = 555
+431,4012,1,625-253,625-140,625-140,high,stem and legs = 140
+432,4019,1,740-440,740-442,740-442,high,"left leg long, right short = 442"
+432,4020,1,455-480-943-90,455-66-942-90,455-66-942-90,high,heavy asymmetric caret = 66; striped bird body = 942
+432,4022,1,136-253-861-455-922,136-140-861-455-922,136-140-861-455-922,high,140 with stem and legs; crossed arc = 922
