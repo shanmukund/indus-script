@@ -17,24 +17,24 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 29,Allahdino,Lower Indus,15,1,1,Ad-11,MISC,-,N,None,None,000-415,2,verify,high,,28_49
 29,Altyn Depe,Central Asia,16,1,1,Alt-90,SEAL:S,L/R,Y,None,None,390-415,2,verify,high,,28_49
 30,Amri,Lower Indus,17,1,1,Ai-7,POT:T:g,L/R,Y,None,None,390-34,2,verify,high,,28_49
-30,Bakkar Buthi,Lower Indus,18,1,1,-,POT:T:g,R/L,Y,None,None,390-844-32-840-2-861,6,verify,high,double oval with 3 strokes: 844,28_49
-30,Bala-kot,Lower Indus,19,1,1,Blk-1,SEAL:S,R/L,Y,Bull1,-,226-3-2-293-350-146-413,7,verify,medium,,28_49
-30,Bala-kot,Lower Indus,20,1,1,Blk-2,SEAL:S,R/L,Y,Bull1,R,390-717-61-2-368-634,6,verify,medium,61: detached short stroke; box 4/4 thin ticks: 634,28_49
 30,Amri,Lower Indus,5412,1,1,-,POT:T:g,R/L,N,-,-,000-000-416,3,verify,high,two-tier comb: 416,28_49
 30,Amri,Lower Indus,5413,1,1,-,POT:T:g,R/L,?,-,-,515-851,2,verify,high,,28_49
 30,Amri,Lower Indus,5414,1,1,Ai-1,POT:T:g,NR,Y,-,-,515,1,verify,high,,28_49
 30,Amri,Lower Indus,5415,1,1,Ai-2,POT:T:g,NR,Y,-,-,480,1,verify,medium,symmetric caret: 480,28_49
+30,Bakkar Buthi,Lower Indus,18,1,1,-,POT:T:g,R/L,Y,None,None,390-844-32-840-2-861,6,verify,high,double oval with 3 strokes: 844,28_49
+30,Bala-kot,Lower Indus,19,1,1,Blk-1,SEAL:S,R/L,Y,Bull1,-,226-3-2-293-350-146-413,7,verify,medium,,28_49
+30,Bala-kot,Lower Indus,20,1,1,Blk-2,SEAL:S,R/L,Y,Bull1,R,390-717-61-2-368-634,6,verify,medium,61: detached short stroke; box 4/4 thin ticks: 634,28_49
 31,Bala-kot,Lower Indus,21,1,1,Blk-3,SEAL:S,R/L,N,Bull1:II,SAN,000-388-220-000-000,5,verify,medium,,28_49
 31,Bala-kot,Lower Indus,22,1,1,Blk-4,SEAL:S,R/L,Y,Bull1:II,SAN,527-554-293-368-634,5,verify,medium,box 4/4 thin ticks: 634,28_49
 31,Bala-kot,Lower Indus,23,1,1,Blk-6,BNGL,R/L,Y,None,None,752-798,2,verify,medium,,28_49
 31,Bala-kot,Lower Indus,24,1,1,Blk-5,SEAL:S,NR,Y,Bull3,S520,415,1,verify,high,,28_49
+31,Bala-kot,Lower Indus,5542,1,1,-,POT:T:p,R/L,Y,-,-,820-33,2,verify,high,,28_49
 31,Banawali,Eastern Headwaters,26,1,1,-,SEAL:S,R/L,Y,Goat:3,None,520-1,2,verify,high,,28_49
 31,Banawali,Eastern Headwaters,27,1,1,B-1,SEAL:S,R/L,Y,Bull1:O,HAF,90-740-220-2-368-550-820-820,8,verify,medium,,28_49
 31,Banawali,Eastern Headwaters,28,1,1,B-3,SEAL:S,R/L,Y,Bull1,S520,220-14,2,verify,high,,28_49
 31,Banawali,Eastern Headwaters,29,1,1,B-4,SEAL:S,R/L,Y,Bull3,S390,740-797,2,verify,high,,28_49
 31,Banawali,Eastern Headwaters,30,1,1,B-5,SEAL:S,R/L,Y,Bull3,None,2-817,2,verify,high,,28_49
 31,Banawali,Eastern Headwaters,31,1,1,B-7,SEAL:S,R/L,Y,Buff,None,2-817,2,verify,high,,28_49
-31,Bala-kot,Lower Indus,5542,1,1,-,POT:T:p,R/L,Y,-,-,820-33,2,verify,high,,28_49
 32,Banawali,Eastern Headwaters,32,1,1,B-8,SEAL:S,R/L,Y,Goat:4,None,740-61,2,verify,high,short stroke detached: 61,28_49
 32,Banawali,Eastern Headwaters,33,1,1,B-9,SEAL:S,R/L,Y,Goat:3,None,390-4,2,verify,high,,28_49
 32,Banawali,Eastern Headwaters,34,1,1,B-10,SEAL:S,NR,Y,Goat:3,S390,7,1,verify,high,,28_49
@@ -53,18 +53,18 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 33,Banawali,Eastern Headwaters,46,1,1,B-30,POT:T:g,-,N,None,None,740-000,2,verify,high,,28_49
 33,Banawali,Eastern Headwaters,47,1,1,B-32,POT:T:g,NR,Y,None,None,226,1,verify,high,,28_49
 33,Banawali,Eastern Headwaters,48,1,1,B-35,POT:T:g,-,N,None,None,700-000,2,verify,high,,28_49
-33,Bhirrana,Eastern Headwaters,50,1,1,-,SEAL:S,L/R,Y,Buff,None,390-6,2,verify,high,,28_49
-33,Baror,Inter-Riverine,216,1,1,-,SEAL:S,R/L,N,Bull1:I,SAF,000-000-2-257-550,5,verify,medium,,28_49
 33,Banawali,Eastern Headwaters,5441,1,1,-,SEAL:S,R/L,Y,Scene,None,520-1,2,verify,high,,28_49
 33,Banawali,Eastern Headwaters,5567,1,1,-,SEAL:S,L/R,N,Scene,-,000-220-000-368-220-31,6,verify,high,,28_49
+33,Baror,Inter-Riverine,216,1,1,-,SEAL:S,R/L,N,Bull1:I,SAF,000-000-2-257-550,5,verify,medium,,28_49
+33,Bhirrana,Eastern Headwaters,50,1,1,-,SEAL:S,L/R,Y,Buff,None,390-6,2,verify,high,,28_49
 34,Bhirrana,Eastern Headwaters,51,1,1,-,SEAL:S,NR,Y,Goat:3,S390,6,1,verify,high,,28_49
 34,Bhirrana,Eastern Headwaters,52,1,1,-,SEAL:S,R/L,Y,Bull1,RAN,236-2-820,3,verify,high,fish with chevron: 236,28_49
+34,Bhirrana,Eastern Headwaters,4080,1,1,-,SEAL:S,NR,Y,Othr,None,740,1,verify,high,,28_49
+34,Bhirrana,Eastern Headwaters,5220,1,1,-,SEAL:S,R/L,Y,Bull1:II,None,520-463-510,3,verify,high,plain triangles without stalks: 463,28_49
 34,Chandigarh,Eastern Headwaters,53,1,1,Ch-1,POT:T:g,-,N,None,None,220-000-740-550-705,5,verify,high,,28_49
 34,Chandigarh,Eastern Headwaters,54,1,1,Ch-2,POT:T:g,R/L,Y,None,None,740-50-705,3,verify,high,,28_49
 34,Chandigarh,Eastern Headwaters,55,1,1,Ch-4,POT:T:g,-,N,None,None,000-000-491,3,verify,high,,28_49
 34,Chanhu-daro,Lower Indus,56,1,1,C-88,TAB:B,-,Y,None,None,31-705-167,3,verify,high,,28_49
-34,Bhirrana,Eastern Headwaters,4080,1,1,-,SEAL:S,NR,Y,Othr,None,740,1,verify,high,,28_49
-34,Bhirrana,Eastern Headwaters,5220,1,1,-,SEAL:S,R/L,Y,Bull1:II,None,520-463-510,3,verify,high,plain triangles without stalks: 463,28_49
 35,Chanhu-daro,Lower Indus,57,1,1,C-87,TAG:P,R/L,Y,None,None,740-407,2,verify,medium,right arm with up-left tine: 407,28_49
 35,Chanhu-daro,Lower Indus,58,1,1,C-72,SEAL:S,L/R,Y,Bull3,RBN,740-386,2,verify,high,,28_49
 35,Chanhu-daro,Lower Indus,59,1,1,C-52,SEAL:S,NR,Y,Bull1:W,SAN,679,1,verify,high,,28_49
@@ -147,13 +147,14 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 40,Chanhu-daro,Lower Indus,120,1,1,C-39,ROD,T/B,Y,None,None,909-540-540,3,verify,high,two plain bowties: 540-540,28_49
 40,Chanhu-daro,Lower Indus,121,1,1,C-40,IMPL,R/L,N,None,None,740-000-835-240-235-31-900-66,8,verify,medium,oval with ticks top and bottom: 835; crossed-top fish: 240,28_49
 41,Chanhu-daro,Lower Indus,121,2,1,C-40,IMPL,R/L,Y,None,None,390-95-909-5-825-776-220-16,8,verify,medium,"figure with arm bent upward, no pole to ground: 95",28_49
-41,Daimabad,South India,122,1,1,Dmd-1,MISC,NR,Y,None,None,740,1,verify,high,,28_49
-41,Daimabad,South India,1424,1,1,Dmd-8,POT:T:g,R/L,N,-,-,000-000-817,3,verify,high,,28_49
 41,Chanhu-daro,Lower Indus,4816,1,1,C-36,POT:T:g,NR,Y,-,-,540,1,verify,high,,28_49
 41,Chanhu-daro,Lower Indus,5258,1,1,C-19,SEAL:S,-,?,?,None,838,1,verify,high,line rises from bottom to middle: 838,28_49
 41,Chanhu-daro,Lower Indus,5271,1,1,C-91,POT:T:p,R/L,Y,None,None,740-177,2,verify,medium,,28_49
 41,Chanhu-daro,Lower Indus,5272,1,1,C-94,MISC,R/L,Y,None,None,740-463-503,3,verify,high,plain triangles without stalks: 463,28_49
 41,Chanhu-daro,Lower Indus,5272,2,1,C-94,MISC,NR,Y,None,None,909,1,verify,high,,28_49
+41,Daimabad,South India,122,1,1,Dmd-1,MISC,NR,Y,None,None,740,1,verify,high,,28_49
+41,Daimabad,South India,1424,1,1,Dmd-8,POT:T:g,R/L,N,-,-,000-000-817,3,verify,high,,28_49
+42,Derawar Ther,Inter-Riverine,5419,1,1,-,POT:T:g,NR,Y,-,-,34,1,verify,high,,28_49
 42,Desalpur,Gujarat/Kutch,123,1,1,Dlp-1,SEAL:R,R/L,Y,None,None,740-920-320-233-240-3-817,7,verify,medium,arc with loop: 920; fish with crossbar: 233; crossed-top fish: 240,28_49
 42,Desalpur,Gujarat/Kutch,124,1,1,Dlp-2,SEAL:R,-,Y,None,None,590-408-790-440,4,verify,high,,28_49
 42,Desalpur,Gujarat/Kutch,125,1,1,Dlp-3,TAG,-,Y,None,None,394-32-2-892-740,5,verify,high,,28_49
@@ -161,7 +162,6 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 42,Dholavira,Gujarat/Kutch,126,2,2,-,SEAL:S,BUS,N,Comp,None,740-781-000-742-13,5,verify,medium,,28_49
 42,Dholavira,Gujarat/Kutch,127,1,1,-,SEAL:S,R/L,Y,Bull1:W,RCF,151-892-32,3,verify,medium,single-stem braced figure: 151,28_49
 42,Dholavira,Gujarat/Kutch,128,1,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,156-19,2,verify,medium,,28_49
-42,Derawar Ther,Inter-Riverine,5419,1,1,-,POT:T:g,NR,Y,-,-,34,1,verify,high,,28_49
 43,Dholavira,Gujarat/Kutch,129,1,1,-,SEAL:S,R/L,Y,Bull1:J,HBF,93-808,2,verify,high,,28_49
 43,Dholavira,Gujarat/Kutch,130,1,1,-,SEAL:S,R/L,Y,Bull1:W,S??,740-879-220-416-803-2-861,7,verify,medium,diamond cross with marks in cells: 879,28_49
 43,Dholavira,Gujarat/Kutch,130,2,2,-,SEAL:S,R/L,Y,Bull1:W,S??,244-165,2,verify,high,,28_49
@@ -394,22 +394,22 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 59,Farmana,Eastern Headwaters,154,1,1,-,POT:T:g,-,?,None,None,390-390,2,verify,high,,50_70
 59,Farmana,Eastern Headwaters,155,1,1,-,POT:T:g,-,?,None,None,740,1,verify,high,,50_70
 60,Ganweriwala,Inter-Riverine,156,1,1,-,TAB:B,L/R,?,Scene,None,400-740-900,3,verify,high,,50_70
-60,Gharo Bhiro,Lower Indus,157,1,1,Grb-1,SEAL:R,R/L,Y,None,None,740-923-838,3,verify,high,oval with line rising from base: 838,50_70
 60,Ganweriwala,Inter-Riverine,3769,1,1,-,TAG,R/L,Y,-,-,740-400-61-297-353-125-176,7,verify,medium,crossbar-over-loop sign is 353; figure joined to D-diagonal is 125,50_70
+60,Gharo Bhiro,Lower Indus,157,1,1,Grb-1,SEAL:R,R/L,Y,None,None,740-923-838,3,verify,high,oval with line rising from base: 838,50_70
 60,Girsu,Mesopotamia,5222,1,1,-,SEAL:C,R/L,N,Gaur,Trough,740-000-744-13-255,5,verify,high,,50_70
 61,Gola Dhoro (Bagasra),Gujarat/Kutch,158,1,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,236-140-893-861,4,verify,medium,crossed-loop figure with stroke to upper left: 140; double D is single sign 893,50_70
-61,Gonur Depe,Central Asia,4155,1,1,-,SEAL:S,R/L,Y,Elep,None,740-390-590-125-220-235-2-285,8,verify,high,figure joined to D-diagonal is single sign 125,50_70
 61,Gola Dhoro (Bagasra),Gujarat/Kutch,5215,1,1,-,SEAL:S,R/L,Y,Bull1:L,SAN,155-5,2,verify,medium,tall ovals hang directly from box corners with V mark: 155; five short strokes,50_70
 61,Gola Dhoro (Bagasra),Gujarat/Kutch,5216,1,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,90-740-100-415-240-820-33,7,verify,high,forked-head figure is 100; raised-arm figure is 240; jar has no mid tick,50_70
 61,Gola Dhoro (Bagasra),Gujarat/Kutch,5218,1,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,520-70-495-240-60-297-368-632-32,9,verify,medium,shaft rises above arms: 70; raised-arm figure 240; chevron with extra leg 297; box with three ticks 632,50_70
 61,Gola Dhoro (Bagasra),Gujarat/Kutch,5219,1,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,292-352-125-741-900-322,6,verify,medium,comb over oval is 352; figure joined to D-diagonal is 125,50_70
+61,Gonur Depe,Central Asia,4155,1,1,-,SEAL:S,R/L,Y,Elep,None,740-390-590-125-220-235-2-285,8,verify,high,figure joined to D-diagonal is single sign 125,50_70
 61,Guddal A,Inter-Riverine,5418,1,1,-,POT:T:g,-,?,-,-,220,1,verify,high,,50_70
 62,Gumla,Upper Indus,159,1,1,G-8,POT:T:p,NR,Y,None,None,840,1,verify,high,,50_70
+62,Gumla,Upper Indus,5546,1,1,G-10,POT:T:p,NR,Y,-,-,242,1,verify,medium,raised arms plus crossbar inside body: 242,50_70
 62,Hajar,Persian Gulf,160,1,1,-,TAB:I,R/L,Y,Gaur,None,617-117,2,verify,high,,50_70
 62,Harappa,Inter-Riverine,161,1,1,H-1438,POT:T:g,-,N,None,None,000-615,2,verify,high,,50_70
 62,Harappa,Inter-Riverine,162,1,1,H-1189,TAB:I,R/L,Y,None,None,33-255,2,verify,high,,50_70
 62,Harappa,Inter-Riverine,162,2,1,H-1189,TAB:I,R/L,N,None,None,33-000-000,3,verify,high,three full-height strokes by pixel columns (third touches hatched block),50_70
-62,Gumla,Upper Indus,5546,1,1,G-10,POT:T:p,NR,Y,-,-,242,1,verify,medium,raised arms plus crossbar inside body: 242,50_70
 63,Harappa,Inter-Riverine,163,1,1,H-1128,TAB:B,-,N,None,None,000-32,2,verify,high,,50_70
 63,Harappa,Inter-Riverine,163,2,1,H-1128,TAB:B,-,N,None,None,740-000,2,verify,high,,50_70
 63,Harappa,Inter-Riverine,164,1,1,H-1507,MISC,R/L,N,None,None,520-1-90-000,4,verify,high,,50_70
@@ -3127,11 +3127,11 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 257,Hissam-dheri,Upper Indus,1873,1,1,Hd-4,POT:T:g,-,Y,None,None,1-480,2,agreed,high,,252_266
 257,Hulas,Eastern Headwaters,1874,1,1,Hls-1,TAG:P,R/L,Y,None,None,740-407-590,3,agreed,high,,252_266
 257,Janabiyah,Persian Gulf,5232,1,1,-,SEAL:C,L/R,Y,Gaur,None,55-99-121-55-831-31-71,7,adjudicated,high,last sign has crossbar on shaft = 71,252_266
-258,Kalibangan,Inter-Riverine,1408,1,1,K-46,SEAL,-,N,-,-,000-220-000,3,agreed,high,,252_266
 258,Jhukar,Lower Indus,1875,1,1,Jk-2,SEAL:S,R/L,Y,Bull1:J,SAN,740-803-233-2-817,5,agreed,high,,252_266
-258,Kalibangan,Inter-Riverine,1876,1,1,K-63,SEAL:R,R/L,Y,None,None,400-740-776-495,4,agreed,high,,252_266
-258,Kalba,Persian Gulf,5551,1,1,-,SEAL:C,NR,Y,None,None,91,1,agreed,high,,252_266
 258,Juna Khatiya,Gujarat/Kutch,5564,1,1,-,POT:T:g,-,N,-,-,000-32-705,3,agreed,high,,252_266
+258,Kalba,Persian Gulf,5551,1,1,-,SEAL:C,NR,Y,None,None,91,1,agreed,high,,252_266
+258,Kalibangan,Inter-Riverine,1408,1,1,K-46,SEAL,-,N,-,-,000-220-000,3,agreed,high,,252_266
+258,Kalibangan,Inter-Riverine,1876,1,1,K-63,SEAL:R,R/L,Y,None,None,400-740-776-495,4,agreed,high,,252_266
 259,Kalibangan,Inter-Riverine,1877,1,1,K-1,SEAL:S,R/L,Y,Bull1:W,SAN,31-504-632-32,4,agreed,high,,252_266
 259,Kalibangan,Inter-Riverine,1878,1,1,K-2,SEAL:S,R/L,N,Bull1:W,RBF,740-585-17-2-000,5,agreed,high,,252_266
 259,Kalibangan,Inter-Riverine,1879,1,1,K-4,SEAL:S,R/L,Y,Bull1:W,SAF,36-269-140-2-741-60-920,7,adjudicated+review,high,6 full-height strokes by pixel profile = 36; review: pos2 fish without double shaft = 269 (checker right),252_266
@@ -3349,33 +3349,33 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 274,Kanmer,Gujarat/Kutch,5421,1,1,-,SEAL:S,R/L,Y,Ass,-,520-31,2,agreed,high,,267_281
 274,Kanmer,Gujarat/Kutch,5452,1,1,-,POT:T:g,-,Y,None,None,220,1,agreed,high,,267_281
 274,Karanpura,Inter-Riverine,5453,1,1,-,SEAL:S,R/L,Y,Bull1:W,Pipal,415-820,2,agreed,high,,267_281
-275,Khirsara,Gujarat/Kutch,1968,1,1,Krs-1,SEAL:R,R/L,Y,None,None,215-1-480-306-813-33-60-413-346-706,10,adjudicated,medium,sign 4 has 3 top lines and 5 bottom strokes; 293 has only 4; best fit 306,267_281
-275,Khirsara,Gujarat/Kutch,1969,1,1,Krs-2,SEAL:R,R/L,Y,None,None,740-575-17,3,agreed,high,,267_281
+275,Karanpura,Inter-Riverine,5454,1,1,-,SEAL:S,NR,Y,Bull3,None,237,1,agreed,high,,267_281
+275,Karanpura,Inter-Riverine,5544,1,1,-,POT:T:p,-,?,-,-,411-956,2,agreed,high,,267_281
 275,Karzakan,Persian Gulf,5227,1,1,-,SEAL:C,R/L,Y,Gaur,None,220-455-31-91,4,agreed,high,,267_281
 275,Karzakan,Persian Gulf,5228,1,1,-,SEAL:C,R/L,Y,Gaur,None,33-1-32-91,4,agreed,high,,267_281
 275,Karzakan,Persian Gulf,5230,1,1,-,SEAL:C,NR,Y,Gaur,None,740,1,agreed,high,,267_281
 275,Karzakan,Persian Gulf,5230,2,2,-,SEAL:C,NR,Y,Gaur,None,740,1,agreed,high,,267_281
-275,Karanpura,Inter-Riverine,5454,1,1,-,SEAL:S,NR,Y,Bull3,None,237,1,agreed,high,,267_281
-275,Karanpura,Inter-Riverine,5544,1,1,-,POT:T:p,-,?,-,-,411-956,2,agreed,high,,267_281
+275,Khirsara,Gujarat/Kutch,1968,1,1,Krs-1,SEAL:R,R/L,Y,None,None,215-1-480-306-813-33-60-413-346-706,10,adjudicated,medium,sign 4 has 3 top lines and 5 bottom strokes; 293 has only 4; best fit 306,267_281
+275,Khirsara,Gujarat/Kutch,1969,1,1,Krs-2,SEAL:R,R/L,Y,None,None,740-575-17,3,agreed,high,,267_281
+276,Khirsara,Gujarat/Kutch,4895,1,1,-,SEAL:R,R/L,?,None,None,354-1-405-840-626-416-220-415-798-745,10,agreed,high,,267_281
+276,Khirsara,Gujarat/Kutch,5455,1,1,-,SEAL:S,R/L,Y,Bull1:W,SAN,390-16-13-820,4,adjudicated,medium,"thin 3-over-3 strokes plus thicker 2-over-1 strokes interleaved = 16 and 13, not 19",267_281
 276,Kish,Mesopotamia,1970,1,1,-,SEAL:S,-,N,Bull1,R,000-637-240,3,agreed,high,,267_281
 276,Kish,Mesopotamia,1971,1,1,-,SEAL:S,R/L,Y,Bull1:L,SAN,740-390-590-220-3-60-840-416,8,adjudicated,high,three full strokes before 60 (pixel count),267_281
 276,Kot-Diji,Lower Indus,1972,1,1,Kd-7,POT:T:g,R/L,N,None,None,31-220-000-741-850-1-111-3,8,agreed,high,,267_281
 276,Kot-Diji,Lower Indus,1973,1,1,Kd-8,POT:T:g,R/L,N,None,None,000-552-920-000-632,5,adjudicated,high,bowtie halves have hooked arm tips and narrow internal gap = single sign 552,267_281
 276,Kot-Diji,Lower Indus,1974,1,1,Kd-9,POT:T:g,-,Y,None,None,33-95,2,agreed,high,,267_281
 276,Kot-Diji,Lower Indus,1975,1,1,Kd-10,POT:T:g,-,?,None,None,740,1,agreed,high,,267_281
-276,Khirsara,Gujarat/Kutch,4895,1,1,-,SEAL:R,R/L,?,None,None,354-1-405-840-626-416-220-415-798-745,10,agreed,high,,267_281
-276,Khirsara,Gujarat/Kutch,5455,1,1,-,SEAL:S,R/L,Y,Bull1:W,SAN,390-16-13-820,4,adjudicated,medium,"thin 3-over-3 strokes plus thicker 2-over-1 strokes interleaved = 16 and 13, not 19",267_281
 277,Kot-Diji,Lower Indus,1976,1,1,Kd-11,POT:T:g,-,?,None,None,740,1,agreed,high,,267_281
 277,Kot-Diji,Lower Indus,1977,1,1,Kd-12,POT:T:g,-,?,None,None,151,1,agreed,high,,267_281
 277,Kot-Diji,Lower Indus,1978,1,1,Kd-14,POT:T:g,-,Y,None,None,33-3,2,agreed,high,,267_281
 277,Kot-Diji,Lower Indus,1979,1,1,Kd-15,POT:T:g,-,?,None,None,2-700,2,agreed,high,,267_281
 277,Kot-Diji,Lower Indus,1979,2,2,Kd-15,POT:T:g,-,N,None,None,000,1,agreed,high,,267_281
 277,Kot-Diji,Lower Indus,1980,1,1,Kd-16,POT:T:g,NR,Y,None,None,463,1,adjudicated,high,three triangles on base line with no stems; 463 in low-res list (not in HR chart),267_281
+277,Kot-Diji,Lower Indus,5505,1,1,Kd-1,POT:T:g,-,?,-,-,480,1,agreed,high,,267_281
 277,Lakhanjo-daro,Lower Indus,5234,1,1,-,SEAL:S,R/L,Y,Bull1:S,RAN,740-61,2,agreed,high,,267_281
 277,Lakhanjo-daro,Lower Indus,5235,1,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,740-32-29-2-281,5,agreed,high,,267_281
 277,Lakhanjo-daro,Lower Indus,5236,1,1,-,SEAL:S,R/L,Y,Bull1:W,S,740-405-590-60-146,5,agreed,high,,267_281
 277,Lakhanjo-daro,Lower Indus,5239,1,1,-,SEAL:R,R/L,N,-,-,740-000-000,3,agreed,high,,267_281
-277,Kot-Diji,Lower Indus,5505,1,1,Kd-1,POT:T:g,-,?,-,-,480,1,agreed,high,,267_281
 278,Lakhanjo-daro,Lower Indus,5241,1,1,-,TAB:B,NR,Y,Scene,-,740,1,agreed,high,,267_281
 278,Lakhanjo-daro,Lower Indus,5242,1,1,-,TAB:B,NR,Y,Swas,None,156,1,agreed,high,,267_281
 278,Lakhanjo-daro,Lower Indus,5242,2,2,-,TAB:B,SYM,Y,Swas,None,382-382-382,3,agreed,high,,267_281
@@ -3594,13 +3594,13 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 293,Lothal,Gujarat/Kutch,5506,1,1,L-54,SEAL:S,R/L,N,None,None,000-60-31-575,4,agreed,high,,282_296
 293,Lothal,Gujarat/Kutch,5506,2,2,L-54,SEAL:S,NR,Y,None,None,575,1,agreed,high,,282_296
 293,Lothal,Gujarat/Kutch,5507,1,1,L-176,TAG,R/L,N,-,-,000-32-000,3,agreed,high,,282_296
-294,Luristan,Iranian Plateau,2153,1,1,-,SEAL:C,R/L,Y,Gaur,-,831-413-840-91,4,agreed,high,,282_296
-294,Miri Qalat,Iranian Plateau,5442,1,1,MQ-11,SEAL:S,L/R,Y,Bull1:I,S740,740-742,2,agreed,high,,282_296
-294,Miri Qalat,Iranian Plateau,5444,1,1,MQ-12,SEAL:S,L/R,Y,Bull3,None,520-13,2,agreed,high,,282_296
 294,Lothal,Gujarat/Kutch,5508,1,1,L-177,TAG,-,N,-,-,000-700-32,3,agreed,high,,282_296
 294,Lothal,Gujarat/Kutch,5509,1,1,L-232,POT:T:g,R/L,?,-,-,1-900-839,3,adjudicated,medium,"short vertical stroke detached from arc, not a crossing tick = 1 + 900",282_296
 294,Lothal,Gujarat/Kutch,5510,1,1,L-233,POT:T:g,NR,Y,-,-,839,1,agreed,high,,282_296
 294,Lothal,Gujarat/Kutch,5511,1,1,L-81,SEAL,R/L,N,-,-,740-000,2,agreed,high,,282_296
+294,Luristan,Iranian Plateau,2153,1,1,-,SEAL:C,R/L,Y,Gaur,-,831-413-840-91,4,agreed,high,,282_296
+294,Miri Qalat,Iranian Plateau,5442,1,1,MQ-11,SEAL:S,L/R,Y,Bull1:I,S740,740-742,2,agreed,high,,282_296
+294,Miri Qalat,Iranian Plateau,5444,1,1,MQ-12,SEAL:S,L/R,Y,Bull3,None,520-13,2,agreed,high,,282_296
 295,Mohenjo-daro,Lower Indus,180,1,1,M-584,TAB:C,R/L,N,Anth,-,740-900-000-407-000-000-000,7,adjudicated,medium,"right arm hooks back up-left with one twig, left arm plain = 407",282_296
 295,Mohenjo-daro,Lower Indus,219,1,1,M-1140,SEAL:S,R/L,N,Rhin,Trough,151-000-60-000,4,agreed,high,,282_296
 295,Mohenjo-daro,Lower Indus,278,1,1,M-592,TAB:C,R/L,?,Hgls,None,617-142-1-595-95,5,adjudicated,medium,lone short stroke stands free between staff of 142 and box; box has single stem = 595,282_296
@@ -5631,16 +5631,18 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 441,Nuhato,Lower Indus,5251,1,1,-,SEAL:S,R/L,N,-,-,000-390,2,agreed,high,,433_447
 441,Nuhato,Lower Indus,5252,1,1,-,SEAL:R,R/L,Y,-,-,740-900-803,3,agreed,high,,433_447
 441,Nuhato,Lower Indus,5253,1,1,-,POT:T:g,-,N,-,-,892-000,2,agreed,high,,433_447
-442,Pabumath,Gujarat/Kutch,3861,1,1,Pbm-1,SEAL:S,R/L,N,Bull1:J,S,220-416-220-415-741-000,6,agreed,high,,433_447
-442,Pirak,Lower Indus,3862,1,1,Pk-1,SEAL:S,R/L,?,Bull1:L,SAN,740-176-741-440-405,5,adjudicated,medium,"last sign: right arm straight up-right with two up-left twigs, no hook back: 405",433_447
 442,Nuhato,Lower Indus,5254,1,1,-,POT:T:g,-,?,-,-,500,1,agreed,high,,433_447
 442,Nuhato,Lower Indus,5255,1,1,-,POT:T:g,NR,Y,-,-,700,1,agreed,high,,433_447
 442,Ornach Area,Iranian Plateau,5405,1,1,-,SEAL:S,R/L,N,Zebu,-,000-374-000-820,4,agreed,high,,433_447
-443,Rahman-deri,Upper Indus,590,1,1,Rhd-269,MISC,NR,Y,None,None,705,1,agreed,high,,433_447
+442,Pabumath,Gujarat/Kutch,3861,1,1,Pbm-1,SEAL:S,R/L,N,Bull1:J,S,220-416-220-415-741-000,6,agreed,high,,433_447
+442,Pirak,Lower Indus,3862,1,1,Pk-1,SEAL:S,R/L,?,Bull1:L,SAN,740-176-741-440-405,5,adjudicated,medium,"last sign: right arm straight up-right with two up-left twigs, no hook back: 405",433_447
 443,Qala'at Al-Bahrain,Persian Gulf,3863,1,1,-,SEAL:C,L/R,Y,Gaur,None,160-90-55-60-190,5,agreed,high,,433_447
 443,Ra's Al-Junayz,Persian Gulf,3864,1,1,-,POT:T:g,R/L,N,None,None,740-29-220-000,4,agreed,high,,433_447
 443,Ra's Al-Junayz,Persian Gulf,3865,1,1,-,POT:T:g,R/L,Y,None,None,405-4,2,adjudicated,medium,"first sign: right arm straight with two up-left twigs, tip not hooked: 405",433_447
 443,Ra's Al-Junayz,Persian Gulf,3866,1,1,-,POT:T:g,R/L,?,None,None,740-892-517,3,agreed,high,,433_447
+443,Rahman-deri,Upper Indus,590,1,1,Rhd-269,MISC,NR,Y,None,None,705,1,agreed,high,,433_447
+444,Rajanpur,Inter-Riverine,4290,1,1,-,TAB:B,R/L,Y,Maze,None,400-740-690-436-255,5,agreed,high,,433_447
+444,Rajanpur,Inter-Riverine,4290,2,2,-,TAB:B,R/L,Y,Maze,None,700-33,2,agreed,high,,433_447
 444,Rakhigarhi,Eastern Headwaters,3867,1,1,Rgr-2,SEAL:R,R/L,N,None,None,527-554-000-000-60-892-705,7,agreed,high,,433_447
 444,Rakhigarhi,Eastern Headwaters,3868,1,1,Rgr-3,TAG:W,R/L,Y,Bull1,SAN,130-32-820,3,agreed,high,,433_447
 444,Rakhigarhi,Eastern Headwaters,3868,2,2,Rgr-3,TAG:W,R/L,Y,Bull1,SAN,130-32-820,3,agreed,high,,433_447
@@ -5648,37 +5650,35 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 444,Rakhigarhi,Eastern Headwaters,4148,1,1,-,SEAL:S,R/L,N,Bull1,-,740-690-435-255-2-267-000-33,8,agreed,high,,433_447
 444,Rakhigarhi,Eastern Headwaters,4153,1,1,-,SEAL:S,R/L,Y,Rhin,None,520-73,2,agreed,high,,433_447
 444,Rakhigarhi,Eastern Headwaters,4154,1,1,-,SEAL:S,R/L,N,Bull1,-,240-803-2-861,4,agreed,high,,433_447
-444,Rajanpur,Inter-Riverine,4290,1,1,-,TAB:B,R/L,Y,Maze,None,400-740-690-436-255,5,agreed,high,,433_447
-444,Rajanpur,Inter-Riverine,4290,2,2,-,TAB:B,R/L,Y,Maze,None,700-33,2,agreed,high,,433_447
-445,Rodji,Gujarat/Kutch,1499,1,1,Rjd-1,POT:T:g,R/L,?,-,-,390-390,2,agreed,high,,433_447
-445,Rappwala Ther,Inter-Riverine,5417,1,1,-,POT:T:g,-,N,-,-,000-740,2,agreed,high,,433_447
 445,Rakhigarhi,Eastern Headwaters,5468,1,1,-,SEAL:CY,R/L,N,Gavi,None,361-2-000-317-688,5,agreed,high,,433_447
 445,Rakhigarhi,Eastern Headwaters,5559,1,1,-,Unknown,-,?,-,-,706-220,2,agreed,high,,433_447
 445,Rakhigarhi,Eastern Headwaters,5560,1,1,-,TAG,R/L,N,Elep,-,000-100-415-240-741-60-920,7,agreed,high,,433_447
 445,Rakhigarhi,Eastern Headwaters,5561,1,1,-,TAB:I,R/L,N,-,-,400-520-000,3,agreed,high,,433_447
 445,Rakhigarhi,Eastern Headwaters,5562,1,1,-,TAB:I,-,N,-,-,000-220,2,agreed,high,,433_447
 445,Rakhigarhi,Eastern Headwaters,5563,1,1,-,POT:T:g,-,Y,-,-,382-520,2,agreed,high,,433_447
+445,Rappwala Ther,Inter-Riverine,5417,1,1,-,POT:T:g,-,N,-,-,000-740,2,agreed,high,,433_447
+445,Rodji,Gujarat/Kutch,1499,1,1,Rjd-1,POT:T:g,R/L,?,-,-,390-390,2,agreed,high,,433_447
 446,Rodji,Gujarat/Kutch,3870,1,1,Rjd-2,POT:T:g,R/L,N,None,None,134-590-920-000,4,agreed,high,,433_447
+446,Rodji,Gujarat/Kutch,5400,1,1,Rjd-3,POT:T:g,-,?,-,-,683,1,agreed,high,,433_447
+446,Rodji,Gujarat/Kutch,5539,1,1,Rjd-76,POT:T:g,-,?,-,-,455,1,agreed,high,,433_447
 446,Rupar,Eastern Headwaters,3871,1,1,-,POT:T:g,R/L,N,None,None,000-590-220-33,4,agreed,high,,433_447
 446,Rupar,Eastern Headwaters,3872,1,1,-,TAG:L,R/L,Y,Bull1:J,SAN,740-585-17,3,agreed,high,,433_447
 446,Rupar,Eastern Headwaters,3872,2,2,-,TAG:L,R/L,N,Bull1:J,SAN,303-460-000,3,adjudicated,medium,"3 upper lines capped, 5 lower legs (rules out 297); doubled line at bend fits 303",433_447
 446,Rupar,Eastern Headwaters,3872,3,3,-,TAG:L,R/L,Y,Bull1:J,SAN,740-877-32-235,4,agreed,high,,433_447
 446,Rupar,Eastern Headwaters,3873,1,1,Rpr-1,TAB:I,R/L,Y,Bult,None,400-226-415,3,agreed,high,,433_447
-446,Rodji,Gujarat/Kutch,5400,1,1,Rjd-3,POT:T:g,-,?,-,-,683,1,agreed,high,,433_447
-446,Rodji,Gujarat/Kutch,5539,1,1,Rjd-76,POT:T:g,-,?,-,-,455,1,agreed,high,,433_447
+447,Saar,Persian Gulf,5229,1,1,-,SEAL:C,R/L,Y,None,None,31-93-1-91-220-55,6,agreed,high,,433_447
 447,Salut,Persian Gulf,4173,1,1,-,SEAL:S,R/L,Y,Gaur,Trough,392-4-2-278-595,5,agreed,high,,433_447
 447,Salut,Persian Gulf,4174,1,1,-,TAG,R/L,N,Elep,None,921-000,2,agreed,high,,433_447
-447,Saar,Persian Gulf,5229,1,1,-,SEAL:C,R/L,Y,None,None,31-93-1-91-220-55,6,agreed,high,,433_447
 447,Shikarpur,Gujarat/Kutch,5451,1,1,-,SEAL:S,L/R,Y,Rhin,-,335-220-98-921-861,5,agreed,high,,433_447
 447,Shikarpur,Gujarat/Kutch,5541,1,1,-,POT:T:p,R/L,N,-,-,2-861-000,3,agreed,high,,433_447
 447,Shikarpur,Gujarat/Kutch,5549,1,1,-,POT:T:p,-,?,-,-,820,1,agreed,high,,433_447
 447,Shikarpur,Gujarat/Kutch,5550,1,1,-,POT:T:p,R/L,?,-,-,2-920,2,agreed,high,,433_447
 447,Shikarpur,Gujarat/Kutch,5552,1,1,-,POT:T:g,-,?,-,-,742,1,agreed,high,,433_447
-448,Shortughai,Central Asia,3874,1,1,Sh-69,SEAL:S,R/L,Y,Rhin,None,426-3,2,agreed,high,,448_453
-448,Sibri,Iranian Plateau,5386,1,1,Sb-4,SEAL,-,N,None,None,000-95,2,agreed,high,,448_453
 448,Shikarpur,Gujarat/Kutch,5553,1,1,-,POT:T:g,R/L,Y,None,None,392-861,2,agreed,high,,448_453
 448,Shikarpur,Gujarat/Kutch,5554,1,1,-,POT:T:g,-,?,-,-,000-590,2,agreed,high,,448_453
 448,Shikarpur,Gujarat/Kutch,5555,1,1,-,POT:T:g,R/L,N,-,-,740-000,2,agreed,high,,448_453
+448,Shortughai,Central Asia,3874,1,1,Sh-69,SEAL:S,R/L,Y,Rhin,None,426-3,2,agreed,high,,448_453
+448,Sibri,Iranian Plateau,5386,1,1,Sb-4,SEAL,-,N,None,None,000-95,2,agreed,high,,448_453
 449,Surkotada,Gujarat/Kutch,3875,1,1,Sktd-1,SEAL:S,R/L,Y,Bull1,RAN,390-4-2-390-125-820,6,agreed,high,,448_453
 449,Surkotada,Gujarat/Kutch,3876,1,1,Sktd-2,SEAL:S,R/L,Y,None,None,740-60-390-803-740,5,agreed,high,,448_453
 449,Surkotada,Gujarat/Kutch,3877,1,1,Sktd-3,POT:T:p,-,?,None,None,820,1,agreed,high,,448_453
@@ -5688,18 +5688,18 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 449,Susa,Iranian Plateau,3881,1,1,-,SEAL:C,R/L,N,Gaur,None,700-604-407-90-365-000,6,agreed,high,,448_453
 449,Susa,Iranian Plateau,3882,1,1,-,SEAL:CY,R/L,Y,Gaur,Trough,416-150-2-55-31-319-1-924,8,agreed,high,,448_453
 450,Tarkhanewala-dera,Inter-Riverine,3883,1,1,Tkwd-3,POT:T:g,NR,Y,None,None,235,1,agreed,high,,448_453
-450,Tell Umma,Mesopotamia,3884,1,1,-,TAG:L,R/L,Y,Bull1,SAN,390-4-2-705-127,5,agreed,high,,448_453
-450,Tello,Mesopotamia,3885,1,1,-,SEAL:S,R/L,N,Tigr,Trough,000-220-390-440-384,5,agreed,high,,448_453
 450,Tarkhanewala-dera,Inter-Riverine,5404,1,1,-,SEAL:S,-,Y,Scene,-,843,1,agreed,high,,448_453
 450,Tarkhanewala-dera,Inter-Riverine,5456,1,1,-,TAG,R/L,Y,Bull1,SAN,520-235-220-32,4,agreed,high,,448_453
+450,Tell Umma,Mesopotamia,3884,1,1,-,TAG:L,R/L,Y,Bull1,SAN,390-4-2-705-127,5,agreed,high,,448_453
+450,Tello,Mesopotamia,3885,1,1,-,SEAL:S,R/L,N,Tigr,Trough,000-220-390-440-384,5,agreed,high,,448_453
+451,Tepe Yahya,Iranian Plateau,3886,1,1,TY-106,POT:T:s,-,N,None,None,2-95-000,3,agreed,high,,448_453
+451,Tigrana,Inter-Riverine,5438,1,1,-,TAG,R/L,N,Bull1,?,740-000-32-000-000,5,agreed+review,medium,review: final hatched area is ~38px wide = two eroded blocks (first block ~17px); checker read wrong row,448_453
 451,Unknown,Other,321,1,1,-,SEAL:S,R/L,Y,Bull1:J,RBF,90-740-103-741-66,5,agreed,high,,448_453
 451,Unknown,Other,3118,1,1,-,SEAL:S,R/L,Y,Gaur,Trough,520-70-255-832-220-3-853,7,agreed,high,,448_453
 451,Unknown,Other,3335,1,1,-,SEAL:S,R/L,Y,Bull1:J,RAF,740-205-32-2-390-590-32,7,agreed,high,,448_453
-451,Tepe Yahya,Iranian Plateau,3886,1,1,TY-106,POT:T:s,-,N,None,None,2-95-000,3,agreed,high,,448_453
 451,Unknown,Other,3887,1,1,-,SEAL:C,R/L,N,Scene,None,000-603-91-190,4,agreed,high,,448_453
 451,Unknown,Other,3888,1,1,-,SEAL:CY,R/L,N,Unknown,None,90-55-000-132-32,5,agreed,high,,448_453
 451,Unknown,Other,3889,1,1,-,SEAL:C,R/L,Y,Gaur,Trough,740-740-1-550-467,5,adjudicated,high,both jars pointed-base 740 (no mid tick of 741); separate short stroke 001 before X 550,448_453
-451,Tigrana,Inter-Riverine,5438,1,1,-,TAG,R/L,N,Bull1,?,740-000-32-000-000,5,agreed+review,medium,review: final hatched area is ~38px wide = two eroded blocks (first block ~17px); checker read wrong row,448_453
 452,Unknown,Other,3890,1,1,-,SEAL:S,R/L,Y,Bull1:W,-,740-585-231-240-60-820,6,agreed,high,,448_453
 452,Unknown,Other,3891,1,1,-,SEAL:S,R/L,Y,Bull1:J,RBF,740-100-415-927-60-920-31,7,agreed,high,,448_453
 452,Unknown,Other,3892,1,1,?-3,SEAL:S,R/L,Y,None,None,2-368-590-900,4,agreed,high,,448_453
@@ -5714,11 +5714,11 @@ book_page,site,region,id,line,line_src,cisi,type,dir,cpl,symbol,cult,signs,n_sig
 452,Unknown,Other,5226,2,2,-,SEAL:C,-,N,Bird,Othr,2,1,agreed,high,,448_453
 452,Unknown,Other,5428,1,1,-,SEAL:S,R/L,Y,Bull1:J,RBF,151-400-142,3,agreed,high,,448_453
 452,Unknown,Other,5464,1,1,-,SEAL:S,R/L,N,Elep,None,000-840-140-2-817,5,agreed,high,,448_453
+453,Unknown,Other,5465,1,1,-,SEAL:S,R/L,Y,Gaur,Trough,390-840-741-31-370,5,agreed,high,,448_453
+453,Unknown,Other,5557,1,1,-,SEAL:CY,-,N,Scene,None,145-139-000-000,4,agreed,high,,448_453
 453,Ur,Mesopotamia,3897,1,1,-,SEAL:C,R/L,Y,Gaur,-,93-340-924-220-528,5,agreed,high,,448_453
 453,Ur,Mesopotamia,3898,1,1,-,SEAL:C,R/L,Y,Gaur,None,2-4-328-1-803-415,6,agreed,high,,448_453
 453,Ur,Mesopotamia,3899,1,1,-,SEAL:C,-,N,Gaur,Trough,000-000-4-90-350,5,agreed,high,,448_453
-453,Wattoowala,Inter-Riverine,3953,1,1,-,SEAL:S,L/R,Y,Goat:6,None,365-527,2,agreed,high,,448_453
 453,Ur,Mesopotamia,5225,1,1,-,SEAL:C,-,N,-,-,000-1-000-90-000,5,agreed,high,,448_453
 453,Ur,Mesopotamia,5231,1,1,-,SEAL:C,-,N,-,-,405-90,2,adjudicated,medium,"left arm long to top, right arm straight with two short prongs = 405; 407 has short left arm and hooked right tip",448_453
-453,Unknown,Other,5465,1,1,-,SEAL:S,R/L,Y,Gaur,Trough,390-840-741-31-370,5,agreed,high,,448_453
-453,Unknown,Other,5557,1,1,-,SEAL:CY,-,N,Scene,None,145-139-000-000,4,agreed,high,,448_453
+453,Wattoowala,Inter-Riverine,3953,1,1,-,SEAL:S,L/R,Y,Goat:6,None,365-527,2,agreed,high,,448_453

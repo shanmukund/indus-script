@@ -44,8 +44,39 @@ for _, b in sorted(blocks()):
     merged = list(csv.DictReader(open(os.path.join(TR, f'cmp_{b}_merged.csv'))))
     fin = os.path.join(TR, f'final_{b}.csv')
     adjf = os.path.join(TR, f'adj_{b}.csv')
+    # compare_readers sorts by ID; restore the printed order from reader A's file
+    af = os.path.join(TR, f'A_{b}.csv')
+    if os.path.exists(af):
+        pos, occ = {}, {}
+        for i, a in enumerate(csv.DictReader(open(af))):
+            occ[a['id']] = occ.get(a['id'], 0) + 1
+            pos[(a['id'], occ[a['id']])] = i
+        # rows only reader B has: place them right after the row B lists before them
+        bpos = {}
+        bf = os.path.join(TR, f'B_{b}.csv')
+        if os.path.exists(bf):
+            bo, prev = {}, None
+            for x in csv.DictReader(open(bf)):
+                bo[x['id']] = bo.get(x['id'], 0) + 1
+                k = (x['id'], bo[x['id']])
+                if k not in pos:
+                    bpos[k] = (pos[prev] + 0.5) if prev in pos else -0.5
+                prev = k
+        occ, keyed = {}, []
+        for m in merged:
+            occ[m['id']] = occ.get(m['id'], 0) + 1
+            k = (m['id'], occ[m['id']])
+            keyed.append((pos.get(k, bpos.get(k, 10**6 + len(keyed))), m))
+        if any(k >= 10**6 for k, _ in keyed):
+            problems.append(f'{b}: some merged rows not found in reader A or B file')
+        perm = [i for i, _ in sorted(enumerate(keyed), key=lambda x: x[1][0])]
+        merged = [merged[i] for i in perm]
+    else:
+        perm = list(range(len(merged)))
     if os.path.exists(fin):
         F = list(csv.DictReader(open(fin)))
+        if len(F) == len(perm):
+            F = [F[i] for i in perm]
         if len(F) != len(merged):
             problems.append(f'{b}: final has {len(F)} rows, merged {len(merged)}')
         for m, f in zip(merged, F):
