@@ -1,0 +1,12 @@
+measure,"Indus, all marks","Indus, small stroke marks","Graffiti, all marks","Graffiti, without bases 29 and 39 (stroke counts)","Graffiti, small stroke marks","Graffiti, mark + attachment place"
+marked_pairs,377,179,408,367,83,408
+bases_marked,152,97,41,39,25,41
+bases_2plus,52,26,30,30,13,37
+marks_in_use,13,8,11,11,7,31
+fill,0.243,0.351,0.276,0.276,0.319,0.15
+top_mark,branch,inner_bar,branch,branch,crossing,branch@top
+top_mark_coverage,0.303,0.309,0.707,0.744,0.64,0.585
+jaccard,0.144,0.216,0.313,0.321,0.259,0.141
+jaccard_null_mean,0.164,0.235,0.468,0.445,0.401,0.248
+p_systematic,0.9987,0.919,1.0,1.0,0.9999,1.0
+usage_share_marked,0.547,0.261,0.309,0.199,0.038,0.309

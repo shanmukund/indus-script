@@ -1,0 +1,550 @@
+sn,base,img,count,valid,kind,mark,place,attached,note
+1.1,1,2,28,Y,form_variant,,,,top closed instead of bottom (inverted)
+1.2,1,4,18,Y,form_variant,,,,"turned, closed on right"
+1.3,1,3,28,Y,form_variant,,,,"turned, closed on left"
+1.4,1,1407,4,Y,added_mark,branch,top,Y,fork at end of right arm
+1.5,1,1408,6,Y,added_mark,branch,top,Y,hook at end of left arm
+1.6,1,1409,3,Y,added_mark,branch,top,Y,fork at end of left arm
+1.7,1,1410,4,Y,added_mark,branch,top,Y,hook at end of right arm
+1.8,1,1411,1,Y,both,branch,bottom,Y,"inverted, stroke forks off lower right leg"
+1.9,1,1412,1,Y,added_mark,other,bottom,Y,base line extended past right corner
+1.10.,1,1413,0,Y,both,other,bottom,Y,"cursive looped bottom, base line extended left"
+1.11,1,1414,1,Y,added_mark,branch,left,Y,stroke off lower left corner
+1.12,1,1415,2,Y,form_variant,,,,inverted and tilted
+1.13,1,1416,3,Y,added_mark,branch,bottom,Y,short stem below base line
+1.14,1,634,3,Y,added_mark,branch,top,Y,vertical stroke rising from crossing between arms
+1.15,1,1417,2,Y,both,branch,right,Y,"curved base, short fork on right arm"
+1.16,1,19,4,Y,added_mark,branch,left,Y,horizontal stroke off left arm
+1.17,1,1418,1,Y,both,branch,right,Y,"cursive bottom, horizontal stroke right from crossing"
+1.18,1,12,4,Y,added_mark,branch,right,Y,right arm bent to horizontal
+1.19,1,1419,1,Y,both,branch,right,Y,"turned (closed left), extra stroke on right"
+1.20.,1,1420,0,Y,added_mark,branch,top,Y,hook at end of left arm
+1.21,1,14,4,Y,added_mark,branch,top,Y,hook at end of right arm
+1.22,1,22,8,Y,added_mark,branch,top,Y,hooks at ends of both arms
+1.23,1,1421,1,Y,added_mark,branch,top,Y,two-pronged fork at end of right arm
+1.24,1,1422,1,Y,both,branch,top,Y,"curved base, two-pronged fork on left arm"
+1.25,1,1423,4,Y,added_mark,branch,top,Y,two parallel prongs on right arm
+1.26,1,1424,1,Y,added_mark,branch,top,Y,two parallel prongs on both arms
+1.27,1,1425,2,Y,both,crossing,right,Y,"turned (closed left), stroke crossing upper right arm"
+1.28,1,1426,1,Y,added_mark,branch,several,Y,"hook on left arm, base and legs extended"
+1.29,1,1427,1,Y,added_mark,crossing,several,Y,"cross inside triangle, hooks on both arms"
+1.30.,1,180,0,Y,form_variant,,,,"cursive, lower part a loop"
+1.31,1,261,3,Y,form_variant,,,,"cursive, inverted with loop on top"
+1.32,1,1428,2,Y,both,branch,top,Y,"looped, hook on right arm"
+1.33,1,1429,2,Y,both,branch,bottom,Y,"looped, stroke off lower left of loop"
+1.34,1,1430,1,Y,both,branch,top,Y,"looped, hook on left arm"
+1.35,1,1431,4,Y,both,loop,top,Y,"looped, extra upper loop/hook and stroke"
+1.36,1,1432,1,Y,both,branch,top,Y,"looped, hooks on both arms"
+1.37,1,1433,3,Y,both,other,several,Y,"looped, arms extended down as long verticals (M-like)"
+1.38,1,1434,2,Y,both,branch,bottom,Y,"inverted looped, feet bent outward"
+1.39,1,1435,1,Y,both,branch,top,Y,"looped, hooks on both arms and central stem"
+10.1,10,100,11,Y,form_variant,,,,"mirrored, fork on right"
+10.2,10,1837,1,Y,added_mark,branch,left,Y,tail end bent into a step
+10.3,10,1529,1,Y,both,loop,top,Y,"mirrored, spiral at end of upper prong"
+10.4,10,1530,1,Y,both,branch,several,Y,long crossing prong and hooked extra leg
+11.1,11,578,6,Y,added_mark,branch,bottom,Y,right foot turned up
+11.2,11,1531,1,Y,added_mark,branch,left,Y,left foot turned up into long V
+11.3,11,1532,4,Y,added_mark,cap,top,Y,horizontal bar from top of stem to right
+11.4,11,1533,10,Y,added_mark,branch,top,Y,hook at top of stem to left
+11.5,11,1534,1,Y,added_mark,branch,top,Y,hook at top of stem to right
+11.6,11,1535,3,Y,added_mark,branch,top,Y,short fork off upper stem to right
+11.7,11,1536,1,Y,added_mark,branch,top,Y,short fork off upper stem to left
+11.8,11,1537,5,Y,added_mark,crossing,right,Y,stroke crossing right leg
+11.9,11,1538,2,Y,added_mark,branch,bottom,Y,long hooked stroke from foot of stem to lower left
+11.10.,11,1539,0,Y,added_mark,branch,top,Y,two short bars off top of stem to left
+11.11,11,1214,2,Y,added_mark,branch,top,Y,two short bars off upper stem to right
+11.12,11,1540,7,Y,added_mark,doubled,bottom,Y,nested extra legs below
+12.1,12,1541,1,Y,form_variant,,,,turned horizontal
+12.2,12,1542,1,Y,added_mark,branch,top,Y,arrowhead on upper right prong
+12.3,12,1543,1,Y,added_mark,branch,top,Y,upper prongs hooked down
+13.1,13,346,5,Y,form_variant,,,,inverted
+13.2,13,1544,9,Y,form_variant,,,,turned left
+13.3,13,1545,5,Y,form_variant,,,,turned right
+13.4,13,1546,1,Y,added_mark,branch,right,Y,right barb extended down as long vertical
+13.5,13,1547,1,Y,both,branch,left,Y,"turned, small hook at tail end"
+13.6,13,598,5,Y,form_variant,,,,head closed into triangle
+13.7,13,1548,1,Y,form_variant,,,,"inverted, head closed into triangle"
+13.8,13,1549,2,Y,form_variant,,,,"turned, head closed"
+13.9,13,650,2,Y,form_variant,,,,"head closed, shaft runs through it"
+13.10.,13,1550,0,Y,form_variant,,,,"inverted, large closed head with curved back"
+13.11,13,1551,1,Y,form_variant,,,,"curved shaft, closed head, inverted"
+13.12,13,1552,3,Y,form_variant,,,,head half closed
+13.13,13,1553,3,Y,both,branch,bottom,Y,"inverted, barb tips turned up"
+13.14,13,1554,5,Y,both,branch,bottom,Y,"inverted, one barb tip turned up"
+13.15,13,1555,1,Y,both,branch,bottom,Y,"inverted, barbs bent into W"
+13.16,13,1556,7,Y,added_mark,branch,top,Y,barb tips turned up (W head)
+13.17,13,1557,1,Y,both,branch,top,Y,"curved head, barb tips hooked down"
+13.18,13,1558,1,Y,both,branch,top,Y,"shaft bent into J, zigzag head"
+13.19,13,1559,1,Y,both,other,bottom,Y,"inverted, U-shaped head around shaft with hooked tips"
+13.20.,13,337,0,Y,form_variant,,,,"head cursive, closed heart shape"
+13.21,13,1560,5,Y,form_variant,,,,"inverted, closed heart head"
+13.22,13,338,2,Y,form_variant,,,,"turned, closed heart head"
+13.23,13,1561,1,Y,form_variant,,,,"curved shaft, closed heart head"
+13.24,13,1562,1,Y,both,branch,bottom,Y,"heart head, hook at tail"
+13.25,13,1563,1,Y,form_variant,,,,"shaft curled round, large closed head"
+13.26,13,1401,2,Y,form_variant,,,,"bent shaft, closed head"
+13.27,13,1564,1,Y,added_mark,doubled,top,Y,nested second head
+13.28,13,1565,1,Y,both,doubled,right,Y,"turned, nested second head"
+13.29,13,1566,1,Y,both,doubled,top,Y,heart head with nested triangle
+13.30.,13,1567,0,Y,both,doubled,several,Y,"turned, head at both ends"
+13.31,13,1568,1,Y,both,branch,right,Y,"turned, heart head, fletching strokes at tail"
+13.32,13,1569,2,Y,both,doubled,right,Y,"turned, nested triangle heads"
+13.33,13,1570,1,Y,both,doubled,several,Y,closed heads at both ends
+13.34,13,1571,4,Y,added_mark,doubled,bottom,Y,double shaft
+13.35,13,1572,1,Y,both,doubled,left,Y,"turned, closed head, double shaft"
+14.1,14,273,17,Y,added_mark,crossing,top,Y,upper lines cross past the small diamond corners
+14.2,14,1574,5,Y,form_variant,,,,top opened into V
+14.3,14,1575,72,Y,added_mark,doubled,inside,Y,nested inner Λ crossing the legs
+14.4,14,679,5,Y,form_variant,,,,"turned, sides cross past every corner"
+14.5,14,1576,2,Y,form_variant,,,,turned (fish-like)
+14.6,14,674,1,Y,form_variant,,,,"inverted, top opened"
+14.7,14,1577,1,Y,form_variant,,,,"closed diamond, sides cross at side corners"
+14.8,14,1578,14,Y,form_variant,,,,narrow kite above crossing legs
+14.9,14,1579,1,Y,added_mark,loop,top,Y,small loop at apex with stroke to left
+14.10.,14,1580,0,Y,form_variant,,,,"cursive, curved sides"
+14.11,14,1581,1,Y,added_mark,branch,several,Y,"vertical prongs on top, stroke crossing right leg"
+14.12,14,1582,1,Y,added_mark,crossing,several,Y,short strokes crossing every arm (lattice)
+14.13,14,1583,1,Y,added_mark,branch,several,Y,ribs off both sides (fishbone)
+14.14,14,1584,1,Y,form_variant,,,,"turned, cursive lens with open tail (fish)"
+14.15,14,1585,4,Y,form_variant,,,,"turned, cursive lens with crossing tail (fish)"
+15.1,15,125,10,Y,form_variant,,,,inverted
+15.2,15,1586,1,Y,form_variant,,,,arms cross at bottom (looped)
+15.3,15,690,1,Y,both,branch,bottom,Y,"inverted, short fork at foot of right leg"
+15.4,15,1587,2,Y,added_mark,branch,top,Y,stroke off top of left arm
+15.5,15,260,2,Y,added_mark,branch,top,Y,horizontal flags outward on both arm tops
+15.6,15,1588,1,Y,both,branch,bottom,Y,"inverted, feet bent outward"
+15.7,15,1589,1,Y,added_mark,branch,top,Y,two short bars on each arm top
+15.8,15,1590,3,Y,added_mark,branch,right,Y,three parallel prongs off right arm
+15.9,15,1591,1,Y,added_mark,branch,top,Y,three short bars on each arm top
+16.1,16,776,21,Y,form_variant,,,,inverted
+16.2,16,1592,15,Y,added_mark,doubled,inside,Y,third nested U
+16.3,16,1593,2,Y,both,doubled,inside,Y,"inverted, third nested arch"
+16.4,16,1594,1,Y,added_mark,branch,top,Y,square flag on right arm top
+16.5,16,1595,1,Y,both,branch,bottom,Y,"inverted, stepped foot on right"
+16.6,16,1596,1,Y,both,inner_bar,inside,Y,"inverted, bar across the band on left"
+16.7,16,1597,1,Y,added_mark,inner_bar,inside,Y,rungs across the band (ladder)
+17.1,17,344,12,Y,form_variant,,,,inverted (U)
+17.2,17,853,5,Y,form_variant,,,,turned
+17.3,17,1598,4,Y,form_variant,,,,turned
+17.4,17,1599,3,Y,form_variant,,,,closed with base line (half disc)
+17.5,17,830,8,Y,form_variant,,,,"inverted, closed"
+17.6,17,226,8,Y,form_variant,,,,"turned, closed"
+17.7,17,834,10,Y,form_variant,,,,"turned, closed"
+17.8,17,1600,10,Y,added_mark,doubled,inside,Y,second nested arch
+17.9,17,1601,16,Y,both,doubled,inside,Y,"inverted, second nested arch"
+17.10.,17,1602,0,Y,both,other,bottom,Y,"closed, base line extended to right"
+17.11,17,1603,4,Y,both,branch,top,Y,"turned and closed, straight side extended upward"
+17.12,17,836,1,Y,both,branch,bottom,Y,small closed D on long stem
+17.13,17,857,2,Y,added_mark,branch,bottom,Y,feet bent outward along a line
+17.14,17,1604,1,Y,both,doubled,inside,Y,"turned, many nested arcs"
+17.15,17,1605,1,Y,both,ticks_around,several,Y,"turned, rays all round the outside"
+17.16,17,1606,1,Y,both,ticks_around,several,Y,"turned and closed, rays all round the outside"
+18.1,18,1607,7,Y,form_variant,,,,inverted
+18.2,18,859,3,Y,form_variant,,,,turned left
+18.3,18,541,8,Y,form_variant,,,,turned right
+18.4,18,1608,1,Y,form_variant,,,,"inverted, arrow points down from base"
+18.5,18,1609,1,Y,form_variant,,,,"inverted bowl, arrow up through it"
+18.6,18,1610,1,Y,form_variant,,,,turned left
+18.7,18,1611,2,Y,form_variant,,,,tilted
+18.8,18,1612,1,Y,both,inner_bar,inside,Y,"dashed base, closed arrowhead, extra stroke inside dome"
+18.9,18,1613,1,Y,both,cap,top,N,"no arrowhead, separate arc with hooked ends over the dome"
+18.10.,18,1614,0,Y,form_variant,,,,"turned, dome drawn as straight-sided triangle"
+19.1,19,1828,2,Y,added_mark,tick_inside,inside,N,small dot-circle inside
+19.2,19,1615,7,Y,added_mark,ticks_around,right,N,rays outside on upper right only
+19.3,19,1616,6,Y,added_mark,ticks_around,several,N,"rays all round, free"
+19.4,19,1617,21,Y,added_mark,ticks_around,several,Y,"rays all round, touching"
+19.5,19,1618,2,Y,added_mark,doubled,several,Y,concentric outer ring with radial hatching
+19.6,19,1619,1,Y,both,enclosure,several,N,dashed circle inside a zigzag outer ring
+2.1,2,113,186,Y,form_variant,,,,inverted (V)
+2.2,2,114,91,Y,form_variant,,,,turned (>)
+2.3,2,115,104,Y,form_variant,,,,turned (<)
+2.4,2,1436,6,Y,added_mark,crossing,left,Y,short stroke crossing left leg
+2.5,2,1437,4,Y,added_mark,branch,right,Y,stroke forks up off right leg
+2.6,2,1438,12,Y,added_mark,branch,right,Y,stroke forks right off right leg
+2.7,2,204,4,Y,added_mark,branch,top,Y,stroke off apex to left
+2.8,2,1439,1,Y,added_mark,cap,top,Y,horizontal bar from apex to right
+2.9,2,190,8,Y,added_mark,branch,inside,Y,extra inner leg parallel to right leg
+2.10.,2,235,0,Y,added_mark,branch,right,Y,short fork near foot of right leg
+2.11,2,1440,2,Y,added_mark,doubled,left,Y,"extra leg added, zigzag (N-like)"
+2.12,2,148,10,Y,added_mark,doubled,right,Y,"extra leg added, zigzag (N-like)"
+2.13,2,1441,1,Y,added_mark,branch,bottom,Y,right foot hooks back inward
+2.14,2,1442,1,Y,added_mark,branch,several,Y,stroke off left leg and hooked right foot
+2.15,2,1443,1,Y,added_mark,ticks_inside,inside,Y,two short verticals hang inside from right leg
+2.16,2,1444,1,Y,added_mark,doubled,left,Y,zigzag extra leg plus stroke on right leg
+2.17,2,1445,1,Y,added_mark,branch,several,Y,"left foot turned up, short bar at apex"
+2.18,2,1446,2,Y,added_mark,branch,bottom,Y,forked feet
+2.19,2,1447,1,Y,added_mark,branch,bottom,Y,hooked feet (arrow-like)
+2.20.,2,1448,0,Y,added_mark,branch,top,Y,curved crook at apex
+2.21,2,1449,3,Y,added_mark,branch,top,Y,curled horns above apex
+2.22,2,1450,1,Y,added_mark,branch,top,Y,small notch/v at apex
+2.23,2,1451,1,Y,added_mark,branch,left,Y,two angular hooks off left leg
+2.24,2,128,2,Y,added_mark,crossing,right,Y,long stroke crossing right leg
+2.25,2,1452,1,Y,both,crossing,right,Y,"inverted, stroke crossing right arm"
+2.26,2,1453,1,Y,both,branch,top,Y,"turned, hook on upper end"
+2.27,2,1454,2,Y,both,branch,top,Y,"inverted, hook on left arm"
+2.28,2,1455,1,Y,both,branch,top,Y,"inverted, flag hook on right arm"
+2.29,2,1456,1,Y,both,branch,top,Y,"inverted, flag hook on left arm"
+2.30.,2,1457,0,Y,both,branch,top,Y,"inverted, hooks outward on both arms"
+2.31,2,1458,1,Y,both,branch,top,Y,"inverted, forks on both arms"
+2.32,2,1459,1,Y,both,branch,top,Y,"inverted, hooked prongs on both arms"
+2.33,2,1460,1,Y,both,branch,top,Y,"inverted, horizontal strokes off both arms (one doubled)"
+2.34,2,1461,2,Y,added_mark,branch,bottom,Y,feet bent outward
+2.35,2,1462,1,Y,both,branch,left,Y,"turned, multi-pronged fork on upper arm end"
+2.36,2,1463,1,Y,added_mark,branch,bottom,Y,forked feet
+2.37,2,1464,1,Y,added_mark,crossing,several,Y,several short strokes crossing both legs
+2.38,2,1465,0,Y,added_mark,branch,bottom,Y,forked feet
+20.1,20,891,1,Y,added_mark,doubled,inside,Y,second vertical chord
+20.2,20,892,2,Y,added_mark,inner_bar,inside,Y,horizontal diameter added (cross)
+20.3,20,893,1,Y,added_mark,inner_bar,inside,Y,cross plus one diagonal radius
+20.4,20,894,1,Y,added_mark,inner_bar,inside,Y,cross plus one diagonal radius
+20.5,20,895,4,Y,both,inner_bar,inside,Y,three diameters (horizontal and X)
+20.6,20,896,1,Y,added_mark,inner_bar,inside,Y,many spokes
+21.1,21,1620,31,Y,form_variant,,,,inverted (U)
+21.2,21,898,21,Y,form_variant,,,,turned
+21.3,21,1621,4,Y,both,branch,left,Y,"inverted and widened, flag off left arm"
+21.4,21,1622,2,Y,both,branch,top,Y,"inverted, flag outward on right arm"
+21.5,21,1623,1,Y,both,branch,top,Y,"inverted, flags outward on both arms"
+21.6,21,1624,2,Y,added_mark,branch,bottom,Y,"widened, feet bent outward"
+21.7,21,1625,1,Y,both,branch,top,Y,"inverted, two short bars on right arm"
+21.8,21,1626,1,Y,both,cap,top,Y,"curved legs, top bar overhangs both sides"
+21.9,21,1627,2,Y,both,inner_bar,inside,Y,"inverted, inner vertical and cross bar"
+21.10.,21,1628,0,Y,both,inner_bar,inside,Y,"inverted, inner vertical and two cross bars"
+21.11,21,1629,5,Y,added_mark,inner_bar,inside,Y,inner grid of bars
+22.1,22,949,3,Y,added_mark,inner_bar,inside,Y,one inner vertical bar
+22.2,22,962,9,Y,added_mark,inner_bar,inside,Y,inner vertical and horizontal bars
+22.3,22,1630,4,Y,both,inner_bar,inside,Y,"turned, two inner bars"
+22.4,22,1631,3,Y,added_mark,inner_bar,inside,Y,inner grid
+22.5,22,1632,1,Y,both,inner_bar,inside,Y,"turned, fine inner grid"
+22.6,22,1633,2,Y,form_variant,,,,sides curved inward
+22.7,22,224,9,Y,form_variant,,,,drawn square
+22.8,22,1634,3,Y,both,inner_bar,inside,Y,"turned 45 degrees (diamond), inner bar"
+22.9,22,970,9,Y,added_mark,inner_bar,inside,Y,one inner horizontal bar
+22.10.,22,1635,0,Y,both,inner_bar,inside,Y,"wide, inner cross"
+22.11,22,1636,5,Y,both,inner_bar,inside,Y,"wide, inner grid"
+22.12,22,1637,4,Y,both,inner_bar,inside,Y,"wide, inner grid"
+22.13,22,1638,2,Y,both,inner_bar,inside,Y,"wide, inner grid"
+22.14,22,1639,1,Y,both,crossing,several,Y,"square, inner cross, all lines extended past the sides"
+22.15,22,1640,1,Y,both,other,several,Y,"sides cross at corners, small triangles at each corner"
+22.16,22,1641,1,Y,both,other,several,Y,"sides cross at corners, quarter-circle arcs at each corner"
+23.1,23,375,22,Y,form_variant,,,,turned horizontal
+23.2,23,1642,3,Y,form_variant,,,,"curved rails, more rungs"
+23.3,23,1643,9,Y,form_variant,,,,"turned and curved, more rungs"
+23.4,23,1644,2,Y,added_mark,branch,top,Y,left rail extended and hooked at top
+24.1,24,1011,14,Y,added_mark,doubled,inside,Y,"third leg, bar not overhanging"
+24.2,24,1015,6,Y,both,doubled,inside,Y,"inverted, third (middle) stroke"
+24.3,24,1645,1,Y,both,crossing,right,Y,"inverted, long vertical crossing bar at right"
+24.4,24,364,9,Y,added_mark,doubled,inside,Y,four legs
+24.5,24,1646,5,Y,both,doubled,inside,Y,"inverted, four strokes (tall middle)"
+24.6,24,920,10,Y,added_mark,doubled,inside,Y,five legs
+24.7,24,1647,10,Y,added_mark,doubled,inside,Y,seven legs
+24.8,24,1648,5,Y,both,doubled,inside,Y,"inverted, many strokes"
+24.9,24,1649,3,Y,added_mark,doubled,inside,Y,"many legs, one extended long"
+24.10.,24,1650,0,Y,both,doubled,inside,Y,"inverted, many strokes"
+25.1,25,1651,8,Y,form_variant,,,,inverted
+25.2,25,1652,3,Y,form_variant,,,,one leg missing on right
+25.3,25,1653,1,Y,added_mark,doubled,several,Y,"extra legs, some dotted"
+25.4,25,1654,16,Y,both,branch,top,Y,"inverted and short, long stem up from centre"
+25.5,25,1655,7,Y,added_mark,branch,bottom,Y,long stem down from centre
+25.6,25,1656,5,Y,both,branch,bottom,Y,"inverted, four uprights, long stem down from centre"
+25.7,25,1657,1,Y,both,branch,bottom,Y,"inverted, three uprights, long stem down from centre"
+25.8,25,1658,1,Y,both,branch,several,Y,"inverted, one end a V prong, long stem down"
+26.1,26,1659,2,Y,added_mark,doubled,top,Y,top bar doubled
+26.2,26,1660,3,Y,added_mark,doubled,top,Y,"top bar doubled, short stem on top"
+26.3,26,1661,1,Y,added_mark,branch,top,Y,"two stems on top, doubled bar, dashed legs"
+26.4,26,1662,4,Y,added_mark,doubled,several,Y,three legs per side
+26.5,26,1663,1,Y,both,doubled,top,Y,"top bar doubled, legs splayed"
+27.1,27,1664,5,Y,form_variant,,,,"mirrored, two bars"
+27.2,27,251,29,Y,form_variant,,,,three bars
+27.3,27,1665,15,Y,both,doubled,inside,Y,"mirrored, five bars"
+27.4,27,1666,1,Y,added_mark,doubled,inside,Y,seven bars
+27.5,27,1667,1,Y,added_mark,doubled,inside,Y,six bars
+27.6,27,1668,1,Y,both,doubled,inside,Y,"mirrored, six bars"
+28.1,28,1669,10,Y,form_variant,,,,inverted
+28.2,28,1670,1,Y,form_variant,,,,turned left
+28.3,28,1671,2,Y,form_variant,,,,turned right
+28.4,28,1672,10,Y,added_mark,branch,top,Y,stem continues up through bar as central prong
+28.5,28,1673,9,Y,both,branch,top,Y,"inverted, stem continues through bar"
+28.6,28,1674,3,Y,both,branch,left,Y,"turned, stem continues through bar"
+28.7,28,1675,1,Y,both,branch,left,Y,"turned, stem continues through bar (E-like)"
+28.8,28,1676,8,Y,form_variant,,,,"inverted, short arms"
+28.9,28,1677,1,Y,both,branch,top,Y,"inverted, stem hooked at top, one arm dotted"
+28.10.,28,1057,0,Y,form_variant,,,,"asymmetric: one arm long, other short"
+28.11,28,1678,3,Y,form_variant,,,,"asymmetric: one arm, stem offset to side"
+28.12,28,1679,1,Y,form_variant,,,,single arm stepped off stem
+29.1,29,360,56,Y,added_mark,doubled,several,Y,second horizontal stroke
+29.2,29,1104,37,Y,added_mark,doubled,several,Y,second vertical stroke
+29.3,29,1680,25,Y,added_mark,doubled,several,Y,three horizontals on the vertical
+29.4,29,1681,17,Y,added_mark,doubled,several,Y,three verticals on the horizontal
+29.5,29,1682,21,Y,added_mark,doubled,several,Y,four horizontals on the vertical
+29.6,29,1683,3,Y,added_mark,doubled,several,Y,four verticals on the horizontal
+29.7,29,1684,1,Y,added_mark,doubled,right,Y,four verticals bunched at right end of horizontal
+29.8,29,1685,3,Y,added_mark,doubled,several,Y,five horizontals on the vertical
+29.9,29,1686,3,Y,added_mark,doubled,several,Y,five verticals on the horizontal
+29.10.,29,1103,0,Y,added_mark,doubled,several,Y,seven horizontals on the vertical
+29.11,29,1687,6,Y,added_mark,doubled,several,Y,six verticals on the horizontal
+29.12,29,1688,23,Y,added_mark,doubled,several,Y,eight verticals on the horizontal
+29.13,29,1689,10,Y,added_mark,doubled,several,Y,many horizontals on the vertical
+29.14,29,1690,1,Y,added_mark,doubled,several,Y,ten verticals on the horizontal
+29.15,29,648,43,Y,added_mark,doubled,several,Y,two verticals and two horizontals (#)
+29.16,29,1691,9,Y,added_mark,doubled,several,Y,"two verticals, two horizontals low down"
+29.17,29,1692,6,Y,added_mark,doubled,several,Y,two verticals and two horizontals forming a square
+29.18,29,1100,8,Y,added_mark,doubled,several,Y,"two verticals, three horizontals"
+29.19,29,1693,1,Y,added_mark,doubled,several,Y,"two verticals, four horizontals"
+29.20.,29,1694,0,Y,added_mark,doubled,several,Y,"three verticals, two horizontals"
+29.21,29,1695,6,Y,added_mark,doubled,several,Y,"three verticals, three horizontals"
+29.22,29,1696,10,Y,added_mark,doubled,several,Y,five by five lattice
+29.23,29,1697,14,Y,added_mark,doubled,several,Y,dense lattice
+29.24,29,1698,1,Y,added_mark,doubled,several,Y,many verticals on two horizontals
+3.1,3,1466,1,Y,added_mark,branch,bottom,Y,hook at right foot
+3.2,3,1467,5,Y,added_mark,branch,bottom,Y,right foot turned up
+3.3,3,1468,2,Y,added_mark,branch,bottom,Y,left foot turned up
+3.4,3,1469,1,Y,added_mark,branch,top,Y,stroke extends past apex to upper left
+3.5,3,1470,8,Y,added_mark,crossing,left,Y,stroke crossing left leg
+3.6,3,1471,3,Y,added_mark,crossing,right,Y,stroke crossing right leg
+3.7,3,1472,2,Y,added_mark,branch,left,Y,short fork off left leg
+3.8,3,1473,11,Y,added_mark,branch,several,Y,forks off left leg and stem
+3.9,3,1474,1,Y,added_mark,branch,bottom,Y,curved hook at left foot
+3.10.,3,1475,0,Y,added_mark,branch,bottom,Y,hook at stem foot
+3.11,3,1476,3,Y,added_mark,branch,bottom,Y,stroke from stem foot rising to right
+3.12,3,195,2,Y,added_mark,crossing,right,Y,stroke from stem foot crossing right leg
+3.13,3,1477,15,Y,added_mark,cap,top,Y,horizontal bar from apex to right
+3.14,3,1478,1,Y,added_mark,cap,top,Y,horizontal bar from apex to left
+3.15,3,1479,1,Y,added_mark,branch,left,Y,square hook off left leg
+3.16,3,1480,1,Y,added_mark,branch,inside,Y,small zigzag off stem
+3.17,3,1481,1,Y,added_mark,inner_bar,inside,Y,zigzag bar joining stem to right leg
+3.18,3,1482,1,Y,added_mark,other,inside,Y,small triangular flag on stem
+3.19,3,1483,1,Y,both,other,left,Y,"left leg shortened, triangular flag on stem"
+3.20.,3,1484,0,Y,added_mark,branch,top,Y,two curled horns arching from apex
+3.21,3,1485,1,Y,added_mark,branch,left,Y,two parallel prongs off left leg
+3.22,3,1486,1,Y,added_mark,crossing,several,Y,two parallel strokes crossing body
+3.23,3,1487,2,Y,added_mark,loop,bottom,Y,curled loop at left foot
+3.24,3,1488,2,Y,added_mark,branch,inside,Y,extra stroke from stem to lower left
+3.25,3,200,8,Y,added_mark,doubled,inside,Y,stem splits into nested inner Λ
+3.26,3,1489,1,Y,added_mark,branch,inside,Y,two extra legs parallel to left leg
+3.27,3,289,4,Y,added_mark,doubled,inside,Y,nested inner Λ twice (three tiers)
+3.28,3,1490,1,Y,added_mark,doubled,right,Y,extra leg parallel to right leg
+3.29,3,1491,0,Y,added_mark,branch,left,Y,small notch off lower stem
+30.1,30,1699,2,Y,added_mark,crossing,top,Y,short stroke crossing upper left arm
+30.2,30,1700,6,Y,added_mark,crossing,top,Y,short stroke crossing upper right arm
+30.3,30,1701,2,Y,added_mark,branch,top,Y,short fork off upper right arm
+30.4,30,1702,1,Y,added_mark,branch,bottom,Y,short fork off lower right arm
+30.5,30,1703,2,Y,added_mark,branch,bottom,Y,short fork off lower right arm
+30.6,30,1704,14,Y,added_mark,branch,top,Y,hook at end of upper right arm
+30.7,30,1150,10,Y,added_mark,branch,top,Y,hook at end of upper left arm
+30.8,30,1153,8,Y,added_mark,branch,bottom,Y,lower right foot turned up
+30.9,30,550,11,Y,added_mark,branch,bottom,Y,lower left foot turned up
+30.10.,30,1706,0,Y,added_mark,branch,bottom,Y,lower right arm bent and hooked
+30.11,30,1707,1,Y,added_mark,branch,top,Y,hook at end of upper right arm
+30.12,30,1154,13,Y,added_mark,branch,top,Y,hooks at ends of both upper arms
+30.13,30,1708,1,Y,added_mark,branch,top,Y,two-pronged hook on upper left arm
+30.14,30,1709,1,Y,added_mark,branch,bottom,Y,two-pronged fork on lower left arm
+30.15,30,1161,6,Y,added_mark,branch,top,Y,upper right arm bent to horizontal
+30.16,30,1710,6,Y,added_mark,branch,right,Y,both right arms bent to horizontal
+30.17,30,1711,1,Y,added_mark,branch,several,Y,all four arms bent to horizontal
+30.18,30,1712,1,Y,added_mark,branch,several,Y,"lower left foot turned up, fork on upper right arm"
+30.19,30,1713,1,Y,added_mark,branch,top,Y,arrowhead on upper right arm
+30.20.,30,1714,0,Y,added_mark,doubled,several,Y,both strokes doubled
+31.1,31,1167,34,Y,form_variant,,,,turned (X with horizontal)
+31.2,31,1715,17,Y,form_variant,,,,turned (cross with one diagonal)
+31.3,31,1716,3,Y,added_mark,branch,top,Y,top arm bent back into a flag
+31.4,31,1717,3,Y,added_mark,branch,bottom,Y,lower right arm bent (zigzag)
+31.5,31,1718,1,Y,added_mark,doubled,several,Y,"extra stroke, eight arms"
+31.6,31,1719,1,Y,both,branch,bottom,Y,"turned, lower right arm bent (zigzag)"
+31.7,31,106,25,Y,added_mark,doubled,several,Y,"extra stroke, eight arms"
+31.8,31,1720,1,Y,added_mark,crossing,several,Y,eight arms plus a chord from top arm crossing to lower right
+31.9,31,1721,1,Y,added_mark,branch,top,Y,"eight arms, small flag on upper right arm"
+31.10.,31,1722,0,Y,both,crossing,left,Y,"turned (cross with one diagonal), two parallel strokes crossing left arm"
+31.11,31,1723,1,Y,added_mark,branch,top,Y,"eight arms, three short bars on top arm"
+31.12,31,1724,1,Y,added_mark,branch,top,Y,"eight arms, three short bars on upper right arm"
+31.13,31,1725,1,Y,both,crossing,top,Y,"turned, crossing ticks at upper arm ends, fork on upper right, lower right closed into triangle"
+31.14,31,1726,9,Y,added_mark,doubled,several,Y,many extra strokes (ten or more arms)
+32.1,32,61,23,Y,form_variant,,,,turned (bow-tie)
+32.2,32,1727,1,Y,added_mark,branch,top,Y,stroke off top left corner
+32.3,32,1728,3,Y,added_mark,branch,top,Y,stroke off top right corner
+32.4,32,1729,3,Y,added_mark,branch,top,Y,top bar extended to left
+32.5,32,1730,1,Y,added_mark,branch,bottom,Y,bottom bar extended to right
+32.6,32,1731,2,Y,both,crossing,right,Y,"turned, short stroke crossing upper right side"
+32.7,32,1732,1,Y,both,branch,right,Y,"turned, right side extended below corner"
+32.8,32,1733,2,Y,added_mark,branch,right,Y,right corners extended outward as strokes
+32.9,32,1734,3,Y,form_variant,,,,"turned, cursive with curved ends"
+32.10.,32,1735,0,Y,both,inner_bar,inside,Y,"turned, vertical hatching inside both halves"
+33.1,33,803,13,Y,form_variant,,,,mirrored
+33.2,33,1191,3,Y,form_variant,,,,"mirrored, uneven arms"
+33.3,33,1193,1,Y,form_variant,,,,"turned, long hooks"
+33.4,33,1196,1,Y,form_variant,,,,"mirrored, short hooks"
+33.5,33,1736,1,Y,form_variant,,,,uneven hooks
+33.6,33,1737,1,Y,both,crossing,several,Y,some arm ends crossed by bars (T-ends)
+33.7,33,1738,1,Y,form_variant,,,,reduced to two arms (stepped half)
+33.8,33,1739,4,Y,added_mark,doubled,several,Y,hooks at arm ends doubled
+33.9,33,1740,6,Y,added_mark,doubled,several,Y,hooks at arm ends doubled
+33.10.,33,1741,0,Y,added_mark,doubled,several,Y,hooks at arm ends doubled
+33.11,33,1199,6,Y,added_mark,doubled,several,Y,hooks at arm ends doubled
+33.12,33,1742,1,Y,added_mark,doubled,several,Y,hooks at arm ends doubled
+33.13,33,1743,1,Y,added_mark,doubled,several,Y,"hooks at arm ends doubled, extra stroke on right arm"
+33.14,33,1744,1,Y,added_mark,doubled,several,Y,hooks multiplied into combs
+33.15,33,1745,1,Y,added_mark,doubled,several,Y,hooks multiplied into combs
+33.16,33,1746,1,Y,added_mark,doubled,several,Y,arms drawn double-lined
+33.17,33,1747,3,Y,added_mark,doubled,several,Y,arms drawn double-lined
+34.1,34,1748,24,Y,form_variant,,,,turned vertical
+34.2,34,1749,4,N,,,,,"staircase of right angles, not a wave"
+34.3,34,1750,2,Y,both,other,bottom,Y,"angular, peaks closed by a base line (row of triangles)"
+34.4,34,1751,4,Y,both,other,top,Y,"inverted angular, closed by a top line"
+34.5,34,265,20,Y,both,other,left,Y,"turned angular, closed by a straight line"
+34.6,34,601,9,Y,both,other,left,Y,"turned angular, closed by a straight line"
+35.1,35,1224,34,Y,form_variant,,,,inverted chevrons
+35.2,35,1225,5,Y,form_variant,,,,turned horizontal
+35.3,35,1226,9,Y,form_variant,,,,reduced to one V on stem
+35.4,35,1227,2,Y,form_variant,,,,"reduced, inverted chevrons"
+35.5,35,1228,9,Y,form_variant,,,,reduced to single alternating twigs
+35.6,35,1229,2,Y,form_variant,,,,reduced to single twigs
+35.7,35,1230,9,Y,both,branch,top,Y,"reduced, two short bars at top of stem"
+35.8,35,1231,1,Y,added_mark,branch,top,Y,top chevron arms bent up
+35.9,35,1232,6,Y,added_mark,branch,several,Y,chevron tips hooked down
+35.10.,35,1233,0,Y,added_mark,branch,several,Y,chevron tips hooked down
+35.11,35,1234,1,Y,form_variant,,,,"turned, chevrons drawn as zigzags"
+35.12,35,1235,1,Y,form_variant,,,,chevrons on one side only
+35.13,35,1236,2,Y,form_variant,,,,chevrons on one side only
+35.14,35,1237,5,Y,form_variant,,,,short hatches on one side only
+35.15,35,1238,2,Y,form_variant,,,,twigs drawn horizontal (comb)
+35.16,35,1239,1,Y,added_mark,loop,top,Y,loop at top of stem
+35.17,35,1240,1,Y,form_variant,,,,"reduced to curved leaves at top, partly dashed"
+35.18,35,1752,1,Y,form_variant,,,,"turned, dotted chevrons"
+36.1,36,354,92,Y,form_variant,,,,mirrored
+36.2,36,1753,7,Y,form_variant,,,,"turned, stem upright, branch up to right"
+36.3,36,1754,3,Y,form_variant,,,,"turned, stem upright, branch up to left"
+36.4,36,1755,22,Y,form_variant,,,,turned horizontal
+36.5,36,1756,3,Y,form_variant,,,,turned horizontal
+36.6,36,1757,2,Y,form_variant,,,,turned horizontal
+36.7,36,1758,2,Y,added_mark,branch,right,Y,horizontal stroke off the junction to right
+36.8,36,1759,1,Y,added_mark,branch,left,Y,horizontal stroke off the junction to left
+36.9,36,1760,3,Y,both,doubled,left,Y,"mirrored, extra stroke parallel to upper arm"
+36.10.,36,1761,0,Y,added_mark,doubled,inside,Y,second parallel branch (nested Λ)
+36.11,36,1762,1,Y,both,branch,top,Y,"turned, extra twig on the branch"
+36.12,36,1763,3,Y,added_mark,branch,several,Y,"top bent to horizontal, extra fork on lower branch"
+36.13,36,1764,1,Y,both,branch,right,Y,"turned, second twig on stem"
+36.14,36,1765,2,Y,both,branch,left,Y,"mirrored and turned, second twig on stem"
+36.15,36,1766,1,Y,form_variant,,,,"turned, branch drawn as curve"
+36.16,36,1767,4,Y,form_variant,,,,"mirrored, branch drawn as curve"
+36.17,36,1768,4,Y,form_variant,,,,"symmetric, stem on two legs"
+36.18,36,1769,2,Y,both,branch,top,Y,"symmetric, hook at top of stem"
+36.19,36,1770,1,Y,both,doubled,top,Y,"symmetric, fork repeated at top"
+36.20.,36,1771,0,Y,both,doubled,several,Y,stem and branch both doubled
+36.21,36,1772,1,Y,both,branch,top,Y,"turned, two short bars at top of stem"
+36.22,36,1773,1,Y,form_variant,,,,"turned horizontal, branch drawn as curve"
+36.23,36,1774,2,Y,form_variant,,,,"turned, short bent branch at top"
+37.1,37,1146,4,Y,form_variant,,,,"inverted, hook at foot"
+37.2,37,1259,6,Y,form_variant,,,,mirrored hook
+37.3,37,1143,3,Y,form_variant,,,,inverted and mirrored
+37.4,37,1775,5,Y,form_variant,,,,turned horizontal
+37.5,37,1776,1,Y,form_variant,,,,"turned horizontal, hook slants across end"
+37.6,37,950,4,Y,added_mark,branch,bottom,Y,second hook at foot (S-like)
+37.7,37,1777,1,Y,both,crossing,several,Y,"turned, hooks at both ends, one crossing the line"
+37.8,37,1778,1,Y,both,branch,several,Y,"turned diagonal, long horizontal hooks at both ends (Z)"
+37.9,37,1779,2,Y,form_variant,,,,hook squared to horizontal
+37.10.,37,1780,0,Y,form_variant,,,,"mirrored, hook squared"
+37.11,37,368,19,Y,both,branch,bottom,Y,"hook squared, second squared hook at foot (step)"
+37.12,37,1308,4,Y,both,branch,bottom,Y,"mirrored and squared, second squared hook at foot"
+37.13,37,258,1,Y,added_mark,branch,bottom,Y,stroke off lower stem to right
+37.14,37,1293,14,Y,both,doubled,top,Y,"hook squared, second bar below it"
+37.15,37,1316,6,Y,both,doubled,top,Y,"mirrored and squared, second bar below it"
+37.16,37,1781,3,Y,both,doubled,bottom,Y,"inverted and squared, second bar"
+37.17,37,1782,1,Y,both,doubled,several,Y,"squared, two bars at top and two at foot"
+37.18,37,604,1,Y,both,doubled,several,Y,"mirrored and squared, two bars at top and two at foot"
+37.19,37,1783,10,Y,both,doubled,top,Y,"squared, three bars at top"
+37.20.,37,1784,0,Y,both,doubled,bottom,Y,"inverted, mirrored and squared, three bars at foot"
+37.21,37,1785,1,Y,both,doubled,several,Y,three short bars at top and at foot
+37.22,37,990,4,Y,form_variant,,,,hook closed into triangular flag
+37.23,37,1327,2,Y,form_variant,,,,closed flag moved to middle of stem
+37.24,37,1786,2,Y,both,branch,left,Y,"closed flag at top, horizontal stroke to left"
+37.25,37,1787,2,Y,both,doubled,several,Y,"hook at top, closed flag at foot"
+37.26,37,1788,1,Y,both,doubled,several,Y,closed flags at top and foot
+37.27,37,1789,1,Y,both,doubled,several,Y,closed flags at top and foot
+38.1,38,1790,1,Y,form_variant,,,,turned horizontal
+38.2,38,1791,4,Y,both,inner_bar,inside,Y,"turned, stem runs through the diamond"
+38.3,38,1792,1,Y,added_mark,inner_bar,inside,Y,"stem runs through diamond, inner curves inside it"
+38.4,38,1793,1,Y,form_variant,,,,stem curved (hook)
+38.5,38,1336,4,Y,form_variant,,,,head rounded into circle
+38.6,38,1337,2,Y,form_variant,,,,"inverted, circle head"
+38.7,38,1794,2,Y,form_variant,,,,"turned, circle head"
+38.8,38,1795,3,Y,both,inner_bar,inside,Y,"circle head, stem runs through it"
+38.9,38,1796,1,Y,both,inner_bar,inside,Y,"turned, circle head, stem enters it"
+38.10.,38,1797,0,Y,form_variant,,,,"circle head, stem curved"
+38.11,38,1798,1,Y,both,inner_bar,inside,Y,"inverted circle head with stem through it, stem curved into arch"
+38.12,38,1799,1,Y,both,inner_bar,inside,Y,oval head with inner vertical lines
+38.13,38,1800,1,Y,both,doubled,several,Y,circle at both ends of a curved stem
+38.14,38,1801,1,Y,both,doubled,several,Y,"turned, double stem, circle at both ends"
+38.15,38,1802,1,Y,both,doubled,several,Y,"double stem, circle at both ends"
+39.1,39,89,18,Y,form_variant,,,,turned horizontal
+39.2,39,88,161,Y,added_mark,doubled,right,N,two strokes
+39.3,39,90,34,Y,both,doubled,several,N,"turned, two strokes"
+39.4,39,394,85,Y,added_mark,doubled,several,N,three strokes
+39.5,39,605,14,Y,both,doubled,several,N,"turned, three strokes"
+39.6,39,395,46,Y,added_mark,doubled,several,N,four strokes
+39.7,39,1803,3,Y,both,doubled,several,N,"turned, four strokes"
+39.8,39,1804,17,Y,added_mark,doubled,several,N,five strokes
+39.9,39,1805,4,Y,added_mark,doubled,several,N,six strokes
+39.10.,39,1806,0,Y,both,doubled,several,N,"turned, six strokes"
+39.11,39,1807,1,Y,added_mark,doubled,several,N,seven strokes
+39.12,39,1808,4,Y,added_mark,doubled,several,N,eight strokes
+39.13,39,1809,2,Y,added_mark,doubled,several,N,nine strokes
+39.14,39,1810,1,Y,both,doubled,several,N,"tilted, eight strokes"
+39.15,39,1811,1,Y,added_mark,doubled,several,N,many strokes (fifteen or more)
+39.16,39,1812,1,Y,added_mark,doubled,right,N,second stroke carrying two short bars to right
+39.17,39,1813,1,Y,added_mark,doubled,right,N,second stroke carrying one short bar to right
+39.18,39,1814,19,Y,added_mark,doubled,right,Y,second stroke joined by a cross bar (H)
+4.1,4,1492,2,Y,added_mark,branch,top,Y,right arm bent to horizontal
+4.2,4,1493,3,Y,added_mark,branch,left,Y,left arm bent back down (zigzag)
+4.3,4,1494,6,Y,added_mark,doubled,inside,Y,stem splits into nested inner V
+40.1,40,1815,1,Y,form_variant,,,,"inverted: closed pointed lobe above, open arch below"
+40.2,40,1816,0,N,,,,,"angular stack of prongs, diamond and triangle; not the two-lobed base"
+41.1,41,1817,3,Y,both,crossing,bottom,Y,"inverted, cross bar extends past both legs"
+41.2,41,1818,2,Y,both,crossing,several,Y,"turned, all strokes extend past their crossings"
+41.3,41,1819,3,Y,added_mark,cap,top,Y,horizontal bar from apex to right
+41.4,41,1382,1,Y,added_mark,cap,top,Y,horizontal bar from apex to left
+41.5,41,1820,1,Y,added_mark,cap,top,Y,"bar from apex to right, left leg extended above apex"
+41.6,41,1821,2,Y,added_mark,cap,top,Y,"bar from apex to right, cross bar extended to right"
+41.7,41,1822,1,Y,added_mark,branch,bottom,Y,feet hooked
+42.1,42,1823,1,Y,form_variant,,,,stem bowed into two back-to-back curves
+42.2,42,1824,3,Y,form_variant,,,,stem split into two separate curled verticals
+42.3,42,1825,3,Y,added_mark,doubled,inside,Y,stem doubled
+42.4,42,1826,1,N,,,,,"Λ with curled feet; no stem, not the scroll-ended bar"
+42.5,42,1827,2,N,,,,,"pentagon-like outline with curls, partly dashed; not the scroll-ended bar"
+5.1,5,1495,2,Y,form_variant,,,,inverted fan
+5.2,5,1496,1,Y,form_variant,,,,turned fan (>)
+5.3,5,1497,2,Y,form_variant,,,,turned fan (<)
+5.4,5,1498,1,Y,added_mark,crossing,left,Y,stroke crossing left ray
+5.5,5,1499,1,Y,added_mark,tick_inside,inside,Y,short tick near apex between rays
+5.6,5,1500,1,Y,both,branch,top,Y,"inverted, outer arms hooked"
+5.7,5,390,39,Y,added_mark,doubled,inside,Y,extra ray (5 rays)
+5.8,5,1501,2,Y,both,doubled,inside,Y,"inverted and flattened, extra ray (5 rays)"
+5.9,5,1502,1,Y,both,doubled,inside,Y,"turned, outer rays curved, extra ray"
+5.10.,5,1503,0,Y,both,branch,bottom,Y,"curved outer rays (dome), short forks at feet"
+5.11,5,1504,41,Y,added_mark,doubled,inside,Y,extra rays (7 rays)
+5.12,5,1505,5,Y,both,crossing,left,Y,"dome with many rays, stroke crossing left ray"
+5.13,5,1506,28,Y,added_mark,doubled,inside,Y,extra rays (8 rays)
+5.14,5,1507,10,Y,both,doubled,inside,Y,"flattened, many extra rays"
+5.15,5,1508,1,Y,both,branch,bottom,Y,inverted fan on a long stem
+5.16,5,1509,1,Y,both,branch,top,Y,"dome of curved rays, stem on top"
+6.1,6,423,15,Y,form_variant,,,,inverted
+6.2,6,424,9,Y,form_variant,,,,turned (right)
+6.3,6,429,3,Y,form_variant,,,,turned (left)
+6.4,6,1510,2,Y,added_mark,branch,left,Y,horizontal stroke off left side
+6.5,6,1511,2,Y,added_mark,branch,top,Y,right side extended above apex
+6.6,6,1512,1,Y,both,branch,several,Y,"inverted, top bar and side extended past corners"
+6.7,6,1513,3,Y,added_mark,crossing,right,Y,stroke crossing right side
+6.8,6,1514,2,Y,added_mark,ticks_inside,inside,Y,row of short ticks inside left side
+7.1,7,1515,5,Y,form_variant,,,,inverted
+7.2,7,1516,1,Y,form_variant,,,,turned
+7.3,7,1517,1,Y,added_mark,branch,bottom,Y,right foot turned up
+7.4,7,1518,1,Y,added_mark,branch,several,Y,central stem and extra outer legs
+8.1,8,1519,2,Y,form_variant,,,,inverted
+8.2,8,1520,2,Y,form_variant,,,,base drawn as curve (fan/cone)
+8.3,8,1521,1,Y,form_variant,,,,"turned, curved base"
+8.4,8,1522,2,Y,both,branch,top,Y,curved sides cross and extend past apex
+8.5,8,492,1,Y,both,branch,left,Y,"turned, curved sides cross and extend past apex (fish-like)"
+9.1,9,1523,3,Y,added_mark,crossing,several,Y,"stroke crossing left prong, plus free stroke at lower right"
+9.2,9,1524,7,Y,both,branch,top,Y,"stem dashed, right prong hooked down"
+9.3,9,1525,1,Y,added_mark,branch,top,Y,both outer prongs hooked down
+9.4,9,1526,1,Y,added_mark,branch,top,Y,left prong hooked (zigzag)
+9.5,9,1527,1,Y,added_mark,branch,top,Y,both outer prongs zigzag
+9.6,9,1528,2,Y,both,doubled,top,Y,"tilted, extra prongs (five)"
