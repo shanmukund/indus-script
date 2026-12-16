@@ -21,3 +21,4 @@ KEY: adjudicator found the book prints the SAME drawings as the Wells chart: cor
 - New look-alike families from verify 71-85 (check corpus-wide on agreed rows): 140 vs 228/158 (crossed loops over figure); 705 vs 707 (plain shaft, no triangle); 706 vs 712/704 (shaft ends in small oval); 692 vs 690 (outlined X closed at ends); 519 (detached arrowheads); 103 (figure in wavy brackets).
 - 319 (p78) low: last sign bracket + separate short stroke read 900-1.
 - Verify 86-100: 505 L1 low (805 vs 806). Second look: 498/1 (146 -> 90-892, one sign became two), 431/1 (3 vs 33), 433/1 last 32, 405 at 409/2, 430/1, 502/1. Family 761 vs 711 (plain jar posts = 711).
+- 617 sweep DONE: 35 pairs -> 617 (sweep617_result.csv), apply at assembly. Not checked: p43 ID 137 (pages 28-49 verifier covers it). 1063 still open (745 vs 742). Independently eyeballed pairs_0.png: grids are 3x5.
