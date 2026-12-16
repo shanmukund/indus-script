@@ -1,0 +1,52 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+117,687,1,851-740-705-924-151,851-740-704-924-156,851-740-705-924-156,high,plain central line =705; diagonal braces =156
+117,689,1,851-740-705-924-151,851-740-704-924-156,851-740-705-924-156,high,same print as 687: 705 and 156
+117,692,1,515-384,515-388,515-388,high,crossed hatched lobes =388
+117,693,3,151-3,156-3,156-3,high,diagonal braces visible =156
+118,699,2,147-93,951-90,951-90,high,box-head slant-arm figure =951; plain man =90
+118,703,1,400-849,400-852,400-852,high,double crossbar on diamond =852
+119,705,1,000-231-60-820,000-230-60-820,000-231-60-820,high,"inner stroke, no top prongs =231"
+119,709,1,740-760,740-752,740-760,high,"plain Y forks, no hatching =760"
+119,718,1,740-175-415-33-1,740-175-415-33,740-175-415-33-1,medium,short top tick after 33 matches sign 1 form (cf. 814)
+120,727,1,93,90,90,high,no stroke between legs =90
+120,729,2,740-482-241-861,740-482-240-2-861,740-482-240-2-861,high,"separate || beside plain 240, not 241 frame"
+121,731,1,740-760-36-241-824,740-752-36-240-2-824,740-760-36-240-2-824,high,plain Y forks =760; 240 then separate ||
+121,734,2,707,704,705,high,"plain central line, no triangle or V =705"
+121,738,2,740-760-000,740-752-000,740-760-000,high,plain Y forks =760
+121,740,1,93-740-792,90-740-792,90-740-792,high,plain man =90
+122,744,2,740-000-220-4-408-95,740-000-220-4-2-390-95,740-000-220-4-2-390-95,high,separate || then straight trident 390
+122,745,1,400-694-806-472,400-158-803-472,400-158-806-472,high,crossed loops with forked heads =158; tilted comb =806
+123,750,1,400-93,400-90,400-90,high,plain man =90
+123,752,2,93-740-792,90-740-792,90-740-792,high,plain man =90
+124,760,1,740-806-60-550,740-803-60-530,740-803-60-550,high,symmetric trident =803; hooked ends =550
+124,763,1,000-93,000-90,000-90,high,plain man =90
+125,765,2,511-32-142,512-32-95,511-32-142,high,3-row ladder =511; full-height staff =142
+125,769,3,151-3,156-3,156-3,high,diagonal braces =156
+126,772,2,151-176,156-176,156-176,high,diagonal braces =156
+126,773,2,151-176,156-176,156-176,high,diagonal braces =156
+126,775,1,155-97-741-140,151-97-741-148,161-97-741-140,high,"peaked roof, tall ovals =161; crossed loops figure =140 (148 not in chart)"
+126,776,1,712-840-400-740-440,759-840-400-740-440,712-840-400-740-440,high,"wheel in U, no prongs =712 (759 not in chart)"
+126,780,2,400-151-692,400-156-692,400-154-692,high,"straight side drops, no diagonals =154"
+127,783,1,740-400-142,740-400-95,740-400-142,high,full-height staff =142
+127,784,2,155-740-235,151-740-235,151-740-235,high,"bar with mast, small ovals =151"
+127,786,1,280-33,957-33,255-33,high,"square head, hatched oval, crossing tail =255"
+127,788,1,93-740-280-705-60-550,90-740-957-704-60-530,90-740-255-705-60-550,high,90; bird =255; plain line =705; hooked ends =550
+128,788,2,637-280-317,643-272-317,637-272-317,high,box with 3 mark pairs =637; bird with claws =272
+128,794,3,151-3,156-3,154-3,high,straight side drops =154
+128,795,2,220-760,220-752,220-760,high,plain Y forks =760
+129,797,1,400-128,400-98,400-98,high,diagonal arm across body =98
+129,799,1,435-280,435-957,435-255,high,square head hatched bird =255
+129,800,1,93-740-176-741-347,90-740-176-741-341,90-740-176-741-347,high,plain man =90; Y-prong animal =347
+129,803,2,33-000,32-000,32-000,high,two full strokes before hatch
+129,804,1,868-707,868-704,868-706,high,line ends in small oval =706
+129,804,2,151-435-280,156-435-957,156-435-255,high,diagonal braces =156; bird =255
+129,805,1,151-806-472-2-861,156-803-472-2-861,154-806-472-2-861,high,straight drops =154; tilted comb =806
+130,806,2,400-740-100-240,400-740-98-240,400-740-100-240,high,arms up and down =100
+130,807,1,93-740-176-741-347,90-740-176-741-341,90-740-176-741-347,high,plain man =90; Y-prong animal =347
+130,808,1,707-167,704-167,706-167,high,line ends in small oval =706
+130,809,1,151-806-000,156-803-000,154-806-000,high,straight drops =154; tilted comb =806
+130,810,1,151-2-617-33,156-3-617-33,154-3-617-33,high,straight drops =154; three short strokes
+130,811,1,400-93-740-100-415,400-90-740-98-415,400-90-740-100-415,high,plain man =90; arms up and down =100
+130,814,1,1-480-384-32,1-480-388-32,1-480-388-32,high,crossed hatched lobes =388
+131,818,1,35,34-31,34-31,low,"five strokes, last gap 7px vs 5px within printed 34"
+131,824,1,740-100-415-176-792-102,740-98-415-176-792-102,740-100-415-176-792-102,high,arms up and down =100

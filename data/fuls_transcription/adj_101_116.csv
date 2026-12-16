@@ -1,0 +1,57 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+101,546,2,140-636,148-636,242-636,medium,"oval with crossbar and raised arms = 242; 140 has no crossbar, 148 not in chart"
+101,547,2,740-768,740-776,740-776,medium,jar with two side loops and central looped stalk = 776
+101,550,2,400-740-176-70-70,400-740-176-519,400-740-176-519,high,"arrowheads detached from shafts = 519, not 70-70"
+101,551,1,625-368-257-000,625-147-000,625-368-257-000,medium,"square, hatched-bulge stroke 368, hooked hatched 257 visible"
+102,552,1,617-550-3,615-615-550-3,617-550-3,high,two joined 3x5 grids = 617
+103,561,1,525-550-33-723-000,525-550-33-705-000,525-550-33-705-000,high,jar with central stroke = 705; 723 not in sign chart
+103,561,2,33-711-335-575-413,32-711-335-575-413,33-711-335-575-413,high,three full-height strokes
+103,569,2,400-740-275-320-235-229-798,400-740-275-320-235-240-798,400-740-275-320-235-240-798,medium,6th sign has V arms on top = 240
+104,570,2,740-690-435-255-55,740-690-436-255-55,740-690-435-255-55,medium,"zigzag matches 435 drawing, not 436"
+104,574,1,90-740-229-235,90-740-240-235,90-740-240-235,medium,V arms on top = 240
+104,578,2,400-90-740-100-406-231,400-90-740-98-390-231,400-90-740-100-390-231,medium,symmetric pronged head = 100; Y with central prong = 390
+105,580,2,740-744-175-000-000,740-742-175-000-000,740-752-175-000-000,medium,jar with hatched ears = 752
+105,581,1,851-740-723-924-151,851-740-705-924-151,851-740-705-924-156,medium,723 not in chart = 705; last has ear-mark top plus diagonal arms = 156
+105,582,1,740-70-70-741,740-519-740,740-519-741,medium,detached arrowheads = 519; last jar has single stroke = 741
+105,584,2,70-70-742-851,519-740-851,519-742-851,medium,detached arrowheads = 519; jar with two strokes = 742
+106,592,1,400-154-805-471,400-151-805-471,400-154-805-467,medium,ear-mark top no diagonals = 154; A with 3 slanted strokes = 467
+106,593,2,740-100-175-630-723,740-98-175-630-705,740-100-175-630-705,medium,pronged head = 100; 723 not in chart = 705
+106,594,2,740-744-175-2-861,740-742-175-2-861,740-752-175-2-861,medium,jar with hatched ears = 752
+106,596,2,740-176-33-723-235,740-176-33-705-235,740-176-33-705-235,high,723 not in chart; central stroke = 705
+107,598,1,33-700,32-700,33-700,high,three strokes counted
+107,599,2,740-142-62-2-817,740-142-61-2-817,740-142-62-2-817,medium,long stroke with short left stroke = 62
+107,600,1,740-744-175-000-861,740-742-175-000-861,740-752-175-000-861,medium,jar with hatched ears = 752
+107,601,1,740-744-70-255-832,740-742-70-255-830,740-752-70-255-832,medium,hatched ears = 752; single stroke in oval = 832
+107,601,2,740-744-463-495-229-415,740-742-463-495-240-415,740-752-463-495-240-415,medium,hatched ears = 752; V arms on top = 240
+107,605,1,291-490-999-406-33-000,292-490-999-390-32-000,304-490-999-390-33-000,medium,3 chevron lines plus extra leg = 304; Y with prong = 390; 3 strokes by pixel profile
+108,609,1,34-723,34-705,34-705,high,4 strokes by pixel profile; central stroke = 705
+108,611,1,406-000,390-000,390-000,medium,Y with central prong = 390
+108,619,1,46,45,45,medium,squared comb on third stroke = 45
+109,623,1,408-3-2-291-360,390-3-2-292-360,405-3-2-304-360,medium,Y with forked right arm = 405; 3 chevrons plus extra leg = 304
+109,625,1,3-408,3-407,3-408,low,"angular comb on left arm, 408 over 407"
+109,626,2,36,35,36,medium,6 strokes by pixel profile
+109,627,2,400-151-143,400-151-97,400-151-97,medium,"figure between two staves, raised arms = 97"
+110,631,2,740-690-435-176-233-803,740-690-436-176-233-803,740-690-435-176-233-803,medium,zigzag matches 435 drawing
+110,632,2,000-740-140-235,000-740-233-235,000-740-242-235,medium,oval with crossbar and raised arms = 242
+110,634,1,406-3-2-820,390-3-2-820,390-3-2-820,medium,Y with central prong = 390
+110,635,1,400-525-550-33-723-229,400-525-550-33-705-240,400-525-550-33-705-240,medium,723 not in chart = 705; V arms on top = 240
+110,637,2,400-143,400-97,400-97,medium,"figure between staves, raised arms = 97"
+112,647,1,400-151-435-255,400-151-436-255,400-156-435-255,medium,ear-mark top plus diagonal arms = 156; zigzag = 435
+112,647,2,861-723-590,868-705-590,868-705-590,high,diamond with extra parallel line = 868; central stroke = 705
+112,649,2,400-740-798-365-415-1,400-740-798-365-415,400-740-798-365-415-1,medium,separate short stroke after comb = 1
+112,652,2,740-540-204-255,740-540-206-255,740-540-204-255,medium,two ovals with rays at top and bottom = 204
+112,653,1,400-525-550-33-723-220,400-525-550-33-705-220,400-525-550-33-705-220,high,723 not in chart; central stroke = 705
+113,655,2,70-70-742-851,519-742-851,519-742-851,high,detached arrowheads = 519
+113,658,3,700-125,700-90-892,700-125,medium,figure joined to D-with-diagonal = 125
+113,660,2,400-752,400-750,400-775,medium,jar with looped ears = 775
+114,661,2,000-723-590,000-705-590,000-705-590,high,723 not in chart; central stroke = 705
+114,662,1,617-550-3-790,615-615-550-3-790,617-550-3-790,high,two joined 3x5 grids = 617
+114,664,1,740-781-61-60-692,740-781-61-60-690,740-781-61-60-692,medium,hollow outlined X = 692
+114,666,1,90-740-229-235,90-740-240-235,90-740-240-235,medium,V arms on top = 240
+114,671,1,861-706-590,868-705-590,868-706-590,medium,diamond with extra line = 868; oval at base of central stroke = 706
+115,671,2,400-151-435-255,400-151-436-255,400-156-435-255,medium,ear-mark top plus diagonals = 156; zigzag = 435
+115,672,3,876-32-579-415,854-32-579-415,876-32-578-415,medium,diamond with inner marks = 876; plain top box = 578
+116,681,1,400-740-892-617,400-740-892-615-615,400-740-892-617,high,two joined grids = 617
+116,681,2,861-60-820,874-60-820,869-60-820,medium,diamond with chevron and asterisk below = 869
+116,682,2,526-554-2-820,527-554-2-820,526-554-2-820,medium,"bars on left, vertical rises on right = 526"
+116,686,2,740-603-229-60-692,740-603-240-60-690,740-603-240-60-692,medium,V arms on top = 240; hollow X = 692
