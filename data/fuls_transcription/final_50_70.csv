@@ -1,0 +1,263 @@
+book_page,site,region,id,line,cisi,type,dir,cpl,symbol,cult,signs_final,changed,confidence,note
+59,Failaka,Persian Gulf,147,1,-,SEAL:C,-,N,Gaur,-,317-817-000-90,N,high,
+59,Failaka,Persian Gulf,148,1,-,SEAL:C,R/L,?,-,-,90-1-353-716,Y,medium,third sign has crossbar over loop: 353 not 733
+59,Farmana,Eastern Headwaters,149,1,-,SEAL:S,L/R,Y,Bull1,S520,240-220,Y,high,first figure has raised arms: 240
+59,Farmana,Eastern Headwaters,150,1,-,TAG,R/L,Y,Bull1,-,740-760-445,Y,high,"jar with Y-tipped (psi) sides is 760, not 775/781"
+59,Farmana,Eastern Headwaters,151,1,-,SEAL:S,R/L,Y,Buff,S520,220-32,N,high,
+59,Farmana,Eastern Headwaters,152,1,-,SEAL:S,R/L,N,Zebu,None,615-715,N,high,
+59,Farmana,Eastern Headwaters,153,1,-,SEAL:S,R/L,Y,Bull1:J,RAN,390-371,Y,high,oval on shaft has central dot: 371
+59,Farmana,Eastern Headwaters,153,1,-,SEAL:S,R/L,Y,Bull1:J,RAN,390-371,Y,high,oval on shaft has central dot: 371
+59,Farmana,Eastern Headwaters,154,1,-,POT:T:g,-,?,None,None,390-390,N,high,
+59,Farmana,Eastern Headwaters,155,1,-,POT:T:g,-,?,None,None,740,N,high,
+60,Ganweriwala,Inter-Riverine,156,1,-,TAB:B,L/R,?,Scene,None,400-740-900,N,high,
+60,Gharo Bhiro,Lower Indus,157,1,Grb-1,SEAL:R,R/L,Y,None,None,740-923-838,Y,high,oval with line rising from base: 838
+61,Gola Dhoro (Bagasra),Gujarat/Kutch,158,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,236-140-893-861,Y,medium,crossed-loop figure with stroke to upper left: 140; double D is single sign 893
+62,Gumla,Upper Indus,159,1,G-8,POT:T:p,NR,Y,None,None,840,N,high,
+62,Hajar,Persian Gulf,160,1,-,TAB:I,R/L,Y,Gaur,None,617-117,N,high,
+62,Harappa,Inter-Riverine,161,1,H-1438,POT:T:g,-,N,None,None,000-615,N,high,
+62,Harappa,Inter-Riverine,162,1,H-1189,TAB:I,R/L,Y,None,None,33-255,N,high,
+62,Harappa,Inter-Riverine,162,1,H-1189,TAB:I,R/L,N,None,None,33-000-000,Y,high,three full-height strokes by pixel columns (third touches hatched block)
+63,Harappa,Inter-Riverine,163,1,H-1128,TAB:B,-,N,None,None,000-32,N,high,
+63,Harappa,Inter-Riverine,163,1,H-1128,TAB:B,-,N,None,None,740-000,N,high,
+63,Harappa,Inter-Riverine,164,1,H-1507,MISC,R/L,N,None,None,520-1-90-000,N,high,
+63,Harappa,Inter-Riverine,165,1,-,POT:T:g,-,N,None,None,31-463-000,N,medium,463 checked against low-res list only
+63,Harappa,Inter-Riverine,166,1,H-1392,POT:T:g,-,N,Mult,None,000-220-000,N,high,
+63,Harappa,Inter-Riverine,167,1,H-1417,POT:T:g,-,N,None,None,000-803-000,Y,medium,upright symmetric fork in oval is 803 (805 has slanted fan)
+63,Harappa,Inter-Riverine,168,1,H-1441,POT:T:g,-,N,None,None,745-000,Y,high,three ticks inside jar: 745
+63,Harappa,Inter-Riverine,169,1,H-1360,POT:T:g,-,N,None,None,740-000,N,high,
+63,Harappa,Inter-Riverine,170,1,H-1397,MISC,R/L,Y,-,None,527-740-914,N,medium,four nested arcs; 914 (908 has five); 914 only in low-res list
+63,Harappa,Inter-Riverine,171,1,H-1502,MISC,-,?,None,None,34-705,N,high,
+63,Harappa,Inter-Riverine,172,1,H-1460,POT:T:g,-,N,None,None,34-000,Y,high,four full-height strokes by pixel columns (fourth touches hatched block)
+63,Harappa,Inter-Riverine,173,1,H-1086,POT:T:s,R/L,Y,None,None,220-16,N,high,
+63,Harappa,Inter-Riverine,174,1,H-1394,POT:T:g,R/L,N,None,None,590-220-3,N,high,
+63,Harappa,Inter-Riverine,175,1,H-1418,POT:T:g,R/L,?,None,None,220-32,N,high,
+64,Harappa,Inter-Riverine,176,1,H-1085,POT:T:s,R/L,Y,None,None,235-33,N,high,
+64,Harappa,Inter-Riverine,177,1,-,POT:T:g,-,N,None,None,000-55-36,N,high,
+64,Harappa,Inter-Riverine,178,1,-,TAB:B,-,N,None,None,000-000-33,N,high,
+64,Harappa,Inter-Riverine,179,1,H-1462,POT:T:g,NR,Y,None,None,90,N,high,
+64,Harappa,Inter-Riverine,181,1,H-1422,POT:T:g,R/L,Y,None,None,740-142,N,high,
+64,Harappa,Inter-Riverine,182,1,H-1461,POT:T:g,NR,Y,None,None,156,N,high,
+64,Harappa,Inter-Riverine,183,1,-,POT:T:g,-,N,None,None,415-000-160,N,high,
+64,Harappa,Inter-Riverine,184,1,H-1274,TAB:I,-,N,None,None,000-700,N,high,
+64,Harappa,Inter-Riverine,184,1,H-1274,TAB:I,R/L,N,None,None,000-176,N,high,
+64,Harappa,Inter-Riverine,185,1,H-1410,POT:T:g,R/L,?,None,None,80-388-220,N,high,
+64,Harappa,Inter-Riverine,186,1,H-1403,POT:T:g,-,N,None,None,000-000-220,N,high,
+64,Harappa,Inter-Riverine,187,1,H-1282,TAB:I,-,?,None,None,615,N,high,
+64,Harappa,Inter-Riverine,187,1,H-1282,TAB:I,-,?,None,None,220,N,high,
+64,Harappa,Inter-Riverine,188,1,H-1412,POT:T:g,R/L,N,None,None,000-550-231,N,high,
+65,Harappa,Inter-Riverine,189,1,H-1399,POT:T:g,R/L,?,None,None,740-690-630-240,Y,high,figure with raised arms is 240
+65,Harappa,Inter-Riverine,190,1,H-1447,POT:T:g,-,?,None,None,240,Y,high,figure with raised arms is 240
+65,Harappa,Inter-Riverine,191,1,H-1466,POT:T:g,-,?,None,None,400,N,high,
+65,Harappa,Inter-Riverine,192,1,H-1401,POT:T:g,-,N,None,None,000-000-000-000-407,N,high,
+65,Harappa,Inter-Riverine,193,1,H-1083,POT:T:s,-,Y,None,None,697-590,N,medium,three joined U jars read as single sign 697
+65,Harappa,Inter-Riverine,194,1,H-1082,POT:T:s,-,Y,None,None,697-510,N,medium,three joined U jars read as single sign 697
+65,Harappa,Inter-Riverine,195,1,H-1081,POT:T:s,-,Y,None,None,697-722,N,medium,three joined U jars read as single sign 697; 722 from low-res list
+65,Harappa,Inter-Riverine,196,1,H-1468,POT:T:g,-,?,None,None,551,N,high,
+65,Harappa,Inter-Riverine,197,1,H-1434,POT:T:g,R/L,?,None,None,400-236,N,high,
+65,Harappa,Inter-Riverine,198,1,H-1138,TAB:B,R/L,Y,None,None,700-34,N,high,
+65,Harappa,Inter-Riverine,198,1,H-1138,TAB:B,R/L,Y,None,None,740-603-240-60-692,Y,high,figure with raised arms is 240
+65,Harappa,Inter-Riverine,199,1,H-423,SEAL:S,R/L,Y,Bull1,-,520-220-240-798-60-692,Y,high,figure with raised arms is 240
+65,Harappa,Inter-Riverine,200,1,H-1400,POT:T:g,R/L,?,None,None,35-60-692,N,high,
+65,Harappa,Inter-Riverine,201,1,-,POT:T:g,-,?,None,None,692,N,high,
+66,Harappa,Inter-Riverine,202,1,H-1411,POT:T:g,R/L,?,None,None,740-710-17,N,high,
+66,Harappa,Inter-Riverine,204,1,H-1407,POT:T:g,R/L,N,None,None,400-740-000,N,high,
+66,Harappa,Inter-Riverine,205,1,H-661,SEAL:R,R/L,Y,None,None,740-55-806,Y,medium,oval twig tines point right: 806
+66,Harappa,Inter-Riverine,206,1,H-1404,POT:T:g,-,N,None,None,000-220-840,N,high,
+66,Harappa,Inter-Riverine,207,1,H-1318,TAB:I,-,?,None,None,700,N,high,
+66,Harappa,Inter-Riverine,207,1,H-1318,TAB:I,R/L,N,None,None,740-000,N,high,
+66,Harappa,Inter-Riverine,208,1,-,TAB:I,R/L,N,Bult,None,740-000-892,N,high,
+66,Harappa,Inter-Riverine,209,1,H-1111,TAB:B,R/L,N,Phyt,None,740-000,N,high,
+66,Harappa,Inter-Riverine,210,1,H-1310,TAB:I,-,?,None,None,700,N,high,
+66,Harappa,Inter-Riverine,210,1,H-1310,TAB:I,L/R,?,None,None,527-550,N,high,
+66,Harappa,Inter-Riverine,211,1,H-1193,TAB:I,-,?,None,None,700,N,high,
+66,Harappa,Inter-Riverine,211,1,H-1193,TAB:I,-,N,None,None,000,N,high,
+66,Harappa,Inter-Riverine,212,1,-,TAB:B,R/L,Y,None,None,700-33,N,high,
+66,Harappa,Inter-Riverine,212,1,-,TAB:B,R/L,N,None,None,000-000-000-000,N,high,
+67,Harappa,Inter-Riverine,213,1,H-1369,POT:T:g,-,N,None,None,34-000-33,N,high,
+67,Harappa,Inter-Riverine,214,1,H-1494,POT:T:g,-,N,None,None,000-33,N,high,
+67,Harappa,Inter-Riverine,215,1,-,TAB:B,R/l,N,None,SAN,400-740-100-176-000,Y,high,figure with forked head strokes is 100 not 98
+67,Harappa,Inter-Riverine,217,1,H-294,TAB:I,R/L,Y,S590,None,90-740-240-220,Y,high,figure with raised arms is 240
+67,Harappa,Inter-Riverine,218,1,H-1177,TAB:I,R/L,Y,None,None,33-720,N,high,
+67,Harappa,Inter-Riverine,218,1,H-1177,TAB:I,R/L,N,None,None,000-000-740-519,Y,medium,two arrows with detached shafts form sign 519 (not 515-515)
+67,Harappa,Inter-Riverine,220,1,H-1142,TAB:B,L/R,Y,Fish,None,400-154-440-220,Y,high,"straight side drops, no braces: 154; short left leg long right leg: 440"
+67,Harappa,Inter-Riverine,221,1,H-1326,TAB:I,R/L,Y,Bult,None,520-220-415,N,high,
+67,Harappa,Inter-Riverine,222,1,H-1354,TAB:I,R/L,Y,Bult,None,824-32-578-415,N,high,
+67,Harappa,Inter-Riverine,222,1,H-1354,TAB:I,R/L,Y,Bult,None,740-714-840-799,N,high,
+67,Harappa,Inter-Riverine,222,1,H-1354,TAB:I,R/L,Y,Bult,None,700-34,N,high,
+67,Harappa,Inter-Riverine,223,1,H-1042,SEAL:S,R/L,N,Bull1,RAN,740-923-000-220-2-817,N,high,
+67,Harappa,Inter-Riverine,224,1,H-1357,MISC,NR,Y,None,None,740,N,high,
+67,Harappa,Inter-Riverine,225,1,-,TAB:B,R/L,Y,None,None,700-33,N,high,
+68,Harappa,Inter-Riverine,225,1,-,TAB:B,R/L,Y,None,None,804-740-220-220,Y,medium,upright fork in oval with corner marks is 804; jar has no mid tick
+68,Harappa,Inter-Riverine,226,1,H-1119,TAB:B,-,N,None,None,000-000-000,N,high,
+68,Harappa,Inter-Riverine,226,1,H-1119,TAB:B,R/L,N,None,None,400-32-000,N,high,
+68,Harappa,Inter-Riverine,227,1,H-1106,TAB:B,R/L,?,None,None,400-158,N,high,
+68,Harappa,Inter-Riverine,228,1,-,TAB:I,R/L,N,None,None,700-31-000-32,N,high,
+68,Harappa,Inter-Riverine,228,1,-,TAB:I,R/L,Y,None,None,740-31-904-1-32,N,high,
+68,Harappa,Inter-Riverine,229,1,H-1312,TAB:I,R/L,Y,None,None,700-32,N,high,
+68,Harappa,Inter-Riverine,229,1,H-1312,TAB:I,R/L,Y,None,None,740-31-904-1-32,N,high,
+68,Harappa,Inter-Riverine,230,1,H-1340,TAB:I,-,N,None,None,000-700,N,high,
+68,Harappa,Inter-Riverine,231,1,H-1393,POT:T:g,-,N,None,None,000-904-790-550-740-000,N,high,
+68,Harappa,Inter-Riverine,232,1,H-1355,TAB:I,L/R,Y,Bult,None,390-35,N,high,
+68,Harappa,Inter-Riverine,233,1,H-1047,SEAL:S,R/L,Y,Bull1:W,SAN,407-4-745-905,Y,high,three ticks in jar: 745; arc with small hook: 905
+68,Harappa,Inter-Riverine,234,1,-,TAB:I,L/R,Y,None,None,868-705-590,Y,high,diamond with doubled lower-left edge is 868 not 861
+68,Harappa,Inter-Riverine,234,1,-,TAB:I,R/L,Y,None,None,400-156-435-255,N,high,
+69,Harappa,Inter-Riverine,235,1,-,TAB:I,R/L,N,None,None,740-000,N,high,
+69,Harappa,Inter-Riverine,235,1,-,TAB:I,R/L,Y,None,None,776-495,N,high,
+69,Harappa,Inter-Riverine,236,1,-,MISC,R/L,Y,None,None,60-550,N,high,
+69,Harappa,Inter-Riverine,237,1,H-1056,SEAL:S,R/L,Y,Bull1,-,400-90-740-220-3,N,high,
+69,Harappa,Inter-Riverine,238,1,H-1054,SEAL:S,R/L,N,Bull1:I,SAN,000-503,N,high,
+69,Harappa,Inter-Riverine,239,1,H-1339,TAB:B,-,N,None,None,000-000-000,N,high,
+69,Harappa,Inter-Riverine,239,1,H-1339,TAB:B,L/R,N,None,None,400-90-000,N,high,
+69,Harappa,Inter-Riverine,240,1,H-73,SEAL:S,R/L,Y,Bull1:I,None,151-231,N,high,
+69,Harappa,Inter-Riverine,241,1,H-1173,TAB:I,R/L,?,None,None,742-851,N,high,
+69,Harappa,Inter-Riverine,241,1,H-1173,TAB:I,R/L,N,None,None,400-575-000,N,high,
+69,Harappa,Inter-Riverine,242,1,H-1362,POT:T:g,-,?,None,None,156,N,medium,diagonal braces faint; kept 156
+69,Harappa,Inter-Riverine,243,1,H-1175,TAB:I,-,N,None,None,000,N,high,
+69,Harappa,Inter-Riverine,243,1,H-1175,TAB:I,R/L,?,None,None,19-798,N,high,
+69,Harappa,Inter-Riverine,244,1,-,MISC,R/L,Y,None,None,156-384-31-400,N,high,
+70,Harappa,Inter-Riverine,245,1,H-1053,SEAL:S,R/L,N,Bull1:L,SAN,151-504-000,N,high,
+70,Harappa,Inter-Riverine,246,1,H-1045,SEAL:S,R/L,Y,Bull1:U,RAN,740-900-5-2-820,N,high,
+70,Harappa,Inter-Riverine,247,1,H-1147,TAB:B,-,N,None,None,000,N,high,
+70,Harappa,Inter-Riverine,247,1,H-1147,TAB:B,R/L,?,None,None,400-142,N,high,
+70,Harappa,Inter-Riverine,248,1,H-1513,TAB:I,R/L,Y,None,None,740-554,N,high,
+70,Harappa,Inter-Riverine,249,1,H-1133,TAB:B,R/L,Y,None,None,700-32,N,high,
+70,Harappa,Inter-Riverine,249,1,H-1133,TAB:B,R/L,Y,None,None,400-892-831,Y,medium,three short diagonals inside oval: 831 (833 has five)
+70,Harappa,Inter-Riverine,250,1,H-1166,TAB:I,NR,Y,Bult,None,220,N,high,
+70,Harappa,Inter-Riverine,250,1,H-1166,TAB:I,R/L,Y,Bult,None,167-705,N,high,
+70,Harappa,Inter-Riverine,252,1,H-1174,TAB:I,-,?,None,None,220,N,high,
+70,Harappa,Inter-Riverine,252,1,H-1174,TAB:I,-,N,None,None,000,N,high,
+70,Harappa,Inter-Riverine,253,1,H-1165,TAB:I,L/R,N,Fish,None,520-400-000,N,high,
+70,Harappa,Inter-Riverine,254,1,H-1159,TAB:I,R/L,N,Gavi,None,400-740-000,N,high,
+70,Harappa,Inter-Riverine,255,1,H-1319,TAB:I,R/L,Y,None,None,700-32,N,high,
+60,Ganweriwala,Inter-Riverine,3769,1,-,TAG,R/L,Y,-,-,740-400-61-297-353-125-176,Y,medium,crossbar-over-loop sign is 353; figure joined to D-diagonal is 125
+61,Gonur Depe,Central Asia,4155,1,-,SEAL:S,R/L,Y,Elep,None,740-390-590-125-220-235-2-285,Y,high,figure joined to D-diagonal is single sign 125
+50,Dholavira,Gujarat/Kutch,4223,1,-,SEAL:S,R/L,Y,Elep,-,31-151,N,high,
+50,Dholavira,Gujarat/Kutch,4224,1,-,SEAL:S,R/L,Y,Bull1,SAN,740-235-220,N,high,
+50,Dholavira,Gujarat/Kutch,4225,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,156-19,N,high,
+50,Dholavira,Gujarat/Kutch,4226,1,-,SEAL:S,R/L,Y,Bull1,SAN,400-740-920,Y,high,third sign arc with loop is 920 not 901
+50,Dholavira,Gujarat/Kutch,4227,1,-,SEAL:S,R/L,Y,Bull1,SAN,740-630-98-368-824,Y,high,figure with K arm is 98 not 128
+50,Dholavira,Gujarat/Kutch,4228,1,-,SEAL:S,R/L,N,Bull1,HAN,740-000-000-000-590,N,high,
+50,Dholavira,Gujarat/Kutch,4229,1,-,SEAL:S,R/L,Y,Bull1:V,SAN,740-390-590-220-463-240-1-820-60,Y,medium,separate short stroke after 240
+50,Dholavira,Gujarat/Kutch,4231,1,-,SEAL:S,R/L,N,Bull1:S,HBN,000-798-701,N,high,
+50,Dholavira,Gujarat/Kutch,4232,1,-,SEAL:S,R/L,Y,Bull1:J,SAN,520-235,N,high,
+50,Dholavira,Gujarat/Kutch,4233,1,-,SEAL:S,R/L,N,Bull1,-,423-3-31-5-130-90-000,Y,medium,comb in hand is open 130 not crossbar 133
+50,Dholavira,Gujarat/Kutch,4234,1,-,SEAL:S,R/L,N,Bull1,-,000-000-2-820,N,high,
+50,Dholavira,Gujarat/Kutch,4235,1,-,SEAL,R/L,?,-,-,820-66-415,N,high,
+50,Dholavira,Gujarat/Kutch,4236,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,740-760-175-220-255,Y,high,"jar with Y-tipped (psi) sides is 760, not 775/781"
+50,Dholavira,Gujarat/Kutch,4237,1,-,SEAL:S,R/L,Y,Bull1:I,RB,151-32-388-2-390-705,N,high,
+51,Dholavira,Gujarat/Kutch,4238,1,-,SEAL:S,R/L,N,Bull1,-,000-000-32,N,high,
+51,Dholavira,Gujarat/Kutch,4239,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,91-741-374-130,Y,medium,comb in hand is 130 (neither reader)
+51,Dholavira,Gujarat/Kutch,4240,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,151-142,N,high,
+51,Dholavira,Gujarat/Kutch,4241,1,-,SEAL,R/L,N,-,-,000-740-798-000,N,high,
+51,Dholavira,Gujarat/Kutch,4242,1,-,TAB:I,R/L,Y,None,None,4-408,N,high,
+51,Dholavira,Gujarat/Kutch,4243,1,-,TAB:I,R/L,?,None,None,520-175,N,high,
+51,Dholavira,Gujarat/Kutch,4244,1,-,MISC,R/L,Y,-,-,33-705-233-235-2-457,N,high,
+51,Dholavira,Gujarat/Kutch,4244,1,-,MISC,R/L,Y,-,-,233-776,N,high,
+51,Dholavira,Gujarat/Kutch,4245,1,-,SEAL:S,R/L,?,-,-,740-798,N,high,
+51,Dholavira,Gujarat/Kutch,4246,1,-,SEAL:S,NR,Y,Zebu,None,592,N,high,
+51,Dholavira,Gujarat/Kutch,4247,1,-,SEAL:C,R/L,N,Gaur,None,806-91-1-368-255-000,Y,medium,oval twig tines point right: 806
+51,Dholavira,Gujarat/Kutch,4248,1,-,SEAL:S,R/L,N,-,-,740-000-000,N,high,
+51,Dholavira,Gujarat/Kutch,4249,1,-,SEAL:S,R/L,N,Gaur,-,705-000-000,N,high,
+51,Dholavira,Gujarat/Kutch,4250,1,-,SEAL:S,R/L,Y,-,-,520-90-803-564-741-798-892,Y,medium,upright symmetric fork in oval is 803 (805 has slanted fan)
+52,Dholavira,Gujarat/Kutch,4251,1,-,SEAL:S,R/L,N,-,-,255-14-000,N,high,
+52,Dholavira,Gujarat/Kutch,4252,1,-,SEAL:S,R/L,N,Bull1:V,-,740-760-175-2-000,Y,high,"jar with Y-tipped (psi) sides is 760, not 775/781"
+52,Dholavira,Gujarat/Kutch,4253,1,-,SEAL:S,R/L,N,Bull1,-,000-572-90,N,high,
+52,Dholavira,Gujarat/Kutch,4254,1,-,SEAL:R,L/R,Y,None,None,561-92-625-900,N,high,
+52,Dholavira,Gujarat/Kutch,4255,1,-,SEAL,R/L,N,None,None,000-740-000,N,high,
+52,Dholavira,Gujarat/Kutch,4256,1,-,TAB:I,R/L,N,None,None,236-231-000,N,high,
+52,Dholavira,Gujarat/Kutch,4257,1,-,SEAL:R,L/R,N,None,None,000-91,N,high,
+52,Dholavira,Gujarat/Kutch,4258,1,-,TAB:I,R/L,Y,None,None,892-33,N,high,
+52,Dholavira,Gujarat/Kutch,4259,1,-,SEAL,R/L,N,-,-,000-625-000,N,high,
+52,Dholavira,Gujarat/Kutch,4260,1,-,SEAL:R,R/L,Y,None,None,390-16-2-861,N,high,
+52,Dholavira,Gujarat/Kutch,4261,1,-,TAB:I,R/L,N,None,None,000-625,N,high,
+52,Dholavira,Gujarat/Kutch,4262,1,-,TAB:I,R/L,?,None,None,400-33,Y,high,three full-height strokes by pixel columns
+52,Dholavira,Gujarat/Kutch,4263,1,-,SEAL:R,R/L,N,None,None,520-95-000,N,high,
+52,Dholavira,Gujarat/Kutch,4264,1,-,SEAL:R,R/L,N,None,None,000-590-820-33,N,high,
+53,Dholavira,Gujarat/Kutch,4265,1,-,SEAL:R,R/L,N,None,None,000-740-798-235,N,medium,no mid tick; stray tick left of handle
+53,Dholavira,Gujarat/Kutch,4266,1,-,TAB:I,-,?,None,None,443,N,high,
+53,Dholavira,Gujarat/Kutch,4268,1,-,SEAL:R,R/L,N,None,None,000-32,N,high,
+53,Dholavira,Gujarat/Kutch,4269,1,-,SEAL:R,R/L,Y,None,None,423-3,N,high,
+53,Dholavira,Gujarat/Kutch,4270,1,-,SEAL:R,R/L,?,None,None,806-2-808,Y,medium,oval twig tines point right: 806
+53,Dholavira,Gujarat/Kutch,4271,1,-,SEAL:R,R/L,N,None,None,365-820-000,N,high,
+53,Dholavira,Gujarat/Kutch,4272,1,-,SEAL:R,R/L,Y,None,None,390-16-2-861,N,high,
+53,Dholavira,Gujarat/Kutch,4274,1,-,SEAL:R,R/L,Y,None,None,832-740-176,N,medium,no mid tick; stray tick left of handle
+53,Dholavira,Gujarat/Kutch,4275,1,-,SEAL:R,-,?,None,None,90,N,high,
+53,Dholavira,Gujarat/Kutch,4276,1,-,SEAL:R,R/L,?,None,None,705-90-705,N,high,
+53,Dholavira,Gujarat/Kutch,4277,1,-,SEAL:R,R/L,Y,None,None,740-67-900-2-3,N,high,
+53,Dholavira,Gujarat/Kutch,4278,1,-,TAB:I,R/L,?,None,None,390-3,N,high,
+53,Dholavira,Gujarat/Kutch,4279,1,-,TAB:I,NR,Y,None,None,33,N,high,
+53,Dholavira,Gujarat/Kutch,4280,1,-,SEAL:R,R/L,N,None,None,000-125-742,Y,high,figure joined to D-with-diagonal is single sign 125
+54,Dholavira,Gujarat/Kutch,4281,1,-,TAB:I,R/L,N,None,None,32-820-000,N,high,
+54,Dholavira,Gujarat/Kutch,4282,1,-,TAB:I,R/L,N,None,None,31-000-590,N,high,
+54,Dholavira,Gujarat/Kutch,4283,1,-,TAB:I,R/L,?,None,None,233-630,N,high,
+54,Dholavira,Gujarat/Kutch,4284,1,-,SEAL:R,R/L,Y,None,None,590-407-790-746,N,high,
+54,Dholavira,Gujarat/Kutch,4286,1,-,TAB:I,R/L,Y,None,None,153-220-32,N,high,
+54,Dholavira,Gujarat/Kutch,4287,1,-,SEAL:S,R/L,Y,-,-,740-798-706-61-60-550,Y,high,jar with inner line ending in loop is 706 (not 759); 61 kept
+54,Dholavira,Gujarat/Kutch,4288,1,-,TAG,R/L,N,-,-,000-892-000,N,high,
+54,Dholavira,Gujarat/Kutch,4289,1,-,TAG,R/L,N,-,-,000-000-000-220-240,Y,medium,second figure has raised arms like 240
+54,Dholavira,Gujarat/Kutch,4291,1,-,TAG,R/L,?,-,-,148-794-220,N,medium,kept A; 148 from low-res list only
+54,Dholavira,Gujarat/Kutch,4292,1,-,TAG,-,?,-,-,604,N,high,
+54,Dholavira,Gujarat/Kutch,4293,1,-,TAG,NR,Y,Bull1,-,32,N,high,
+54,Dholavira,Gujarat/Kutch,4294,1,-,TAG,-,?,-,-,806,Y,medium,oval twig tines point right: 806
+54,Dholavira,Gujarat/Kutch,4296,1,-,TAG,R/L,N,-,-,365-000,N,high,
+54,Dholavira,Gujarat/Kutch,4297,1,-,TAG,R/L,N,-,-,740-000,N,high,
+55,Dholavira,Gujarat/Kutch,4298,1,-,TAG,R/L,N,-,-,220-000-2-000,N,high,
+55,Dholavira,Gujarat/Kutch,4299,1,-,TAG,R/L,N,Bull1,SAN,368-900-000-741-000,N,high,
+55,Dholavira,Gujarat/Kutch,4300,1,-,TAG,-,?,-,-,923,N,high,
+55,Dholavira,Gujarat/Kutch,4301,1,-,TAG,R/L,Y,-,-,136-33,N,high,
+55,Dholavira,Gujarat/Kutch,4302,1,-,TAB:B,R/L,Y,Scene,None,740-519-2-900-630,Y,medium,two arrows with detached shafts form sign 519 (not 515-515)
+55,Dholavira,Gujarat/Kutch,4303,1,-,TAG,R/L,?,Bull1,-,706-2-850,Y,high,jar with inner line ending in loop is 706
+55,Dholavira,Gujarat/Kutch,4304,1,-,TAG,R/L,N,None,None,000-840-552,N,high,
+55,Dholavira,Gujarat/Kutch,4305,1,-,TAG,-,?,-,-,368,N,high,
+55,Dholavira,Gujarat/Kutch,4306,1,-,TAG,-,?,-,-,365,N,high,
+55,Dholavira,Gujarat/Kutch,4307,1,-,TAG,R/L,N,-,-,000-000-700-617-740,N,high,
+55,Dholavira,Gujarat/Kutch,4308,1,-,TAG,-,?,Bull1,-,820,N,high,
+55,Dholavira,Gujarat/Kutch,4309,1,-,TAG,-,?,-,-,817,N,high,
+55,Dholavira,Gujarat/Kutch,4310,1,-,TAG,R/L,?,-,-,2-817,N,high,
+55,Dholavira,Gujarat/Kutch,4311,1,-,TAG,-,?,Bull1,-,820,N,high,
+56,Dholavira,Gujarat/Kutch,4312,1,-,TAG,R/L,N,Bull1,-,000-705-906,Y,high,back-to-back arcs )( are single sign 906
+56,Dholavira,Gujarat/Kutch,4313,1,-,TAG,R/L,?,-,-,32-700,N,high,
+56,Dholavira,Gujarat/Kutch,4314,1,-,TAG,R/L,N,Bull1,RAN,520-000-2-820,N,high,
+56,Dholavira,Gujarat/Kutch,4314,1,-,TAG,R/L,N,Bull1,RAN,520-000-2-000,N,high,
+56,Dholavira,Gujarat/Kutch,4316,1,-,SEAL:S,NR,Y,Comp,Sun,411,N,high,
+56,Dholavira,Gujarat/Kutch,4325,1,-,SEAL:S,R/L,N,Bull1,SAN,520-000-000-000,N,high,
+56,Dholavira,Gujarat/Kutch,4330,1,-,TAG,R/L,N,-,-,000-705-906-550,Y,high,back-to-back arcs )( are single sign 906
+56,Dholavira,Gujarat/Kutch,4331,1,-,TAG,R/L,N,-,-,90-740-55-000,N,high,
+56,Dholavira,Gujarat/Kutch,4331,1,-,TAG,R/L,N,-,-,90-740-000,N,high,
+56,Dholavira,Gujarat/Kutch,4332,1,-,TAG,R/L,N,-,-,90-740-000,N,high,
+56,Dholavira,Gujarat/Kutch,4332,1,-,TAG,R/L,N,-,-,000-740-55-000,N,high,
+56,Dholavira,Gujarat/Kutch,4333,1,-,TAG,R/L,N,-,-,740-585-000,N,high,
+56,Dholavira,Gujarat/Kutch,4335,1,-,TAG:PC,-,N,-,-,000,N,high,
+56,Dholavira,Gujarat/Kutch,4335,1,-,TAG:PC,R/L,N,-,-,740-32-840-220-000,N,high,
+57,Dholavira,Gujarat/Kutch,4335,1,-,TAG:PC,R/L,N,-,-,740-760-000,Y,high,"jar with Y-tipped (psi) sides is 760, not 775/781"
+57,Dholavira,Gujarat/Kutch,4336,1,-,TAG:PC,R/L,?,-,-,354-794-892,N,high,
+57,Dholavira,Gujarat/Kutch,4337,1,-,TAG:PC,-,?,-,-,740,N,high,
+57,Dholavira,Gujarat/Kutch,4338,1,-,TAG,R/L,N,-,-,000-240,Y,high,figure with raised arms is 240 (no dots above)
+57,Dholavira,Gujarat/Kutch,4339,1,-,TAG,R/L,?,-,-,94-33,N,high,
+57,Dholavira,Gujarat/Kutch,4341,1,-,TAG,R/L,?,-,-,700-90,N,high,
+57,Dholavira,Gujarat/Kutch,4342,1,-,TAG,R/L,N,-,-,000-000-700-000,N,high,
+57,Dholavira,Gujarat/Kutch,4344,1,-,TAG,R/L,N,-,-,240-2-31-000,Y,high,figure with raised arms is 240
+57,Dholavira,Gujarat/Kutch,4345,1,-,TAG,R/L,N,Bull1,-,000-705-2-861,N,high,
+57,Dholavira,Gujarat/Kutch,4346,1,-,TAG,R/L,N,Bull1,-,000-32-840-2-000,N,high,
+57,Dholavira,Gujarat/Kutch,4347,1,-,TAG,R/L,N,-,-,000-803-740-000,Y,medium,upright symmetric fork in oval is 803 (805 has slanted fan)
+57,Dholavira,Gujarat/Kutch,4348,1,-,TAG,R/L,N,-,-,740-142-000-2-861-390,N,high,
+57,Dholavira,Gujarat/Kutch,4349,1,-,TAG,R/L,N,-,-,000-100-1-832,Y,high,figure with forked head strokes is 100 not 98
+57,Dholavira,Gujarat/Kutch,4350,1,-,TAG,NR,Y,Bull1,?,32,N,high,
+58,Dholavira,Gujarat/Kutch,4351,1,-,TAG,NR,Y,Bull1,?,32,N,high,
+58,Dholavira,Gujarat/Kutch,4352,1,-,TAG,NR,Y,Bull1,?,32,N,high,
+58,Dholavira,Gujarat/Kutch,4353,1,-,TAG,NR,Y,Bull1,-,32,N,high,
+58,Dholavira,Gujarat/Kutch,4354,1,-,TAG,R/L,N,Bull1,-,000-741-000-000,N,high,
+58,Dholavira,Gujarat/Kutch,4355,1,-,TAG,R/L,N,-,-,803-000,Y,medium,upright symmetric fork in oval is 803 (805 has slanted fan)
+58,Dholavira,Gujarat/Kutch,4356,1,-,TAG,R/L,N,-,-,630-000,N,high,
+58,Dholavira,Gujarat/Kutch,4357,1,-,TAG,R/L,N,-,-,000-32-000,N,high,
+58,Dholavira,Gujarat/Kutch,4358,1,-,TAG,R/L,N,-,-,000-575,N,high,
+58,Dholavira,Gujarat/Kutch,4359,1,-,TAG,R/L,N,-,-,426-000,Y,medium,Y-tipped uprights on base with plain empty cells: 426
+58,Dholavira,Gujarat/Kutch,4360,1,-,TAG,R/L,N,?,-,000-317-000,N,high,
+61,Gola Dhoro (Bagasra),Gujarat/Kutch,5215,1,-,SEAL:S,R/L,Y,Bull1:L,SAN,155-5,Y,medium,tall ovals hang directly from box corners with V mark: 155; five short strokes
+61,Gola Dhoro (Bagasra),Gujarat/Kutch,5216,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,90-740-100-415-240-820-33,Y,high,forked-head figure is 100; raised-arm figure is 240; jar has no mid tick
+61,Gola Dhoro (Bagasra),Gujarat/Kutch,5218,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,520-70-495-240-60-297-368-632-32,Y,medium,shaft rises above arms: 70; raised-arm figure 240; chevron with extra leg 297; box with three ticks 632
+61,Gola Dhoro (Bagasra),Gujarat/Kutch,5219,1,-,SEAL:S,R/L,Y,Bull1:I,SAN,292-352-125-741-900-322,Y,medium,comb over oval is 352; figure joined to D-diagonal is 125
+60,Girsu,Mesopotamia,5222,1,-,SEAL:C,R/L,N,Gaur,Trough,740-000-744-13-255,N,high,
+61,Guddal A,Inter-Riverine,5418,1,-,POT:T:g,-,?,-,-,220,N,high,
+58,Dholavira,Gujarat/Kutch,5543,1,-,POT:T:p,NR,Y,-,-,455,N,high,
+62,Gumla,Upper Indus,5546,1,G-10,POT:T:p,NR,Y,-,-,242,Y,medium,raised arms plus crossbar inside body: 242
