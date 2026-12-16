@@ -14,3 +14,5 @@ KEY: adjudicator found the book prints the SAME drawings as the Wells chart: cor
 - 435 vs 436 zigzag: adjudication 388-402 found 435 each time; re-check agreed rows.
 - 910 corner-tick rule (adj 373-387): an extra short stroke beside 910's corner tick = numeral 1. Re-check Kalibangan K-419 (id 5334, p271), agreed as 740-910-2-000, probably 740-910-1-000.
 - 617 sweep candidates (adj 418-432): 3778-3781, 3782 line 2, 3818, 3735 (p423 grids look 3x5).
+- 423 vs 424: ID 3000 (adj 358-372) read 423-3-1-900-740-690-435-255; ID 3741 (adj 418-432) read 424 for the same text. Compare both glyphs side by side.
+- 3074: 297 chosen for a glyph with 2 top lines and 4 legs; recheck.

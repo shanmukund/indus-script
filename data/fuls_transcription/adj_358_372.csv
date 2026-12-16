@@ -1,0 +1,73 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+358,2957,1,400-740-407-590-235-805,400-740-405-590-235-806,400-740-405-590-235-806,high,sign 3 is 405 (upright tines on right arm); leaf inner is 806
+358,2959,2,151-31-000,151-31-000-000-000,151-31-000-000-000,medium,hatched block 54px = 3 sign widths (single = 18px)
+359,2967,2,000-455-66-943-90-000,000-455-66-942-90-000,000-455-66-942-90-000,medium,bird body striped = 942
+359,2968,2,000-455-66-943-90-000,000-455-66-942-90-000,000-455-66-942-90-000,medium,bird body striped = 942
+360,2975,1,32-840-221-150-741-70-255,32-840-141-150-741-70-255,32-840-221-150-741-70-255,high,parenthesised figure without loop head = 221
+360,2980,1,740-176-233-805,740-176-233-806,740-176-233-806,high,806: inner comb tines point right (E-shape)
+360,2981,1,740-384-233-805,740-384-233-806,740-384-233-806,high,806: inner comb tines point right (E-shape)
+360,2983,1,408-845-220-415,407-845-220-415,407-845-220-415,high,"407: comb on right arm, tines point up-left"
+361,2984,1,408-845-220-415,407-845-220-415,407-845-220-415,high,"407: comb on right arm, tines point up-left"
+361,2985,1,405-240-740-176-2-326,407-240-740-176-2-326,405-240-740-176-2-326,high,sign 1 has upright w-tines = 405; sign 2 is 240
+361,2986,1,405-240-740-176-2-326,407-240-740-176-2-326,405-240-740-176-2-326,high,same glyphs as 2985: 405
+361,2989,1,408-585-233,407-585-233,407-585-233,high,"407: comb on right arm, tines point up-left"
+361,2990,1,408-585-233,407-585-233,407-585-233,high,"407: comb on right arm, tines point up-left"
+361,2991,1,408-585-233,407-585-233,407-585-233,high,"407: comb on right arm, tines point up-left"
+362,2994,1,617-142-595-95-760-744,617-142-1-595-95-760-744,617-142-1-595-95-760-744,high,short stroke 1 visible between 142 and 595; 744 two inner strokes
+362,2995,1,617-142-595-95-760-744,617-142-1-595-95-760-744,617-142-1-595-95-760-744,high,short stroke 1 visible between 142 and 595
+362,2998,1,408-71-32,407-71-32,407-71-32,high,"407: comb on right arm, tines point up-left"
+362,2999,1,408-71-32,407-71-32,407-71-32,high,"407: comb on right arm, tines point up-left"
+362,3000,1,422-2-901-740-690-435-255,422-3-1-900-740-690-435-255,423-3-1-900-740-690-435-255,medium,twigs point up-left and hatch diagonals as 423; three mid strokes then short 1; arc without tick = 900
+362,3001,1,740-923-33-706,1-740-923-32-706,1-740-923-33-706,high,separate short stroke left of 740 hook; pixel profile shows 3 strokes before jar
+362,3002,1,740-923-33-706,1-740-923-32-706,1-740-923-33-706,high,same as 3001; profile 3 strokes
+363,3003,1,740-923-33-706,1-740-923-32-706,1-740-923-33-706,high,same as 3001; profile 3 strokes
+363,3004,1,740-923-33-706,1-740-923-32-706,1-740-923-33-706,high,same as 3001; profile 3 strokes
+363,3006,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+363,3007,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+363,3008,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+363,3009,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+363,3010,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+363,3011,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+363,3013,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+363,3014,1,408-321-408-845-33-705-235,407-321-407-845-32-705-235,407-321-407-845-33-705-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+364,3019,1,408-32-520-95-585-17-231,407-32-520-95-585-17-231,407-32-520-95-585-17-231,high,"407: comb on right arm, tines point up-left"
+364,3020,1,408-32-520-95-585-17-231,407-32-520-95-585-17-231,407-32-520-95-585-17-231,high,"407: comb on right arm, tines point up-left"
+364,3021,1,408-32-520-95-585-17-231,407-32-520-95-585-17-231,407-32-520-95-585-17-231,high,"407: comb on right arm, tines point up-left"
+365,3038,1,408-61-845-240-798,407-61-845-240-798,407-61-845-240-798,high,"407: comb on right arm, tines point up-left; sign 4 is 240"
+365,3039,1,408-61-845-240-798,407-61-845-240-798,407-61-845-240-798,high,"407: comb on right arm, tines point up-left"
+365,3040,1,408-61-845-240-798,407-61-845-240-798,407-61-845-240-798,high,"407: comb on right arm, tines point up-left"
+365,3043,1,617-142-368-861,617-142-1-368-861,617-142-1-368-861,high,short stroke 1 after 142; grids 3x5 = 617
+366,3044,1,617-142-368-861,617-142-1-368-861,617-142-1-368-861,high,short stroke 1 after 142
+366,3047,1,408-4-2-365-460-495,407-4-2-365-460-495,407-4-2-365-460-495,high,"407: comb on right arm, tines point up-left; 495 four bands"
+366,3052,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+366,3053,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+366,3054,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+366,3055,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+366,3056,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+367,3057,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+367,3058,2,408-321-408-845-33-706-235,407-321-407-845-32-706-235,407-321-407-845-33-706-235,high,"407: comb on right arm, tines point up-left (both); profile 3 strokes = 33"
+367,3059,1,740-384-233-805,740-384-233-806,740-384-233-806,high,806: inner comb tines point right (E-shape)
+367,3060,1,805,806,806,high,806: inner comb tines point right (E-shape)
+367,3061,2,408-32-520-95-585-17-231,408-32-520-95-585-17-220,408-32-520-95-585-17-220,medium,"L/R line, first glyph printed as 408; last oval empty = 220"
+367,3063,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+367,3064,1,740-900-850-408-845-805,740-900-850-407-845-806,740-900-850-407-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+368,3065,1,740-900-850-408-61-845-805,740-900-850-407-61-845-806,740-900-850-407-61-845-806,high,"407: comb on right arm, tines point up-left; 806: inner comb tines point right (E-shape)"
+368,3070,1,740-35,740-34,740-35,high,five full strokes after jar = 35
+368,3074,1,740-760-175-176-220-415-798-2-297-550-820,740-760-175-176-220-415-798-2-303-530-820,740-760-175-176-220-415-798-2-297-530-820,medium,chevron has 4 legs (303 has 5) = 297; last-but-one has no hook ends = 530
+368,3075,1,190-125-575,193-125-575,190-125-575,high,straight diagonals on right = 190
+369,3076,1,740-176-741-435-255-000,740-176-741-435-255-000-000,740-176-741-435-255-000-000,medium,hatched block 36px = 2 sign widths
+369,3079,1,740-561-233-2-291-690-564,740-561-233-2-295-690-564,740-561-233-2-291-690-564,medium,two short legs free of right leg = 291
+369,3081,1,520-33-706-240-220-32-368-263,520-32-706-240-220-32-368-263,520-33-706-240-220-32-368-263,high,profile: 3 strokes before jar = 33
+369,3086,1,740-636,740-638,740-638,high,three bars inside box = 638
+369,3087,1,740-482-55-240-235-745-740-590,740-483-55-240-235-745-740-590,740-482-55-240-235-745-740-590,high,symmetric apex = 482
+370,3088,1,226-415-1-190-751,226-415-2-193-751,226-415-2-190-751,high,two short strokes after 415; straight diagonals = 190
+371,3103,1,151-62-820-500-706,151-61-820-500-706,151-62-820-500-706,high,"long stroke top-left to bottom-right, short lower-left = 62"
+371,3104,2,871-740-639,871-740-637,871-740-643,medium,box with left semicircle plus two middle marks = 643 (checked in older sign list)
+371,3109,1,154-31-1-520-33-705,151-31-1-520-32-705,154-31-1-520-33-705,high,"top has 154 prongs, no diagonal; profile 3 strokes = 33"
+371,3113,1,520-33-706-220-415,520-32-706-220-415,520-33-706-220-415,high,profile 3 strokes before jar = 33
+372,3114,1,740-388-807-33-706-233-235-168-32,740-388-807-32-706-233-235-168-32,740-388-807-33-706-233-235-168-32,high,profile 3 strokes before jar = 33
+372,3115,1,740-923-70-35-706-231-242-2-861-900,740-923-70-34-706-231-240-2-861-901,740-923-70-35-706-231-242-2-861-901,high,five strokes = 35; figure has crossbar = 242; arc has tick = 901
+372,3116,1,740-752-6-503-236-805-2-31-502,740-752-6-503-236-806-2-31-502,740-752-6-503-236-806-2-31-502,high,806: inner comb tines point right (E-shape)
+372,3119,1,740-798-220-2-297-460-32,740-798-231-2-303-460-32,740-798-231-2-297-460-32,high,"oval has inner stroke = 231; chevron 3 top lines, 4 legs = 297"
+372,3122,1,520-235-805,520-235-806,520-235-806,high,806: inner comb tines point right (E-shape)
+372,3126,1,740-100-415-2-132-35-171,740-100-415-2-130-35-171,740-100-415-2-130-35-171,medium,"head above shoulders, comb tines up = 130"
