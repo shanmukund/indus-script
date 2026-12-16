@@ -1,0 +1,142 @@
+page,id,line,line_src,old_signs,new_signs,changed,confidence,reason
+28,3,1,1,407-17,407-17,N,high,Y-fork with tines turned up-left inside right arm (407); 4 over 3 strokes = 17
+28,7,1,1,368-390-146-33,368-390-125-33,Y,high,pos3 figure's arm joins straight-backed D with diagonal: 125 not 146
+28,9,1,1,740-17-495-235-741-66,740-17-495-235-741-66,N,high,all signs confirmed on sharp image
+29,10,1,1,156-460-510,156-460-510,N,high,diagonal braces inside frame (156); confirmed
+29,11,1,1,72-170-740-840-13,72-170-740-840-13,N,high,confirmed; 2 over 1 = 13
+29,12,1,1,000-388-000,000-388-000,N,high,confirmed; each hatched block one sign wide
+29,12,2,2,740-142-000,740-142-000,N,high,confirmed
+29,13,1,1,740-440-503-2-861-000,740-440-503-2-861-000,N,high,confirmed
+30,5415,1,1,480,480,N,high,confirmed
+30,19,1,1,226-3-2-293-350-146-413,226-3-2-297-350-125-413,Y,medium,"pos6 figure arm joins straight-backed D: 125 not 146; pos4 bent sign is the narrow nested-chevron glyph, identical in the font to the 297 on ids 3769 and 5218 and unlike the wide 293 on ids 22 and 93: 297 not 293"
+30,20,1,1,390-717-61-2-368-634,390-717-61-2-368-634,N,high,confirmed; 634 has 4 ticks top and bottom
+31,21,1,1,000-388-220-000-000,000-388-220-000-000,N,high,confirmed; right hatched area two blocks wide
+31,22,1,1,527-554-293-368-634,527-554-293-368-634,N,medium,pos3 bent sign has 4 legs (298 has 3); same glyph as id 93; kept 293
+31,23,1,1,752-798,750-798,Y,medium,"pos1 left flag tick and two slanted prongs on right rim, no hatched corners: 750 not 752"
+31,27,1,1,90-740-220-2-368-550-820-820,90-740-220-2-368-550-820-820,N,high,confirmed
+32,40,1,1,426-3-60-692,426-3-60-692,N,high,confirmed; forked tops on celled base
+32,42,1,1,906-90-000-158-900-380-383-900,906-90-000-158-900-380-484-900,Y,medium,pos7 striped chevron has square-cut ends and crossing at apex: 484 not 383
+33,216,1,1,000-000-2-257-550,000-000-2-257-550,N,high,confirmed
+34,55,1,1,000-000-491,000-000-492,Y,high,"pos3 cone with curved left side, straight slanted right, one band: 492 not 491"
+35,57,1,1,740-407,740-407,N,high,confirmed
+35,62,1,1,000-100-240-220-32-2-861,000-100-240-220-32-2-861,N,high,confirmed; 2 full strokes then 2 short
+35,63,1,1,000-220-838-33-705-240,000-220-838-33-705-240,N,high,confirmed; plain-shaft jar 705
+36,70,1,1,151-740-240-235,151-740-240-235,N,high,"confirmed (row's second line, three full strokes, not in this list)"
+36,76,1,1,146-2-861,125-2-861,Y,high,pos1 figure's arm joins straight-backed D with diagonal: 125 not 146
+36,77,1,1,151-740-100-240,151-740-100-240,N,high,confirmed
+37,78,1,1,000-861-2-906-3,000-861-2-906-3,N,high,"confirmed; three mid-height strokes, not full height (row's second line of three hatched blocks not in this list)"
+37,79,1,1,1-368-767,1-368-767,N,high,confirmed
+37,82,1,1,740-32-840-2-293-530-000,740-32-840-2-296-530-000,Y,medium,pos5 bent sign's extra short leg sits beside the middle line on the inner side: 296 not 293
+38,88,2,2,151-690,151-690,N,high,confirmed
+38,89,1,1,31-840-140-740-101-2-365-251-34,31-840-140-740-101-2-365-287-34,Y,medium,pos8 Y fork on top of oval with leg to the right: 287 not 251; pos5 kept 101 though the left bracket bends toward the figure (alt 900-100-900); 4 full strokes = 34
+38,91,1,1,740-16-2-920-317,740-16-2-920-317,N,high,confirmed; 3 over 3 then 2 short
+38,93,1,1,740-140-717-2-293-741,740-140-717-2-293-741,N,medium,"pos5 bent sign has 4 legs, so not 298; same glyph as id 22; kept 293"
+38,94,1,1,90-740-221-2-31-500,90-740-221-2-31-500,N,high,confirmed (row's second line not in this list)
+38,95,1,1,520-33-705-240-798-2-000,520-33-705-240-798-2-000,N,high,confirmed
+38,96,1,1,740-803-233-741-250-579,740-803-233-741-250-579,N,high,confirmed; symmetric fork in oval 803; striped box over celled frame 579
+38,97,1,1,151-233-803-33-705-240,151-233-803-33-705-240,N,high,confirmed
+39,99,1,1,232-241-60-920,232-241-60-920,N,high,confirmed
+39,99,2,2,590-615-140,590-615-140,N,high,confirmed; single 3x4 grid (615)
+39,101,1,1,000-220-32-60-766,000-220-32-60-766,N,high,confirmed
+39,104,1,1,429-3-741-60-920,429-3-741-60-920,N,high,confirmed; forked uprights on small-celled base 429; three mid-height strokes
+39,105,1,1,740-100,740-100,N,high,confirmed
+39,107,1,1,151-790-31-790-495,151-790-31-790-495,N,high,confirmed; cone with three stripes 495
+39,108,1,1,156-230,156-230,N,high,confirmed; diagonal brace in frame
+39,110,1,1,129-817-310-350-128-857-3-388,129-817-310-350-128-857-3-388,N,high,confirmed
+40,111,1,1,226-32-3-480-850,226-32-3-480-850,N,high,"confirmed; pixel count gives three short top strokes after the two full strokes (numeral 3, not 721)"
+40,111,2,2,390-128-702-2,390-128-702-2,N,high,confirmed
+40,112,1,1,000-000-840-634-32,000-000-840-634-32,N,high,confirmed; 634 has 4 ticks top and bottom
+40,112,2,2,33-740-384-32,33-740-384-32,N,high,confirmed; three full strokes by pixel columns
+40,113,1,1,822-140-15,822-140-15,N,high,confirmed; 3 over 2 = 15
+40,114,1,1,375-400-390-632,375-400-390-632,N,high,confirmed; E with 5 bars (400); 632 has 3 ticks top and bottom
+40,116,1,1,33-390-844-000-000-32-803-220,33-390-844-000-000-32-803-220,N,high,confirmed; three full strokes by pixel columns
+40,119,1,1,220-63-706-000,220-63-706-000,N,high,confirmed; shaft ends in small oval (706)
+40,121,1,1,740-000-835-240-235-31-900-66,740-000-835-240-235-31-900-66,N,high,confirmed
+41,121,2,1,390-95-909-5-825-776-220-16,390-95-909-5-825-776-220-16,N,high,confirmed; five mid-height strokes; 3 over 3 = 16
+41,5271,1,1,740-177,740-177,N,high,confirmed
+42,123,1,1,740-920-320-233-240-3-817,740-920-320-233-240-3-817,N,high,confirmed; three short top strokes by pixel columns
+42,124,1,1,590-408-790-440,590-407-790-440,Y,high,pos2 tines sit on the right arm and point up-left: 407 not 408
+42,126,2,2,740-781-000-742-13,740-760-000-742-13,Y,high,"pos2 rims end in plain three-prong forks like the 760 drawing, no stacked barbs: 760 not 781"
+42,127,1,1,151-892-32,151-892-32,N,high,confirmed; D with diagonal stands alone (892)
+42,128,1,1,156-19,156-19,N,high,confirmed; diagonal braces; 5 over 4 = 19
+43,130,1,1,740-879-220-416-803-2-861,740-879-220-416-803-2-861,N,high,confirmed (row's second line not in this list)
+43,134,1,1,154-388-717-705,154-388-717-705,N,high,"confirmed; straight side drops, no braces (154)"
+43,135,1,1,590-408-790-32,590-407-790-32,Y,high,pos2 tines on the right arm pointing up-left: 407 not 408 (same glyph as id 124)
+43,138,1,1,520-32-706-233,520-32-706-233,N,high,confirmed; shaft ends in small oval (706)
+43,139,1,1,740-100-408-590,740-100-407-590,Y,high,pos3 tines on the right arm pointing up-left: 407 not 408
+44,144,1,1,798-820-820-1-480-850-820-388-611-820,798-820-820-1-480-850-820-388-611-820,N,high,confirmed
+44,145,1,1,151-382-31-2-861,151-382-31-2-861,N,high,confirmed
+44,1316,1,1,520-920-320-235-175-000-820,520-920-320-235-175-000-820,N,high,confirmed; arc with small loop (920)
+44,2180,1,1,740-840-416-240-741-500-91,740-840-416-240-741-500-91,N,high,confirmed
+44,2942,1,1,621-740-514,621-740-514,N,medium,"confirmed pos1 and pos2; pos3 box on shaft with short marks inside, matches 514 only in the low-res list"
+45,4149,1,1,520-36,520-36,N,high,confirmed; six full strokes by pixel columns
+45,4150,1,1,740-781-000-000,740-760-000-000,Y,high,pos2 rims end in plain three-prong forks like the 760 drawing: 760 not 781; hatched area two blocks wide
+45,4151,1,1,455-861-000-000-33,455-861-000-000-33,N,high,confirmed
+45,4161,1,1,64-4-3-740-176,64-4-3-740-176,N,high,confirmed; four mid strokes then three short top strokes by pixel columns
+45,4162,1,1,740-781-1-233,740-760-1-233,Y,high,pos2 rims end in plain three-prong forks like the 760 drawing: 760 not 781
+45,4163,1,1,400-146-000,400-125-000,Y,high,pos2 figure's arm joins straight-backed D with diagonal: 125 not 146
+45,4164,1,1,423-3-1-423-2-31-104,423-3-1-423-2-31-104,N,high,confirmed; twigs up-left over base cells with diagonals (423)
+46,4166,1,1,776-440-3-423,776-440-3-421,Y,medium,pos4 twigs run down-right from the four uprights and the base cells are plain (no diagonals): 421 not 423; three strokes confirmed by pixel columns
+46,4167,1,1,520-33-706,520-33-706,N,high,confirmed
+46,4168,1,1,840-527-2-000,840-527-2-000,N,high,confirmed; striped box with post rising on the left and dropping on the right (527)
+46,4175,1,1,156-142-741-60-920,156-142-741-60-920,N,high,confirmed; diagonal braces (156)
+46,4176,1,1,148-632-31-741-000,148-632-31-741-000,N,high,"confirmed; figure with crossed loops and a stroke rising to the right (148, low-res list); 632 has 3 ticks top and bottom"
+46,4177,1,1,520-233-803-60-31-905-32-000,520-233-803-60-31-905-32-000,N,high,confirmed
+46,4180,1,1,390-6-000,390-6-000,N,high,confirmed; six short strokes by pixel columns
+47,4181,1,1,817-132,817-132,N,high,confirmed
+47,4182,1,1,740-390-590-231-2-705-530-904,740-390-590-231-2-705-530-904,N,high,confirmed
+47,4183,1,1,740-798-233-742-175,740-798-233-742-175,N,high,confirmed
+47,4189,1,1,400-392-631-000,400-392-631-000,N,high,confirmed
+47,4191,2,2,740-781-382,740-760-382,Y,high,pos2 rims end in plain three-prong forks like the 760 drawing: 760 not 781
+48,4194,1,1,154-806-472-3-220-455-806,154-806-472-3-220-455-806,N,high,confirmed; both oval signs show the hooked spine with sideways tines (806); three short strokes by pixel columns (not 2); straight side drops (154)
+48,4196,1,1,391-2-365-550,391-2-365-550,N,high,confirmed
+48,4197,1,1,1-000-000-832-904-2-817,1-000-000-832-904-2-817,N,high,confirmed
+48,4198,1,1,390-550-452-60-690,390-550-452-60-690,N,high,confirmed
+48,4200,1,1,575-31-2-226-231,575-31-2-226-231,N,high,confirmed
+48,4201,1,1,832-140-3-547,832-140-3-547,N,high,confirmed; crossed-loop figure with stroke rising to the left (140); 547 matches the low-res list
+48,4203,1,1,390-17-2-463-575,390-17-2-463-575,N,high,"confirmed; 4 over 3 = 17 then two short strokes (2, not 275)"
+48,4203,2,2,463-513,463-513,N,high,confirmed
+48,4206,1,1,595-134-000,595-134-000,N,high,confirmed
+49,4208,1,1,740-176-741-703-900-3,740-176-1-741-703-900-3,Y,medium,added a short single stroke (1) standing free at the top just left of the 741 jar; rest confirmed; jar with three short inner strokes (703); three mid-height strokes
+49,4209,1,1,740-384-2-630-630-279,740-384-2-630-630-279,N,high,confirmed
+49,4210,1,1,520-33-705-235-803,520-33-705-235-803,N,high,confirmed; three full strokes by pixel columns
+49,4211,1,1,740-100-235-2-817,740-100-235-2-817,N,high,confirmed
+49,4213,1,1,151-740-000,151-740-000,N,high,confirmed
+49,4215,1,1,267-146-000,267-125-000,Y,high,pos2 figure's arm joins straight-backed D with diagonal: 125 not 146
+49,4218,1,1,000-350-146-809-33,000-350-125-812-33,Y,medium,"pos3 figure's arm joins straight-backed D with diagonal: 125 not 146 (sure); pos4 oval holds a tilted rectangle with a dividing line, as in 812, not the upright square of 809"
+49,4221,1,1,740-781-226-741-740-590,740-760-226-741-740-590,Y,high,pos2 rims end in plain three-prong forks like the 760 drawing: 760 not 781
+49,4222,1,1,000-615-000,000-615-000,N,high,confirmed; single 3x4 grid (615)
+50,4229,1,1,740-390-590-220-463-240-1-820-60,740-390-590-220-463-240-1-820-60,N,high,"confirmed; lines cross above the head (240, not 268)"
+50,4233,1,1,423-3-31-5-130-90-000,423-3-31-5-130-90-000,N,high,"confirmed; 3 mid strokes, 1 full stroke, 5 mid strokes by pixel columns"
+51,4239,1,1,91-741-374-130,90-95-741-374-130,Y,medium,"pos1 is two separate figures, not joined at the arms: plain figure 90 then figure with right arm bent up 95 (same as the 95 on id 121), not 91"
+51,4247,1,1,806-91-1-368-255-000,806-91-1-368-255-000,N,high,confirmed; figures joined at the arms (91); sideways tines in oval (806)
+51,4250,1,1,520-90-803-564-741-798-892,520-90-803-564-741-798-892,N,high,confirmed
+52,4254,1,1,561-92-625-900,561-92-625-900,N,high,"confirmed; plain square (625, not 041)"
+53,4265,1,1,000-740-798-235,000-1-740-798-235,Y,medium,added a short single stroke (1) standing at the top just left of the jar's left flag; rest confirmed
+53,4270,1,1,806-2-808,806-2-808,N,high,confirmed; sideways tines in oval (806)
+53,4274,1,1,832-740-176,832-1-740-176,Y,medium,added a short single stroke (1) standing at the top just left of the jar's left flag; rest confirmed
+54,4289,1,1,000-000-000-220-240,000-000-000-220-240,N,high,confirmed; hatched area about three sign widths (58 px)
+54,4291,1,1,148-794-220,148-794-220,N,high,confirmed; crossed-loop figure with stroke rising to the right (148)
+54,4294,1,1,806,806,N,high,confirmed; sideways tines in oval (806)
+55,4302,1,1,740-519-2-900-630,740-519-2-900-630,N,high,confirmed
+57,4347,1,1,000-803-740-000,000-803-740-000,N,high,confirmed
+58,4355,1,1,803-000,803-000,N,high,confirmed
+58,4359,1,1,426-000,426-000,N,high,confirmed; forked tops on celled base (426)
+59,148,1,1,90-1-353-716,90-1-350-716,Y,high,"pos3 curved outer prongs and central shaft over a crossbar with an oval below, same as the 350 on id 19: 350 not 353"
+60,3769,1,1,740-400-61-297-353-125-176,740-400-61-297-350-125-176,Y,high,pos5 curved outer prongs and central shaft over a crossbar with an oval below: 350 not 353; others confirmed
+61,158,1,1,236-140-893-861,236-140-893-861,N,high,confirmed
+61,5215,1,1,155-5,155-5,N,high,confirmed
+61,5218,1,1,520-70-495-240-60-297-368-632-32,520-70-495-240-60-297-368-632-32,N,high,confirmed; shaft rises above the arms (70)
+61,5219,1,1,292-352-125-741-900-322,292-352-125-741-900-322,N,high,confirmed; bent sign has three lines and three legs (292); arm joins straight-backed D (125)
+62,5546,1,1,242,242,N,high,confirmed
+63,165,1,1,31-463-000,31-463-000,N,high,confirmed
+63,167,1,1,000-803-000,000-803-000,N,high,confirmed
+63,170,1,1,527-740-914,527-740-914,N,high,confirmed; four nested arcs match 914 in the low-res list
+65,193,1,1,697-590,697-590,N,high,confirmed
+65,194,1,1,697-510,697-510,N,high,confirmed
+65,195,1,1,697-722,697-722,N,high,confirmed; striped wedge jar matches 722 in the low-res list
+66,205,1,1,740-55-806,740-55-806,N,high,confirmed; 4x3 stroke grid (55); sideways tines in oval (806)
+67,218,2,1,000-000-740-519,000-000-740-519,N,high,"confirmed on the second id-218 row of the page (the first row reads three strokes and a jar, not in this list)"
+68,225,2,1,804-740-220-220,804-740-220-220,N,high,confirmed; fork in oval with corner ticks (804)
+69,242,1,1,156,156,N,high,confirmed; diagonal braces (156)
+70,249,2,1,400-892-831,400-892-831,N,high,confirmed on the second id-249 row of the page; E with five bars stands apart from the D (400 then 892)

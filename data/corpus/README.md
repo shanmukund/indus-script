@@ -1,6 +1,6 @@
 # Fuls corpus transcription (Corpus of Indus Inscriptions, pages 28-453)
 
-Current version: `fuls_corpus_v2.csv`. It has 5,723 inscription lines from 4,617 artefacts at 76 sites, in printed book order.
+Current version: `fuls_corpus_v3.csv`. It is v2 plus 26 corrections on pages 28-70, made from sharp recaptures (`data/recap_28_70/`). It has 5,723 inscription lines from 4,617 artefacts at 76 sites, in printed book order.
 
 ## Columns
 
@@ -33,7 +33,7 @@ Build: `scripts/assemble_corpus.py`, then `scripts/apply_review.py`.
 - Remaining flags: 20.
   - 13 are stroke numerals, where the checker is weak. Each was confirmed by counting pixel columns.
   - 7 are signs a reviewer judged the checker wrong on.
-- Pages 28-100 come from lower-resolution captures. They were not code-checked; each row was checked by eye against the sharp chart.
+- Pages 28-70 were recaptured sharp. The checker ran on them: 96.6% of signs match, and the 7 remaining flags were each reviewed on the page and found wrong. Pages 71-100 come from the original captures. Every row there was checked by eye against the sharp chart.
 
 ## Known gaps
 

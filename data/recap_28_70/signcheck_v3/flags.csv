@@ -1,0 +1,10 @@
+flag,page,id,line,status,reading,position,transcribed,score,best,best_score,margin,dp_score,x,width,scale,note
+sign: best match differs (margin > 0.15),31,22,1,agreed,signs,3,293,0.6544,298,0.9595,0.3051,0.4595,88,22,0.1134,
+sign: best match differs (margin > 0.15),38,93,1,agreed,signs,5,293,0.6971,298,0.9452,0.2481,0.5129,155,21,0.1086,
+sign: best match differs (margin > 0.15),40,111,1,agreed,signs,3,003,0.507,721,0.727,0.2199,0.3383,138,17,0.1169,
+sign: best match differs (margin > 0.15),48,4194,1,agreed,signs,4,003,0.3731,002,0.593,0.2199,0.2218,136,16,0.112,
+sign: best match differs (margin > 0.15),48,4203,1,agreed,signs,3,002,0.3655,275,0.5726,0.207,0.2761,150,10,0.112,
+sign: best match differs (margin > 0.15),50,4229,1,agreed,signs,6,240,0.4644,268,0.6278,0.1634,0.3175,162,13,0.1169,
+sign: best match differs (margin > 0.15),52,4254,1,agreed,signs,3,625,0.5552,041,0.7126,0.1575,0.5861,175,30,0.112,
+row not processed: row not visible in page images (cut at bottom of last view),30,19,1,agreed,,,,,,,,,,,,
+row not processed: row not visible in page images (cut at bottom of last view),30,20,1,agreed,,,,,,,,,,,,
