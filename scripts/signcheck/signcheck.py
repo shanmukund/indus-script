@@ -14,8 +14,10 @@ from numpy.lib.stride_tricks import sliding_window_view as swv
 
 TR = os.environ.get('SIGNCHECK_TR', '/home/claude/transcribe')
 OUT = os.environ.get('SIGNCHECK_OUT', '/home/claude/signcheck')
-MANIFEST = '/home/claude/transcribe/manifest_101_453.json'
+MANIFEST = os.environ.get('SIGNCHECK_MANIFEST', '/home/claude/transcribe/manifest_101_453.json')
 SIGNDIR = '/home/claude/transcribe/signs_hr'
+PMIN = int(os.environ.get('SIGNCHECK_PMIN', '101'))
+PMAX = int(os.environ.get('SIGNCHECK_PMAX', '453'))
 
 # ---- frozen settings (tuned only on agreed rows of pages 177-236) ----
 CONFIG = dict(
@@ -440,7 +442,7 @@ def load_rows():
     for f in sorted(glob.glob(TR + '/cmp_*_merged.csv')):
         for r in csv.DictReader(open(f)):
             p = int(r['book_page'])
-            if not (101 <= p <= 453): continue
+            if not (PMIN <= p <= PMAX): continue
             if p == 111 and not f.endswith('cmp_111_111_merged.csv'): continue
             rows.append(r)
     byp = {}
@@ -582,7 +584,7 @@ if __name__ == '__main__':
             if e['status'] == 'disputed' and e.get('signs_B', '').strip():
                 return ['signs', 'signs_B']
             return ['signs']
-        pages = range(101, 454)
+        pages = range(PMIN, PMAX + 1)
         S, R = run(pages, rd)
         write_csv(OUT + '/results_rows_all.csv', R, ['page', 'id', 'line', 'status', 'reading', 'ok', 'reason',
                                                      'line_total', 'mean_score', 'scale', 'n_signs'])

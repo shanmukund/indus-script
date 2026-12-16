@@ -1,0 +1,142 @@
+page,id,line,line_src,signs,why
+28,3,1,1,407-17,confidence medium
+28,7,1,1,368-390-146-33,confidence medium | sign: best match differs (margin > 0.15) pos3 146->125 margin 0.2013
+28,9,1,1,740-17-495-235-741-66,confidence medium
+29,10,1,1,156-460-510,confidence medium
+29,11,1,1,72-170-740-840-13,confidence medium
+29,12,1,1,000-388-000,confidence medium
+29,12,2,2,740-142-000,confidence medium
+29,13,1,1,740-440-503-2-861-000,confidence medium
+30,5415,1,1,480,confidence medium
+30,19,1,1,226-3-2-293-350-146-413,confidence medium | row not processed: row not visible in pa pos -> margin 
+30,20,1,1,390-717-61-2-368-634,confidence medium | row not processed: row not visible in pa pos -> margin 
+31,21,1,1,000-388-220-000-000,confidence medium
+31,22,1,1,527-554-293-368-634,confidence medium | sign: best match differs (margin > 0.15) pos3 293->298 margin 0.3051
+31,23,1,1,752-798,confidence medium
+31,27,1,1,90-740-220-2-368-550-820-820,confidence medium
+32,40,1,1,426-3-60-692,confidence medium
+32,42,1,1,906-90-000-158-900-380-383-900,confidence medium | sign: best match differs (margin > 0.15) pos7 383->484 margin 0.178
+33,216,1,1,000-000-2-257-550,confidence medium
+34,55,1,1,000-000-491,sign: best match differs (margin > 0.15) pos3 491->492 margin 0.2082
+35,57,1,1,740-407,confidence medium
+35,62,1,1,000-100-240-220-32-2-861,confidence medium
+35,63,1,1,000-220-838-33-705-240,confidence medium
+36,70,1,1,151-740-240-235,confidence medium
+36,76,1,1,146-2-861,confidence medium | sign: best match differs (margin > 0.15) pos1 146->125 margin 0.1969
+36,77,1,1,151-740-100-240,confidence medium
+37,78,1,1,000-861-2-906-3,confidence medium
+37,79,1,1,1-368-767,confidence medium
+37,82,1,1,740-32-840-2-293-530-000,confidence medium | sign: best match differs (margin > 0.15) pos5 293->296 margin 0.203
+38,88,2,2,151-690,confidence medium
+38,89,1,1,31-840-140-740-101-2-365-251-34,confidence medium | sign: best match differs (margin > 0.15) pos8 251->287 margin 0.3385
+38,91,1,1,740-16-2-920-317,confidence medium
+38,93,1,1,740-140-717-2-293-741,confidence medium | sign: best match differs (margin > 0.15) pos5 293->298 margin 0.2481
+38,94,1,1,90-740-221-2-31-500,confidence medium
+38,95,1,1,520-33-705-240-798-2-000,confidence medium
+38,96,1,1,740-803-233-741-250-579,confidence medium
+38,97,1,1,151-233-803-33-705-240,confidence medium
+39,99,1,1,232-241-60-920,confidence medium
+39,99,2,2,590-615-140,confidence medium
+39,101,1,1,000-220-32-60-766,confidence medium
+39,104,1,1,429-3-741-60-920,confidence medium
+39,105,1,1,740-100,confidence medium
+39,107,1,1,151-790-31-790-495,confidence medium
+39,108,1,1,156-230,confidence medium
+39,110,1,1,129-817-310-350-128-857-3-388,confidence medium
+40,111,1,1,226-32-3-480-850,confidence medium | sign: best match differs (margin > 0.15) pos3 003->721 margin 0.2199
+40,111,2,2,390-128-702-2,confidence medium
+40,112,1,1,000-000-840-634-32,confidence medium
+40,112,2,2,33-740-384-32,confidence medium
+40,113,1,1,822-140-15,confidence medium
+40,114,1,1,375-400-390-632,confidence medium
+40,116,1,1,33-390-844-000-000-32-803-220,confidence medium
+40,119,1,1,220-63-706-000,confidence medium
+40,121,1,1,740-000-835-240-235-31-900-66,confidence medium
+41,121,2,1,390-95-909-5-825-776-220-16,confidence medium
+41,5271,1,1,740-177,confidence medium
+42,123,1,1,740-920-320-233-240-3-817,confidence medium
+42,124,1,1,590-408-790-440,sign: best match differs (margin > 0.15) pos2 408->407 margin 0.2014
+42,126,2,2,740-781-000-742-13,confidence medium | sign: best match differs (margin > 0.15) pos2 781->760 margin 0.3378
+42,127,1,1,151-892-32,confidence medium
+42,128,1,1,156-19,confidence medium
+43,130,1,1,740-879-220-416-803-2-861,confidence medium
+43,134,1,1,154-388-717-705,confidence medium
+43,135,1,1,590-408-790-32,confidence medium | sign: best match differs (margin > 0.15) pos2 408->407 margin 0.1939
+43,138,1,1,520-32-706-233,confidence medium
+43,139,1,1,740-100-408-590,confidence medium | sign: best match differs (margin > 0.15) pos3 408->407 margin 0.1956
+44,144,1,1,798-820-820-1-480-850-820-388-611-820,confidence medium
+44,145,1,1,151-382-31-2-861,confidence medium
+44,1316,1,1,520-920-320-235-175-000-820,confidence medium
+44,2180,1,1,740-840-416-240-741-500-91,confidence medium
+44,2942,1,1,621-740-514,confidence medium
+45,4149,1,1,520-36,confidence medium
+45,4150,1,1,740-781-000-000,confidence medium | sign: best match differs (margin > 0.15) pos2 781->760 margin 0.3119
+45,4151,1,1,455-861-000-000-33,confidence medium
+45,4161,1,1,64-4-3-740-176,confidence medium
+45,4162,1,1,740-781-1-233,confidence medium | sign: best match differs (margin > 0.15) pos2 781->760 margin 0.3711
+45,4163,1,1,400-146-000,sign: best match differs (margin > 0.15) pos2 146->125 margin 0.1945
+45,4164,1,1,423-3-1-423-2-31-104,confidence medium
+46,4166,1,1,776-440-3-423,confidence medium
+46,4167,1,1,520-33-706,confidence medium
+46,4168,1,1,840-527-2-000,confidence medium
+46,4175,1,1,156-142-741-60-920,confidence medium
+46,4176,1,1,148-632-31-741-000,confidence medium
+46,4177,1,1,520-233-803-60-31-905-32-000,confidence medium
+46,4180,1,1,390-6-000,confidence medium
+47,4181,1,1,817-132,confidence medium
+47,4182,1,1,740-390-590-231-2-705-530-904,confidence medium
+47,4183,1,1,740-798-233-742-175,confidence medium
+47,4189,1,1,400-392-631-000,confidence medium
+47,4191,2,2,740-781-382,confidence medium | sign: best match differs (margin > 0.15) pos2 781->760 margin 0.3355
+48,4194,1,1,154-806-472-3-220-455-806,confidence medium | sign: best match differs (margin > 0.15) pos4 003->002 margin 0.2199
+48,4196,1,1,391-2-365-550,confidence medium
+48,4197,1,1,1-000-000-832-904-2-817,confidence medium
+48,4198,1,1,390-550-452-60-690,confidence medium
+48,4200,1,1,575-31-2-226-231,confidence medium
+48,4201,1,1,832-140-3-547,confidence medium
+48,4203,1,1,390-17-2-463-575,confidence medium | sign: best match differs (margin > 0.15) pos3 002->275 margin 0.207
+48,4203,2,2,463-513,confidence medium
+48,4206,1,1,595-134-000,confidence medium
+49,4208,1,1,740-176-741-703-900-3,confidence medium
+49,4209,1,1,740-384-2-630-630-279,confidence medium
+49,4210,1,1,520-33-705-235-803,confidence medium
+49,4211,1,1,740-100-235-2-817,confidence medium
+49,4213,1,1,151-740-000,confidence medium
+49,4215,1,1,267-146-000,confidence medium | sign: best match differs (margin > 0.15) pos2 146->125 margin 0.1613
+49,4218,1,1,000-350-146-809-33,confidence medium | sign: best match differs (margin > 0.15) pos3 146->125 margin 0.2156
+49,4221,1,1,740-781-226-741-740-590,confidence medium | sign: best match differs (margin > 0.15) pos2 781->760 margin 0.3891
+49,4222,1,1,000-615-000,confidence medium
+50,4229,1,1,740-390-590-220-463-240-1-820-60,confidence medium | sign: best match differs (margin > 0.15) pos6 240->268 margin 0.1634
+50,4233,1,1,423-3-31-5-130-90-000,confidence medium
+51,4239,1,1,91-741-374-130,confidence medium
+51,4247,1,1,806-91-1-368-255-000,confidence medium
+51,4250,1,1,520-90-803-564-741-798-892,confidence medium
+52,4254,1,1,561-92-625-900,sign: best match differs (margin > 0.15) pos3 625->041 margin 0.1575
+53,4265,1,1,000-740-798-235,confidence medium
+53,4270,1,1,806-2-808,confidence medium
+53,4274,1,1,832-740-176,confidence medium
+54,4289,1,1,000-000-000-220-240,confidence medium
+54,4291,1,1,148-794-220,confidence medium
+54,4294,1,1,806,confidence medium
+55,4302,1,1,740-519-2-900-630,confidence medium
+57,4347,1,1,000-803-740-000,confidence medium
+58,4355,1,1,803-000,confidence medium
+58,4359,1,1,426-000,confidence medium
+59,148,1,1,90-1-353-716,confidence medium | sign: best match differs (margin > 0.15) pos3 353->350 margin 0.1683
+60,3769,1,1,740-400-61-297-353-125-176,confidence medium | sign: best match differs (margin > 0.15) pos5 353->350 margin 0.2974
+61,158,1,1,236-140-893-861,confidence medium
+61,5215,1,1,155-5,confidence medium
+61,5218,1,1,520-70-495-240-60-297-368-632-32,confidence medium
+61,5219,1,1,292-352-125-741-900-322,confidence medium
+62,5546,1,1,242,confidence medium
+63,165,1,1,31-463-000,confidence medium
+63,167,1,1,000-803-000,confidence medium
+63,170,1,1,527-740-914,confidence medium
+65,193,1,1,697-590,confidence medium
+65,194,1,1,697-510,confidence medium
+65,195,1,1,697-722,confidence medium
+66,205,1,1,740-55-806,confidence medium
+67,218,2,1,000-000-740-519,confidence medium
+68,225,2,1,804-740-220-220,confidence medium
+69,242,1,1,156,confidence medium
+70,249,2,1,400-892-831,confidence medium
