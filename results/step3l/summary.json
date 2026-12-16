@@ -1,0 +1,27 @@
+{
+ "sherds_used": 1096,
+ "edge_asymmetry": {
+  "real": 0.3026,
+  "null_mean": 0.1427,
+  "null_max": 0.2394,
+  "p": 0.0004997501249375312,
+  "signs_tested": 32
+ },
+ "pair_order_consistency": {
+  "real": 0.7926,
+  "null_mean": 0.6327,
+  "null_max": 0.691,
+  "p": 0.0004997501249375312,
+  "pairs_tested": 31
+ },
+ "keeladi_vs_other_sites": {
+  "pairs_compared": 10,
+  "same_majority_order": 9
+ },
+ "settings": {
+  "MIN": 10,
+  "MINP": 5,
+  "shuffles": 2000,
+  "seed": 1
+ }
+}

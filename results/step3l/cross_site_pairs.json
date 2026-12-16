@@ -1,0 +1,152 @@
+[
+ {
+  "pair": [
+   87,
+   98
+  ],
+  "keeladi_ab_ba": [
+   2,
+   0
+  ],
+  "other_ab_ba": [
+   3,
+   1
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   87,
+   96
+  ],
+  "keeladi_ab_ba": [
+   0,
+   4
+  ],
+  "other_ab_ba": [
+   6,
+   11
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   177,
+   87
+  ],
+  "keeladi_ab_ba": [
+   5,
+   7
+  ],
+  "other_ab_ba": [
+   24,
+   31
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   87,
+   180
+  ],
+  "keeladi_ab_ba": [
+   3,
+   5
+  ],
+  "other_ab_ba": [
+   1,
+   5
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   1,
+   87
+  ],
+  "keeladi_ab_ba": [
+   4,
+   1
+  ],
+  "other_ab_ba": [
+   11,
+   9
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   87,
+   127
+  ],
+  "keeladi_ab_ba": [
+   2,
+   0
+  ],
+  "other_ab_ba": [
+   3,
+   0
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   676,
+   127
+  ],
+  "keeladi_ab_ba": [
+   20,
+   0
+  ],
+  "other_ab_ba": [
+   2,
+   0
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   87,
+   113
+  ],
+  "keeladi_ab_ba": [
+   0,
+   3
+  ],
+  "other_ab_ba": [
+   3,
+   7
+  ],
+  "same": true
+ },
+ {
+  "pair": [
+   99,
+   87
+  ],
+  "keeladi_ab_ba": [
+   4,
+   3
+  ],
+  "other_ab_ba": [
+   4,
+   5
+  ],
+  "same": false
+ },
+ {
+  "pair": [
+   61,
+   87
+  ],
+  "keeladi_ab_ba": [
+   2,
+   0
+  ],
+  "other_ab_ba": [
+   2,
+   0
+  ],
+  "same": true
+ }
+]
