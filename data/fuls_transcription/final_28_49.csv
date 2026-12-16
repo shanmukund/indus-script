@@ -1,0 +1,262 @@
+book_page,site,region,id,line,cisi,type,dir,cpl,symbol,cult,signs_final,changed,confidence,note
+28,Alamgirpur,Eastern Headwaters,1,1,Agr-1,POT:T:g,L/R,Y,None,None,410-17,N,high,
+28,Alamgirpur,Eastern Headwaters,2,1,Agr-2,POT:T:g,L/R,Y,None,None,410-17,N,high,
+28,Alamgirpur,Eastern Headwaters,3,1,Agr-3,POT:T:g,L/R,Y,None,None,407-17,Y,medium,Y right arm hooked with up-left tine: 407
+28,Allahdino,Lower Indus,4,1,-,POT:T:g,-,N,None,None,220-000,N,high,
+28,Allahdino,Lower Indus,5,1,-,TAG,R/L,Y,Bull,-,740-235,N,high,
+28,Allahdino,Lower Indus,6,1,Ad-1,SEAL:S,R/L,Y,Bull1,-,740-390-590,N,high,
+28,Allahdino,Lower Indus,7,1,Ad-2,SEAL:S,R/L,Y,Bull1:J,SAN,368-390-146-33,N,medium,
+28,Allahdino,Lower Indus,8,1,Ad-3,SEAL:S,R/L,Y,Bull1:II,SAN,740-904-33-705-235,N,high,
+28,Allahdino,Lower Indus,9,1,Ad-4,SEAL:S,R/L,Y,Bull1:II,SAN,740-17-495-235-741-66,N,medium,
+29,Allahdino,Lower Indus,10,1,Ad-5,SEAL:S,R/L,Y,Bull1,SAN,156-460-510,N,medium,
+29,Allahdino,Lower Indus,11,1,Ad-6,SEAL:S,R/L,Y,Rhin,Trough,72-170-740-840-13,N,medium,
+29,Allahdino,Lower Indus,12,1,Ad-7,SEAL:S,R/L,N,None,None,000-388-000,N,medium,
+29,Allahdino,Lower Indus,12,2,Ad-7,SEAL:S,R/L,N,None,None,740-142-000,N,medium,
+29,Allahdino,Lower Indus,13,1,Ad-8,MISC,R/L,N,Elep,SAN,740-440-503-2-861-000,N,medium,
+29,Allahdino,Lower Indus,14,1,Ad-9,POT:T:g,-,N,None,None,000-4-455,N,high,
+29,Allahdino,Lower Indus,15,1,Ad-11,MISC,-,N,None,None,000-415,N,high,
+29,Altyn Depe,Central Asia,16,1,Alt-90,SEAL:S,L/R,Y,None,None,390-415,N,high,
+30,Amri,Lower Indus,17,1,Ai-7,POT:T:g,L/R,Y,None,None,390-34,N,high,
+30,Bakkar Buthi,Lower Indus,18,1,-,POT:T:g,R/L,Y,None,None,390-844-32-840-2-861,Y,high,double oval with 3 strokes: 844
+30,Bala-kot,Lower Indus,19,1,Blk-1,SEAL:S,R/L,Y,Bull1,-,226-3-2-293-350-146-413,N,medium,
+30,Bala-kot,Lower Indus,20,1,Blk-2,SEAL:S,R/L,Y,Bull1,R,390-717-61-2-368-634,Y,medium,61: detached short stroke; box 4/4 thin ticks: 634
+31,Bala-kot,Lower Indus,21,1,Blk-3,SEAL:S,R/L,N,Bull1:II,SAN,000-388-220-000-000,N,medium,
+31,Bala-kot,Lower Indus,22,1,Blk-4,SEAL:S,R/L,Y,Bull1:II,SAN,527-554-293-368-634,Y,medium,box 4/4 thin ticks: 634
+31,Bala-kot,Lower Indus,23,1,Blk-6,BNGL,R/L,Y,None,None,752-798,N,medium,
+31,Bala-kot,Lower Indus,24,1,Blk-5,SEAL:S,NR,Y,Bull3,S520,415,N,high,
+31,Banawali,Eastern Headwaters,26,1,-,SEAL:S,R/L,Y,Goat:3,None,520-1,N,high,
+31,Banawali,Eastern Headwaters,27,1,B-1,SEAL:S,R/L,Y,Bull1:O,HAF,90-740-220-2-368-550-820-820,N,medium,
+31,Banawali,Eastern Headwaters,28,1,B-3,SEAL:S,R/L,Y,Bull1,S520,220-14,N,high,
+31,Banawali,Eastern Headwaters,29,1,B-4,SEAL:S,R/L,Y,Bull3,S390,740-797,N,high,
+31,Banawali,Eastern Headwaters,30,1,B-5,SEAL:S,R/L,Y,Bull3,None,2-817,N,high,
+31,Banawali,Eastern Headwaters,31,1,B-7,SEAL:S,R/L,Y,Buff,None,2-817,N,high,
+32,Banawali,Eastern Headwaters,32,1,B-8,SEAL:S,R/L,Y,Goat:4,None,740-61,Y,high,short stroke detached: 61
+32,Banawali,Eastern Headwaters,33,1,B-9,SEAL:S,R/L,Y,Goat:3,None,390-4,N,high,
+32,Banawali,Eastern Headwaters,34,1,B-10,SEAL:S,NR,Y,Goat:3,S390,7,N,high,
+32,Banawali,Eastern Headwaters,35,1,B-12,SEAL:S,NR,Y,Goat:2,S017,411,N,high,
+32,Banawali,Eastern Headwaters,36,1,B-15,SEAL:S,R/L,Y,Rhin,None,2-817,N,high,
+32,Banawali,Eastern Headwaters,37,1,B-17,SEAL:S,R/L,Y,Htgr,HBF,236-2-308-90,Y,high,fish with chevron and corner ticks: 236
+32,Banawali,Eastern Headwaters,38,1,B-18,SEAL:S,R/L,N,-,-,000-2-861,N,high,
+32,Banawali,Eastern Headwaters,39,1,B-19,SEAL:S,R/L,Y,None,None,740-803,N,high,
+32,Banawali,Eastern Headwaters,40,1,B-21,SEAL:R,R/L,Y,None,None,428-3-60-692,Y,low,"Y-topped tines on celled base, not 423 twigs: 428"
+32,Banawali,Eastern Headwaters,41,1,B-23,TAG,T/B,?,Scene,None,520-220-2,N,high,
+32,Banawali,Eastern Headwaters,42,1,B-24,TAB:B,-,N,Scene,None,906-90-000-158-900-380-383-900,N,medium,
+32,Banawali,Eastern Headwaters,43,1,B-25,MISC,-,N,None,None,000-31-700,N,high,
+32,Banawali,Eastern Headwaters,43,2,B-25,MISC,-,N,None,None,000-000,N,high,
+32,Banawali,Eastern Headwaters,44,1,B-28,POT:T:g,-,Y,None,None,374-308-350,Y,high,loop crossed by ellipse: 374
+33,Banawali,Eastern Headwaters,45,1,B-29,POT:T:g,-,?,None,None,748,Y,high,4 strokes inside jar: 748
+33,Banawali,Eastern Headwaters,46,1,B-30,POT:T:g,-,N,None,None,740-000,N,high,
+33,Banawali,Eastern Headwaters,47,1,B-32,POT:T:g,NR,Y,None,None,226,N,high,
+33,Banawali,Eastern Headwaters,48,1,B-35,POT:T:g,-,N,None,None,700-000,N,high,
+33,Bhirrana,Eastern Headwaters,50,1,-,SEAL:S,L/R,Y,Buff,None,390-6,N,high,
+34,Bhirrana,Eastern Headwaters,51,1,-,SEAL:S,NR,Y,Goat:3,S390,6,N,high,
+34,Bhirrana,Eastern Headwaters,52,1,-,SEAL:S,R/L,Y,Bull1,RAN,236-2-820,Y,high,fish with chevron: 236
+34,Chandigarh,Eastern Headwaters,53,1,Ch-1,POT:T:g,-,N,None,None,220-000-740-550-705,N,high,
+34,Chandigarh,Eastern Headwaters,54,1,Ch-2,POT:T:g,R/L,Y,None,None,740-50-705,N,high,
+34,Chandigarh,Eastern Headwaters,55,1,Ch-4,POT:T:g,-,N,None,None,000-000-491,N,high,
+34,Chanhu-daro,Lower Indus,56,1,C-88,TAB:B,-,Y,None,None,31-705-167,N,high,
+35,Chanhu-daro,Lower Indus,57,1,C-87,TAG:P,R/L,Y,None,None,740-407,Y,medium,right arm with up-left tine: 407
+35,Chanhu-daro,Lower Indus,58,1,C-72,SEAL:S,L/R,Y,Bull3,RBN,740-386,N,high,
+35,Chanhu-daro,Lower Indus,59,1,C-52,SEAL:S,NR,Y,Bull1:W,SAN,679,N,high,
+35,Chanhu-daro,Lower Indus,60,1,C-80,SEAL:S,R/L,Y,Bull1:W,-,892-700,N,high,
+35,Chanhu-daro,Lower Indus,61,1,C-66,SEAL:S,R/L,Y,Bull1:W,RAN,390-3-2-817,N,high,
+35,Chanhu-daro,Lower Indus,62,1,C-65,SEAL:S,R/L,N,Bull1:W,SAF,000-100-240-220-32-2-861,Y,medium,figure with raised V: 100; fish with crossed top: 240
+35,Chanhu-daro,Lower Indus,63,1,C-64,SEAL:S,R/L,N,Bull1:J,SAN,000-220-838-33-705-240,Y,medium,oval line from bottom: 838; 3 strokes; crossed-top fish: 240
+35,Chanhu-daro,Lower Indus,64,1,C-54,SEAL:S,R/L,Y,Bull1:W,HAF,842-33-592-31-60-920,Y,high,arc with loop: 920
+35,Chanhu-daro,Lower Indus,65,1,C-59,SEAL:S,R/L,Y,Bull1:V,SAN,740-482-235,Y,high,outlined caret with crossing: 482
+35,Chanhu-daro,Lower Indus,66,1,C-69,SEAL:S,R/L,Y,Bull1:J,SAN,390-844-60-575-717,Y,high,3 strokes in double oval: 844
+35,Chanhu-daro,Lower Indus,67,1,C-75,SEAL:S,R/L,Y,Elep,None,740-531-60-692,N,high,
+35,Chanhu-daro,Lower Indus,68,1,C-55,SEAL:S,R/L,Y,Bull1,RAN,740-67-741-647-892,Y,high,jar with top tick: 741
+35,Chanhu-daro,Lower Indus,69,1,C-60,SEAL:S,R/L,Y,Bull1:W,SAN,740-176-32-2-861,Y,high,zigzag with oval and ticks: 176
+36,Chanhu-daro,Lower Indus,70,1,C-70,SEAL:S,R/L,Y,Bull1:II,R,151-740-240-235,Y,medium,figure with single stem over braced bar: 151; crossed-top fish: 240
+36,Chanhu-daro,Lower Indus,70,2,C-70,SEAL:S,R/L,Y,Bull1:II,R,33,N,high,
+36,Chanhu-daro,Lower Indus,71,1,C-53,SEAL:S,R/L,Y,Bull1,-,740-222-235-2-861,Y,high,bracketed fish with hook: 222
+36,Chanhu-daro,Lower Indus,71,2,C-53,SEAL:S,R/L,Y,Bull1,-,33,N,high,
+36,Chanhu-daro,Lower Indus,72,1,C-76,SEAL:S,R/L,Y,Gaur,Trough,850-32-530-740-741-456,Y,high,second jar has top tick: 741
+36,Chanhu-daro,Lower Indus,72,2,C-76,SEAL:S,R/L,Y,Gaur,Trough,33,N,high,
+36,Chanhu-daro,Lower Indus,73,1,C-68,SEAL:S,R/L,Y,Bull1,RAN,740-791-713,N,high,
+36,Chanhu-daro,Lower Indus,73,2,C-68,SEAL:S,R/L,Y,Bull1,RAN,33,N,high,
+36,Chanhu-daro,Lower Indus,74,1,C-58,SEAL:S,R/L,Y,Bull1,-,740-222-235-2-861,Y,high,bracketed fish with hook: 222
+36,Chanhu-daro,Lower Indus,74,2,C-58,SEAL:S,R/L,Y,Bull1,-,33,N,high,
+36,Chanhu-daro,Lower Indus,75,1,C-79,SEAL:S,L/R,Y,-,-,226-32-817,N,high,
+36,Chanhu-daro,Lower Indus,75,2,C-79,SEAL:S,L/R,Y,-,-,32,N,high,
+36,Chanhu-daro,Lower Indus,76,1,C-74,SEAL:S,R/L,Y,Gaur,Trough,146-2-861,N,medium,
+36,Chanhu-daro,Lower Indus,77,1,C-51,SEAL:S,R/L,Y,Bull1:W,SAF,151-740-100-240,Y,medium,single-stem braced figure: 151; crossed-top fish: 240
+37,Chanhu-daro,Lower Indus,78,1,C-71,SEAL:S,-,N,Bull1,-,000-861-2-906-3,N,medium,
+37,Chanhu-daro,Lower Indus,78,2,C-71,SEAL:S,-,N,Bull1,-,000-000-000,Y,high,hatched block is 3 sign widths
+37,Chanhu-daro,Lower Indus,79,1,C-56,SEAL:S,R/L,Y,Bull1:I,RBF,1-368-767,N,medium,
+37,Chanhu-daro,Lower Indus,80,1,C-61,SEAL:S,R/L,Y,Bull1,SAN,526-388,Y,high,"box with right stem rising, left stalk down: 526"
+37,Chanhu-daro,Lower Indus,81,1,C-78,SEAL:S,R/L,Y,None,None,2-817,N,high,
+37,Chanhu-daro,Lower Indus,81,2,C-78,SEAL:S,R/L,Y,None,None,740-636-240,Y,high,crossed-top fish: 240
+37,Chanhu-daro,Lower Indus,82,1,C-57,SEAL:S,R/L,N,Bull1:W,SAF,740-32-840-2-293-530-000,N,medium,
+37,Chanhu-daro,Lower Indus,83,1,C-62,SEAL:S,R/L,N,Bull1:S,SAN,176-220-415-60-920,Y,high,zigzag with oval and ticks: 176; arc with loop: 920
+37,Chanhu-daro,Lower Indus,84,1,C-85,SEAL:R,R/L,N,-,-,000-000-2-820,N,high,
+37,Chanhu-daro,Lower Indus,85,1,C-63,SEAL:S,R/L,Y,Bull1:S,SAN,161-55,Y,high,three rows of four strokes: 55
+37,Chanhu-daro,Lower Indus,86,1,C-89,POT:T:g,R/L,?,None,None,740-55,Y,high,three rows of four strokes: 55
+37,Chanhu-daro,Lower Indus,86,2,C-89,POT:T:g,R/L,?,None,None,790,N,high,
+37,Chanhu-daro,Lower Indus,87,1,C-67,SEAL:S,R/L,Y,Bull1:S,SAN,520-233-803-2-817,Y,high,fish with crossbar: 233
+38,Chanhu-daro,Lower Indus,88,1,C-77,SEAL:S,R/L,Y,T-A-T,None,33,N,high,
+38,Chanhu-daro,Lower Indus,88,2,C-77,SEAL:S,R/L,Y,T-A-T,None,151-690,Y,medium,single-stem braced figure: 151; open double-line X: 690
+38,Chanhu-daro,Lower Indus,89,1,C-1,SEAL:S,R/L,Y,Bull1,None,31-840-140-740-101-2-365-251-34,Y,medium,diagonal from upper left: 140
+38,Chanhu-daro,Lower Indus,90,1,C-2,SEAL:S,R/L,Y,Bull1:L,SAN,740-390-590,N,high,
+38,Chanhu-daro,Lower Indus,91,1,C-3,SEAL:S,R/L,Y,Bull1:W,SAN,740-16-2-920-317,Y,medium,arc with loop: 920; open ladder without caps: 317
+38,Chanhu-daro,Lower Indus,92,1,C-4,SEAL:S,R/L,Y,Bull1:L,RAN,520-235-803-2-817,N,high,
+38,Chanhu-daro,Lower Indus,93,1,C-5,SEAL:S,R/L,Y,Bull1:I,RAF,740-140-717-2-293-741,Y,medium,diagonal from upper left: 140; jar with top tick: 741
+38,Chanhu-daro,Lower Indus,94,1,C-6,SEAL:S,R/L,Y,Bull1:J,RAN,90-740-221-2-31-500,N,medium,
+38,Chanhu-daro,Lower Indus,94,2,C-6,SEAL:S,R/L,Y,Bull1:J,RAN,817-521-521,N,high,
+38,Chanhu-daro,Lower Indus,95,1,C-7,SEAL:S,R/L,N,Bull,-,520-33-705-240-798-2-000,Y,medium,jar with central line: 705; crossed-top fish: 240
+38,Chanhu-daro,Lower Indus,96,1,C-8,SEAL:S,R/L,Y,Bull1:J,SAN,740-803-233-741-250-579,Y,medium,fish with crossbar: 233
+38,Chanhu-daro,Lower Indus,97,1,C-9,SEAL:S,R/L,Y,Bull1:J,SAN,151-233-803-33-705-240,Y,medium,single-stem braced figure: 151; fish with crossbar: 233; crossed-top fish: 240
+38,Chanhu-daro,Lower Indus,98,1,C-10,SEAL:S,R/L,Y,Bull1:W,SAN,740-231-220-32-2-817,N,high,
+39,Chanhu-daro,Lower Indus,99,1,C-11,SEAL:S,R/L,Y,Bull1:I,-,232-241-60-920,Y,medium,fish with inner bar and corner ticks: 232; crossed-top fish with ticks: 241; arc with loop: 920
+39,Chanhu-daro,Lower Indus,99,2,C-11,SEAL:S,R/L,Y,Bull1:I,-,590-615-140,Y,medium,grid 3x4: 615; diagonal from upper left: 140
+39,Chanhu-daro,Lower Indus,100,1,C-12,SEAL:S,R/L,Y,Bull1:L,SAN,161-390-590-31-740-60-920,Y,high,arc with loop: 920
+39,Chanhu-daro,Lower Indus,101,1,C-13,SEAL:S,R/L,N,Bull1:J,SAN,000-220-32-60-766,N,medium,
+39,Chanhu-daro,Lower Indus,102,1,C-14,SEAL:S,-,N,Bull1,None,000-235,N,high,
+39,Chanhu-daro,Lower Indus,103,1,C-15,SEAL:S,R/L,Y,Bull1:W,SAN,740-400-920-31,Y,high,arc with loop: 920
+39,Chanhu-daro,Lower Indus,104,1,C-16,SEAL:S,R/L,Y,Bull1:L,SAN,429-3-741-60-920,Y,medium,"Y-topped tines, divided cells: 429; jar with tick: 741; arc with loop: 920"
+39,Chanhu-daro,Lower Indus,105,1,C-17,SEAL:S,R/L,Y,Bull1:I,Anth,740-100,N,medium,
+39,Chanhu-daro,Lower Indus,106,1,C-18,SEAL:S,R/L,N,Bull1,-,000-31-2-817,N,high,
+39,Chanhu-daro,Lower Indus,107,1,C-20,SEAL:S,R/L,Y,Bull1:I,SAN,151-790-31-790-495,Y,medium,single-stem braced figure: 151
+39,Chanhu-daro,Lower Indus,108,1,C-21,SEAL:S,R/L,Y,Bull1:II,SAN,156-230,Y,medium,fish with fan of lines on top: 230
+39,Chanhu-daro,Lower Indus,109,1,C-22,SEAL:S,-,Y,Gaur,Trough,368-390-790,N,high,
+39,Chanhu-daro,Lower Indus,109,2,C-22,SEAL:S,-,Y,Gaur,Trough,440-390-32,N,high,
+39,Chanhu-daro,Lower Indus,110,1,C-23,SEAL,BUS,Y,Mult,None,129-817-310-350-128-857-3-388,N,medium,
+40,Chanhu-daro,Lower Indus,111,1,C-24,SEAL:S,R/L,Y,Tigr,-,226-32-3-480-850,Y,medium,three short strokes: 3; symmetric caret: 480
+40,Chanhu-daro,Lower Indus,111,2,C-24,SEAL:S,R/L,Y,Tigr,-,390-128-702-2,Y,medium,"jar without ears, two inner strokes: 702"
+40,Chanhu-daro,Lower Indus,112,1,C-29,SEAL:S,R/L,N,None,None,000-000-840-634-32,Y,medium,box 4/4 thin ticks: 634
+40,Chanhu-daro,Lower Indus,112,2,C-29,SEAL:S,R/L,N,None,None,33-740-384-32,Y,medium,three strokes (font spaces 33 unevenly): 33
+40,Chanhu-daro,Lower Indus,113,1,C-30,SEAL:S,R/L,Y,None,None,822-140-15,Y,medium,oval with spokes between double lines: 822; diagonal from upper left: 140
+40,Chanhu-daro,Lower Indus,114,1,C-32,SEAL:C,R/L,Y,Bull1:W,RAN,375-400-390-632,Y,medium,box 3/3 ticks: 632
+40,Chanhu-daro,Lower Indus,115,1,C-33,MISC,BUS,N,None,None,741-255,Y,high,jar with top tick: 741
+40,Chanhu-daro,Lower Indus,115,2,C-33,MISC,BUS,N,None,None,220-000-740,N,high,
+40,Chanhu-daro,Lower Indus,116,1,C-34,TAB:B,R/L,N,Gavi,None,33-390-844-000-000-32-803-220,Y,medium,three strokes: 33; 3 dashes in double oval: 844
+40,Chanhu-daro,Lower Indus,117,1,C-35,TAB:B,-,?,None,None,31-705-167,N,high,
+40,Chanhu-daro,Lower Indus,118,1,C-37,POT:T:g,R/L,?,None,None,520-515-255,N,high,
+40,Chanhu-daro,Lower Indus,119,1,C-38,MISC,T/B,N,None,None,220-63-706-000,Y,medium,jar line ends in small oval: 706
+40,Chanhu-daro,Lower Indus,120,1,C-39,ROD,T/B,Y,None,None,909-540-540,Y,high,two plain bowties: 540-540
+40,Chanhu-daro,Lower Indus,121,1,C-40,IMPL,R/L,N,None,None,740-000-835-240-235-31-900-66,Y,medium,oval with ticks top and bottom: 835; crossed-top fish: 240
+41,Chanhu-daro,Lower Indus,121,1,C-40,IMPL,R/L,Y,None,None,390-95-909-5-825-776-220-16,Y,medium,"figure with arm bent upward, no pole to ground: 95"
+41,Daimabad,South India,122,1,Dmd-1,MISC,NR,Y,None,None,740,N,high,
+42,Desalpur,Gujarat/Kutch,123,1,Dlp-1,SEAL:R,R/L,Y,None,None,740-920-320-233-240-3-817,Y,medium,arc with loop: 920; fish with crossbar: 233; crossed-top fish: 240
+42,Desalpur,Gujarat/Kutch,124,1,Dlp-2,SEAL:R,-,Y,None,None,590-408-790-440,N,high,
+42,Desalpur,Gujarat/Kutch,125,1,Dlp-3,TAG,-,Y,None,None,394-32-2-892-740,N,high,
+42,Dholavira,Gujarat/Kutch,126,1,-,SEAL:S,BUS,N,Comp,None,742-552,N,high,
+42,Dholavira,Gujarat/Kutch,126,2,-,SEAL:S,BUS,N,Comp,None,740-781-000-742-13,N,medium,
+42,Dholavira,Gujarat/Kutch,127,1,-,SEAL:S,R/L,Y,Bull1:W,RCF,151-892-32,Y,medium,single-stem braced figure: 151
+42,Dholavira,Gujarat/Kutch,128,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,156-19,N,medium,
+43,Dholavira,Gujarat/Kutch,129,1,-,SEAL:S,R/L,Y,Bull1:J,HBF,93-808,N,high,
+43,Dholavira,Gujarat/Kutch,130,1,-,SEAL:S,R/L,Y,Bull1:W,S??,740-879-220-416-803-2-861,Y,medium,diamond cross with marks in cells: 879
+43,Dholavira,Gujarat/Kutch,130,2,-,SEAL:S,R/L,Y,Bull1:W,S??,244-165,N,high,
+43,Dholavira,Gujarat/Kutch,131,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,520-460-495,N,high,
+43,Dholavira,Gujarat/Kutch,132,1,-,SEAL:S,R/L,Y,Tigr,None,740-416-2-861,N,high,
+43,Dholavira,Gujarat/Kutch,133,1,-,SEAL:S,R/L,Y,None,None,520-460,N,high,
+43,Dholavira,Gujarat/Kutch,134,1,-,SEAL:R,R/L,Y,None,None,154-388-717-705,Y,medium,"straight side drops, no braces: 154; jar with central line: 705"
+43,Dholavira,Gujarat/Kutch,135,1,-,SEAL:R,R/L,Y,None,None,590-408-790-32,N,medium,
+43,Dholavira,Gujarat/Kutch,136,1,-,SEAL:R,R/L,Y,None,None,390-16-2-861,N,high,
+43,Dholavira,Gujarat/Kutch,137,1,-,SEAL:R,L/R,Y,None,None,617-142,Y,high,two side-by-side 3x5 grids: 617
+43,Dholavira,Gujarat/Kutch,138,1,-,SEAL:R,R/L,Y,None,None,520-32-706-233,Y,medium,jar line ends in small oval: 706; fish with crossbar: 233
+43,Dholavira,Gujarat/Kutch,139,1,-,SEAL:R,R/L,Y,None,None,740-100-408-590,N,medium,
+43,Dholavira,Gujarat/Kutch,140,1,-,TAG,R/L,?,None,None,520-33,N,high,
+43,Dholavira,Gujarat/Kutch,141,1,-,TAG:L,R/L,N,None,None,90-740-000,N,high,
+44,Dholavira,Gujarat/Kutch,142,1,-,TAG:L,R/L,N,None,None,740-000,N,high,
+44,Dholavira,Gujarat/Kutch,143,1,-,TAB:B,R/L,N,Gavi,None,000-400-350-31-2-817,N,high,
+44,Dholavira,Gujarat/Kutch,144,1,-,MISC,R/L,Y,None,None,798-820-820-1-480-850-820-388-611-820,Y,medium,symmetric caret: 480; crossed leaf: 388
+44,Dholavira,Gujarat/Kutch,145,1,Dlv-1,SEAL:S,R/L,Y,Bull1:J,HBN,151-382-31-2-861,Y,medium,single-stem braced figure: 151
+44,Dholavira,Gujarat/Kutch,146,1,Dlv-2,SEAL:R,R/L,N,None,None,000-2-817,N,high,
+33,Baror,Inter-Riverine,216,1,-,SEAL:S,R/L,N,Bull1:I,SAF,000-000-2-257-550,N,medium,
+44,Dholavira,Gujarat/Kutch,748,1,-,TAG,NR,Y,Bull1,-,32,N,high,
+44,Dholavira,Gujarat/Kutch,924,1,-,TAG,R/L,N,-,-,000-630,Y,high,box with 2 ticks top and bottom: 630
+44,Dholavira,Gujarat/Kutch,951,1,-,SEAL:S,R/L,Y,Bull1:U,SAN,390-4-2-817,N,high,
+44,Dholavira,Gujarat/Kutch,1316,1,-,SEAL:S,R/L,N,Bull1:W,SAF,520-920-320-235-175-000-820,Y,medium,arc with loop: 920
+41,Daimabad,South India,1424,1,Dmd-8,POT:T:g,R/L,N,-,-,000-000-817,N,high,
+44,Dholavira,Gujarat/Kutch,1576,1,-,SEAL:S,R/L,Y,Bull1,SAN,740-590-17,N,high,
+44,Dholavira,Gujarat/Kutch,2180,1,-,SEAL:S,R/L,Y,Bull1:V,SAN,740-840-416-240-741-500-91,Y,medium,crossed-top fish: 240; jar with top tick: 741
+44,Dholavira,Gujarat/Kutch,2489,1,-,SEAL:S,R/L,Y,Bull1:V,SAN,740-390-590-2-817,N,high,
+44,Dholavira,Gujarat/Kutch,2942,1,-,SEAL:S,R/L,Y,Bull1:U,RAN,621-740-514,N,medium,
+44,Dholavira,Gujarat/Kutch,3377,1,-,TAG,R/L,N,-,-,000-220-000-740-000,N,high,
+45,Dholavira,Gujarat/Kutch,3951,1,-,TAG,R/L,N,-,-,740-000,N,high,
+45,Dholavira,Gujarat/Kutch,3952,1,-,TAG,L/R,Y,-,-,740-220,N,high,
+34,Bhirrana,Eastern Headwaters,4080,1,-,SEAL:S,NR,Y,Othr,None,740,N,high,
+45,Dholavira,Gujarat/Kutch,4149,1,-,SEAL:S,R/L,Y,Bull1:S,SAN,520-36,Y,medium,six full-height strokes: 36
+45,Dholavira,Gujarat/Kutch,4150,1,-,SEAL,R/L,N,-,-,740-781-000-000,Y,medium,jar with arrow tips: 781
+45,Dholavira,Gujarat/Kutch,4151,1,-,SEAL:S,R/L,N,Bull1,None,455-861-000-000-33,N,medium,
+45,Dholavira,Gujarat/Kutch,4156,1,-,TAG,R/L,N,Bull1,?AN,520-000-2-820,N,high,
+45,Dholavira,Gujarat/Kutch,4156,1,-,TAG,R/L,N,Bull1,?AN,000-000-2-820,N,high,
+45,Dholavira,Gujarat/Kutch,4157,1,-,TAG,R/L,N,Bull1,-,326-000,N,high,
+45,Dholavira,Gujarat/Kutch,4159,1,-,SEAL:S,R/L,Y,Bull1:J,SAN,368-5-741-60-920,Y,high,arc with loop: 920
+45,Dholavira,Gujarat/Kutch,4160,1,-,SEAL:S,R/L,N,Bull1,-,740-000,N,high,
+45,Dholavira,Gujarat/Kutch,4161,1,-,SEAL:R,R/L,Y,None,None,64-4-3-740-176,Y,medium,long-armed plain Y: 64; zigzag with oval and right ticks: 176
+45,Dholavira,Gujarat/Kutch,4162,1,-,SEAL:S,R/L,Y,Bull1,RAN,740-781-1-233,Y,medium,jar with arrow tips: 781; fish with crossbar: 233
+45,Dholavira,Gujarat/Kutch,4163,1,-,SEAL:S,R/L,N,Bull1:W,SAF,400-146-000,N,high,
+45,Dholavira,Gujarat/Kutch,4164,1,-,SEAL:R,L/R,Y,None,None,423-3-1-423-2-31-104,N,medium,
+46,Dholavira,Gujarat/Kutch,4165,1,-,SEAL:S,R/L,Y,Bull1:V,SAN,740-840-416,N,high,
+46,Dholavira,Gujarat/Kutch,4166,1,-,TAB:I,R/L,Y,None,None,776-440-3-423,N,medium,
+46,Dholavira,Gujarat/Kutch,4167,1,-,SEAL:R,R/L,Y,None,None,520-33-706,Y,medium,three strokes: 33; jar line ends in small oval: 706
+46,Dholavira,Gujarat/Kutch,4168,1,-,SEAL:R,R/L,N,None,None,840-527-2-000,N,medium,
+46,Dholavira,Gujarat/Kutch,4169,1,-,SEAL,R/L,N,-,-,31-55-000,Y,high,three rows of four short strokes: 55
+46,Dholavira,Gujarat/Kutch,4170,1,-,TAB:I,L/R,N,None,None,000-520-220-32,N,high,
+46,Dholavira,Gujarat/Kutch,4171,1,-,SEAL:S,R/L,N,Bull1,?,000-000-000-32-840-000,N,high,
+46,Dholavira,Gujarat/Kutch,4172,1,-,SEAL:S,R/L,Y,Bull1:W,SA?,90-160,Y,high,triangle head and arm triangles: 160
+46,Dholavira,Gujarat/Kutch,4175,1,-,SEAL:S,R/L,Y,Bull1:W,SAN,156-142-741-60-920,Y,medium,jar with top tick: 741; arc with loop: 920
+46,Dholavira,Gujarat/Kutch,4176,1,-,SEAL:S,R/L,N,Bull1:W,SAF,148-632-31-741-000,Y,medium,diagonal to upper right: 148; box 3/3 ticks: 632
+46,Dholavira,Gujarat/Kutch,4177,1,-,SEAL:S,R/L,N,Bull1,SAN,520-233-803-60-31-905-32-000,Y,medium,fish with crossbar: 233
+46,Dholavira,Gujarat/Kutch,4178,1,-,SEAL:S,R/L,N,Bull1,None,740-000,N,high,
+46,Dholavira,Gujarat/Kutch,4179,1,-,SEAL:S,R/L,N,Bull1,-,000-32,N,high,
+46,Dholavira,Gujarat/Kutch,4180,1,-,SEAL:S,R/L,N,Bull1,-,390-6-000,N,medium,
+47,Dholavira,Gujarat/Kutch,4181,1,-,SEAL:S,R/L,Y,Bull1:W,HAN,817-132,N,medium,
+47,Dholavira,Gujarat/Kutch,4182,1,-,SEAL:S,R/L,Y,Bull1,-,740-390-590-231-2-705-530-904,N,medium,
+47,Dholavira,Gujarat/Kutch,4183,1,-,SEAL:S,R/L,Y,Bull1,RAF,740-798-233-742-175,Y,medium,fish with crossbar: 233
+47,Dholavira,Gujarat/Kutch,4184,1,-,SEAL:S,R/L,Y,Bull1,-,740-32-840-803,N,high,
+47,Dholavira,Gujarat/Kutch,4185,1,-,SEAL:S,R/L,N,Rhin,Trough,000-000-000-740-000,N,high,
+47,Dholavira,Gujarat/Kutch,4186,1,-,SEAL,R/L,N,None,None,360-000,N,high,
+47,Dholavira,Gujarat/Kutch,4187,1,-,SEAL:S,R/L,Y,None,None,231-850,N,high,
+47,Dholavira,Gujarat/Kutch,4188,1,-,SEAL:S,R/L,N,-,-,000-861,N,high,
+47,Dholavira,Gujarat/Kutch,4189,1,-,SEAL:S,R/L,N,-,-,400-392-631-000,Y,medium,small fork on tall stem: 392; box with slanted ticks 3 top 2 bottom: 631
+47,Dholavira,Gujarat/Kutch,4190,1,-,SEAL:R,L/R,Y,None,None,5-408,N,high,
+47,Dholavira,Gujarat/Kutch,4191,1,-,SEAL,R/L,N,-,-,000-740-220-000,N,high,
+47,Dholavira,Gujarat/Kutch,4191,2,-,SEAL,R/L,N,-,-,740-781-382,Y,medium,jar with arrow tips: 781
+47,Dholavira,Gujarat/Kutch,4192,1,-,SEAL:S,R/L,N,-,-,740-000-000-235,N,high,
+47,Dholavira,Gujarat/Kutch,4193,1,-,MISC,R/L,N,-,-,000-820,N,high,
+48,Dholavira,Gujarat/Kutch,4194,1,-,SEAL:R,R/L,Y,None,None,154-806-472-3-220-455-806,Y,medium,"straight drops, no braces: 154; oval-enclosed comb with tines pointing right: 806"
+48,Dholavira,Gujarat/Kutch,4195,1,-,SEAL:S,R/L,Y,Bull1:V,HAN,820-390-590-2-861,N,high,
+48,Dholavira,Gujarat/Kutch,4196,1,-,SEAL:S,R/L,Y,Bull1:J,SAN,391-2-365-550,Y,medium,stalk with fork under chevron roof: 391
+48,Dholavira,Gujarat/Kutch,4197,1,-,SEAL:R,R/L,N,None,None,1-000-000-832-904-2-817,Y,medium,oval with one short central dash: 832
+48,Dholavira,Gujarat/Kutch,4198,1,-,SEAL:S,R/L,Y,Bull1:V,SAN,390-550-452-60-690,Y,medium,open double-line X: 690
+48,Dholavira,Gujarat/Kutch,4199,1,-,SEAL,R/L,N,-,-,220-000,N,high,
+48,Dholavira,Gujarat/Kutch,4200,1,-,TAB:I,R/L,?,None,None,575-31-2-226-231,Y,medium,last fish has inner vertical: 231
+48,Dholavira,Gujarat/Kutch,4201,1,-,SEAL:R,R/L,Y,None,None,832-140-3-547,Y,medium,oval with one short central dash: 832; diagonal from upper left: 140
+48,Dholavira,Gujarat/Kutch,4202,1,-,SEAL:S,NR,Y,Bull2,S740,416,N,high,
+48,Dholavira,Gujarat/Kutch,4203,1,-,SEAL:S,R/L,Y,Bull1:I,RAF,390-17-2-463-575,Y,medium,top row 4 strokes over 3: 17; plain triangles: 463
+48,Dholavira,Gujarat/Kutch,4203,2,-,SEAL:S,R/L,Y,Bull1:I,RAF,463-513,Y,medium,plain triangles: 463; stalked grid with legs: 513
+48,Dholavira,Gujarat/Kutch,4204,1,-,SEAL,R/L,N,-,-,611-000,N,high,
+48,Dholavira,Gujarat/Kutch,4205,1,-,SEAL:S,R/L,N,Elep,-,740-740-000-742,N,high,
+48,Dholavira,Gujarat/Kutch,4206,1,-,SEAL,R/L,N,-,-,595-134-000,N,medium,
+49,Dholavira,Gujarat/Kutch,4207,1,-,SEAL:S,-,?,Bull2,Trough,519,N,high,
+49,Dholavira,Gujarat/Kutch,4208,1,-,SEAL:S,R/L,Y,Gaur,Trough,740-176-741-703-900-3,Y,medium,zigzag with oval and right ticks: 176; earless jar with 3 inner strokes: 703
+49,Dholavira,Gujarat/Kutch,4209,1,-,SEAL:S,R/L,Y,Gaur,Trough,740-384-2-630-630-279,Y,medium,boxes with 2 ticks top and bottom: 630
+49,Dholavira,Gujarat/Kutch,4210,1,-,SEAL:S,R/L,?,-,-,520-33-705-235-803,Y,medium,three strokes: 33; jar with central line: 705
+49,Dholavira,Gujarat/Kutch,4211,1,-,SEAL,R/L,Y,-,-,740-100-235-2-817,N,medium,
+49,Dholavira,Gujarat/Kutch,4212,1,-,SEAL:S,R/L,N,Unknown,-,1-111-000,N,high,
+49,Dholavira,Gujarat/Kutch,4213,1,-,SEAL:S,R/L,N,?,-,151-740-000,Y,medium,single-stem braced figure: 151
+49,Dholavira,Gujarat/Kutch,4215,1,-,SEAL:S,R/L,N,Bull1:U,SAN,267-146-000,Y,medium,bracketed hatched bird with neck and stem: 267
+49,Dholavira,Gujarat/Kutch,4216,1,-,SEAL:S,R/L,N,None,None,520-000-235,N,high,
+49,Dholavira,Gujarat/Kutch,4218,1,-,SEAL:S,R/L,N,Bull1,-,000-350-146-809-33,N,medium,
+49,Dholavira,Gujarat/Kutch,4219,1,-,SEAL:S,R/L,N,Bull1:J,SAF,32-820-000-900,N,high,
+49,Dholavira,Gujarat/Kutch,4220,1,-,SEAL:S,R/L,Y,Bull1,RAN,520-742-861,N,high,
+49,Dholavira,Gujarat/Kutch,4221,1,-,SEAL:S,R/L,Y,Bull1:U,SAN,740-781-226-741-740-590,Y,medium,jar with arrow tips: 781
+49,Dholavira,Gujarat/Kutch,4222,1,-,SEAL:S,R/L,N,-,-,000-615-000,N,medium,
+41,Chanhu-daro,Lower Indus,4816,1,C-36,POT:T:g,NR,Y,-,-,540,N,high,
+34,Bhirrana,Eastern Headwaters,5220,1,-,SEAL:S,R/L,Y,Bull1:II,None,520-463-510,Y,high,plain triangles without stalks: 463
+41,Chanhu-daro,Lower Indus,5258,1,C-19,SEAL:S,-,?,?,None,838,Y,high,line rises from bottom to middle: 838
+41,Chanhu-daro,Lower Indus,5271,1,C-91,POT:T:p,R/L,Y,None,None,740-177,N,medium,
+41,Chanhu-daro,Lower Indus,5272,1,C-94,MISC,R/L,Y,None,None,740-463-503,Y,high,plain triangles without stalks: 463
+41,Chanhu-daro,Lower Indus,5272,1,C-94,MISC,NR,Y,None,None,909,N,high,
+30,Amri,Lower Indus,5412,1,-,POT:T:g,R/L,N,-,-,000-000-416,Y,high,two-tier comb: 416
+30,Amri,Lower Indus,5413,1,-,POT:T:g,R/L,?,-,-,515-851,N,high,
+30,Amri,Lower Indus,5414,1,Ai-1,POT:T:g,NR,Y,-,-,515,N,high,
+30,Amri,Lower Indus,5415,1,Ai-2,POT:T:g,NR,Y,-,-,480,Y,medium,symmetric caret: 480
+42,Derawar Ther,Inter-Riverine,5419,1,-,POT:T:g,NR,Y,-,-,34,N,high,
+33,Banawali,Eastern Headwaters,5441,1,-,SEAL:S,R/L,Y,Scene,None,520-1,N,high,
+31,Bala-kot,Lower Indus,5542,1,-,POT:T:p,R/L,Y,-,-,820-33,N,high,
+33,Banawali,Eastern Headwaters,5567,1,-,SEAL:S,L/R,N,Scene,-,000-220-000-368-220-31,N,high,
