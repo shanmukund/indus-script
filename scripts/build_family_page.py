@@ -24,9 +24,15 @@ pairs = {}
 for r in csv.DictReader(open(LAB)):
     if r['valid'] == 'Y' and r['base'] and int(r['sign']) > 60 and int(r['base']) > 60:
         pairs[int(r['sign'])] = (int(r['base']), r['mark'], r['attached'], r['note'])
+def root_of(n):
+    seen = set()
+    while n in pairs and n not in seen:
+        seen.add(n)
+        n = pairs[n][0]
+    return n
 fam = defaultdict(list)
 for s, (b, m, a, n) in pairs.items():
-    fam[b].append(dict(s=s, m=m, w=WORDS.get(m, m), k='stroke' if m in STROKE else 'compound', a=a, n=freq.get(s, 0), note=n))
+    fam[root_of(s)].append(dict(s=s, via=b, m=m, w=WORDS.get(m, m), k='stroke' if m in STROKE else 'compound', a=a, n=freq.get(s, 0), note=n))
 imgs = {}
 for n in sorted(set(pairs) | set(fam)):
     p = os.path.join(SIG, 'sign_%03d.png' % n)
@@ -40,8 +46,8 @@ for n in sorted(set(pairs) | set(fam)):
     imgs[n] = 'data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode()
 data = []
 for b, forms in sorted(fam.items(), key=lambda x: (-len(x[1]), x[0])):
-    forms.sort(key=lambda f: (f['k'], f['m'], f['s']))
-    data.append(dict(b=b, n=freq.get(b, 0), parent=pairs.get(b, (None,))[0], forms=forms))
+    forms.sort(key=lambda f: (f['via'] != b, f['via'], f['s']))
+    data.append(dict(b=b, n=freq.get(b, 0), parent=None, forms=forms))
 stats = dict(families=len(data), forms=len(pairs),
              stroke=sum(1 for p in pairs.values() if p[1] in STROKE),
              compound=sum(1 for p in pairs.values() if p[1] not in STROKE))

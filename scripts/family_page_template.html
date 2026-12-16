@@ -31,9 +31,9 @@ header p{margin:12px 0 0;max-width:68ch;font-size:16px}
 </style>
 <header><div class="wrap">
 <h1>How the Indus signs were grouped into base + mark</h1>
-<p>Each card is one base sign (left) with every sign that was judged to be that base plus something added. Green tags are small strokes, the accent-like marks in your Tamil model. Orange tags are whole added elements (an object held, a frame, a doubled shape), which look more like building a new picture. Number under each sign = how often it occurs in the corpus.</p>
+<p>Each card is one whole family: its root sign (left) and every sign built from it, step by step. Under each sign, \u201cfrom\u201d names the simpler sign it adds to. Green tags are small strokes, the accent-like marks in your Tamil model. Orange tags are whole added elements (an object held, a frame, a doubled shape), which look more like building a new picture. Number under each sign = how often it occurs in the corpus.</p>
 <div class="figs">
-<div><b>{{families}}</b><span>base signs with marked forms</span></div>
+<div><b>{{families}}</b><span>families</span></div>
 <div><b>{{forms}}</b><span>marked forms</span></div>
 <div><b>{{stroke}}</b><span>small stroke marks</span></div>
 <div><b>{{compound}}</b><span>whole added elements</span></div>
@@ -95,7 +95,7 @@ function draw(){
     if(want&&!hitBase&&!hitForm) return '';
     shown++; forms+=fs.length;
     const id='b'+fm.b; if(!first) first=id;
-    return `<section class="fam" id="${id}"><div class="base${hitBase?' hit':''}"><span class="no">${fm.b}</span>${pic(fm.b)}<small>${fm.n} uses</small>${fm.parent?`<a href="#b${fm.parent}">itself from ${fm.parent}</a>`:''}</div><div class="forms">${fs.map(f=>`<div class="f ${f.k}${want&&String(f.s)===want?' hit':''}" title="${esc(f.note)}"><span class="no">${f.s}</span>${pic(f.s)}<span class="tag">${esc(f.w)}</span><small>${f.a==='N'?'free-standing':'touches base'} · ${f.n} uses</small></div>`).join('')}</div></section>`;
+    return `<section class="fam" id="${id}"><div class="base${hitBase?' hit':''}"><span class="no">${fm.b}</span>${pic(fm.b)}<small>${fm.n} uses</small>${fm.parent?`<a href="#b${fm.parent}">itself from ${fm.parent}</a>`:''}</div><div class="forms">${fs.map(f=>`<div class="f ${f.k}${want&&String(f.s)===want?' hit':''}" title="${esc(f.note)}"><span class="no">${f.s}</span>${pic(f.s)}<small>from ${f.via}</small><span class="tag">${esc(f.w)}</span><small>${f.a==='N'?'free-standing':'touches base'} · ${f.n} uses</small></div>`).join('')}</div></section>`;
   }).join('') || '<p>No family contains that sign.</p>';
   cnt.textContent=`${shown} families · ${forms} marked forms`;
 }
