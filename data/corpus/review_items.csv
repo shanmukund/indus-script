@@ -1,0 +1,344 @@
+kind,page,id,line,position,current,suggest,detail
+checker_sign,102,559,2,1,292,298,own 0.7853 best 0.9604 margin 0.1751
+checker_sign,106,588,1,3,472,470,own 0.7692 best 0.9467 margin 0.1775
+checker_sign,107,601,2,4,495,700,own 0.4376 best 0.5877 margin 0.1501
+checker_sign,107,605,1,1,304,300,own 0.751 best 0.9705 margin 0.2195
+checker_sign,108,622,1,3,472,470,own 0.7258 best 0.9354 margin 0.2096
+checker_sign,109,623,1,4,304,293,own 0.6564 best 0.9442 margin 0.2877
+checker_sign,113,656,1,2,805,806,own 0.8137 best 0.9698 margin 0.1561
+checker_sign,114,664,1,2,781,760,own 0.5599 best 0.9326 margin 0.3727
+checker_sign,115,672,2,2,781,760,own 0.5902 best 0.9511 margin 0.3609
+checker_sign,116,680,1,2,781,760,own 0.6145 best 0.971 margin 0.3565
+checker_sign,125,771,2,3,901,920,own 0.7467 best 0.9156 margin 0.1689
+checker_sign,127,787,1,3,003,570,own 0.5155 best 0.6891 margin 0.1736
+checker_sign,128,789,1,1,408,407,own 0.739 best 0.933 margin 0.194
+checker_sign,130,806,2,3,100,152,own 0.7898 best 0.9636 margin 0.1738
+checker_sign,133,835,1,3,003,721,own 0.5861 best 0.7544 margin 0.1683
+checker_sign,138,867,1,3,530,550,own 0.6221 best 0.861 margin 0.2389
+checker_sign,145,916,1,3,530,550,own 0.6027 best 0.822 margin 0.2193
+checker_sign,145,918,1,2,530,550,own 0.629 best 0.805 margin 0.176
+checker_sign,146,928,2,5,102,085,own 0.5931 best 0.9593 margin 0.3662
+checker_sign,158,1066,1,3,205,193,own 0.5563 best 0.8269 margin 0.2707
+checker_sign,158,1071,1,2,293,302,own 0.7042 best 0.9531 margin 0.249
+checker_sign,158,1071,1,5,146,125,own 0.6454 best 0.8964 margin 0.251
+checker_sign,159,1075,1,2,708,406,own 0.32 best 0.6096 margin 0.2896
+checker_sign,159,1079,1,2,550,530,own 0.6384 best 0.8793 margin 0.2408
+checker_sign,161,1109,1,2,407,406,own 0.6612 best 0.8501 margin 0.1889
+checker_sign,161,1109,1,5,407,406,own 0.6966 best 0.8627 margin 0.166
+checker_sign,161,1109,1,6,146,125,own 0.6583 best 0.9202 margin 0.2619
+checker_sign,161,1111,1,4,146,125,own 0.661 best 0.9303 margin 0.2693
+checker_sign,165,1164,1,3,003,721,own 0.471 best 0.7042 margin 0.2333
+checker_sign,168,1195,1,4,003,579,own 0.373 best 0.5642 margin 0.1912
+checker_sign,172,1241,2,4,102,101,own 0.5161 best 0.9446 margin 0.4285
+checker_sign,258,5564,1,2,032,911,own 0.6039 best 0.7768 margin 0.1728
+checker_sign,259,1879,1,2,267,269,own 0.7146 best 0.9292 margin 0.2146
+checker_sign,266,1965,1,1,900,510,own 0.0891 best 0.49 margin 0.4009
+checker_sign,275,1969,1,1,740,411,own 0.4821 best 0.7618 margin 0.2797
+checker_sign,275,1969,1,2,575,275,own 0.3933 best 0.5851 margin 0.1918
+checker_sign,275,1969,1,3,017,316,own 0.4139 best 0.7014 margin 0.2875
+checker_sign,275,5544,1,1,411,287,own 0.4125 best 0.5851 margin 0.1726
+checker_sign,276,1970,1,2,637,495,own 0.3046 best 0.6085 margin 0.3039
+checker_sign,276,1971,1,4,220,002,own 0.2558 best 0.4754 margin 0.2197
+checker_sign,276,1971,1,5,003,390,own 0.4873 best 0.8001 margin 0.3127
+checker_sign,276,1971,1,6,060,014,own 0.5219 best 0.7969 margin 0.275
+checker_sign,276,1971,1,7,840,039,own 0.3265 best 0.5833 margin 0.2568
+checker_sign,276,1971,1,8,416,411,own 0.5274 best 0.7052 margin 0.1778
+checker_sign,276,1972,1,5,850,223,own 0.3797 best 0.8021 margin 0.4224
+checker_sign,276,1972,1,6,001,012,own 0.3508 best 0.6693 margin 0.3186
+checker_sign,276,1972,1,7,111,020,own 0.3573 best 0.6169 margin 0.2596
+checker_sign,276,1972,1,8,003,240,own 0.5599 best 0.8425 margin 0.2826
+checker_sign,276,1973,1,5,632,081,own 0.1989 best 0.6338 margin 0.4348
+checker_sign,276,1974,1,1,033,850,own 0.283 best 0.8795 margin 0.5965
+checker_sign,276,5455,1,2,016,440,own 0.4039 best 0.6153 margin 0.2114
+checker_sign,276,5455,1,3,013,392,own 0.4117 best 0.7021 margin 0.2904
+checker_sign,276,5455,1,4,820,910,own 0.4075 best 0.7309 margin 0.3234
+checker_sign,277,5234,1,1,740,260,own 0.2788 best 0.5367 margin 0.2579
+checker_sign,277,5234,1,2,061,921,own 0.1919 best 0.5685 margin 0.3767
+checker_sign,277,5235,1,3,029,903,own 0.4462 best 0.7133 margin 0.2671
+checker_sign,277,5235,1,4,002,410,own 0.4135 best 0.6897 margin 0.2762
+checker_sign,277,5236,1,2,405,763,own 0.52 best 0.7111 margin 0.1911
+checker_sign,277,5236,1,3,590,029,own 0.3814 best 0.8567 margin 0.4753
+checker_sign,277,5236,1,4,060,002,own 0.6323 best 0.8607 margin 0.2284
+checker_sign,277,5236,1,5,146,281,own 0.5771 best 0.9088 margin 0.3317
+checker_sign,277,5505,1,1,480,036,own 0.4139 best 0.8532 margin 0.4393
+checker_sign,283,2035,1,2,625,041,own 0.5537 best 0.7949 margin 0.2412
+checker_sign,294,2153,1,1,831,440,own 0.1313 best 0.4004 margin 0.2691
+checker_sign,294,2153,1,2,413,033,own 0.7283 best 0.8946 margin 0.1663
+checker_sign,294,2153,1,3,840,126,own 0.3759 best 0.6098 margin 0.2339
+checker_sign,294,2153,1,4,091,784,own 0.4695 best 0.6488 margin 0.1793
+checker_sign,294,5442,1,2,742,817,own 0.4635 best 0.8145 margin 0.351
+checker_sign,294,5444,1,1,520,253,own 0.5495 best 0.7035 margin 0.154
+checker_sign,294,5444,1,2,013,896,own 0.4844 best 0.7669 margin 0.2825
+checker_sign,294,5508,1,2,700,036,own 0.471 best 0.7337 margin 0.2627
+checker_sign,294,5509,1,1,001,031,own 0.2587 best 0.4885 margin 0.2298
+checker_sign,294,5511,1,1,740,264,own 0.3304 best 0.5736 margin 0.2432
+checker_sign,301,2231,1,7,041,016,own 0.5358 best 0.8362 margin 0.3003
+checker_sign,312,2370,1,2,039,007,own 0.6174 best 0.7864 margin 0.169
+checker_sign,316,2421,1,1,892,223,own 0.4625 best 0.6374 margin 0.1749
+checker_sign,316,2422,1,2,408,407,own 0.7334 best 0.9309 margin 0.1975
+checker_sign,318,2443,1,4,003,575,own 0.3833 best 0.5476 margin 0.1643
+checker_sign,328,2573,1,3,003,575,own 0.394 best 0.5612 margin 0.1673
+checker_sign,328,2576,1,4,060,014,own 0.4039 best 0.5626 margin 0.1587
+checker_sign,338,2720,1,1,297,298,own 0.6556 best 0.8915 margin 0.2359
+checker_sign,341,2750,1,3,277,278,own 0.5905 best 0.8907 margin 0.3002
+checker_sign,344,2789,1,6,003,826,own 0.3592 best 0.5943 margin 0.2351
+checker_sign,349,2844,6,1,169,791,own 0.6709 best 0.9047 margin 0.2339
+checker_sign,349,2849,3,2,900,891,own 0.2555 best 0.4557 margin 0.2002
+checker_sign,353,2896,1,3,003,570,own 0.4893 best 0.6445 margin 0.1552
+checker_sign,354,2908,1,2,625,041,own 0.5592 best 0.8125 margin 0.2532
+checker_sign,368,3070,1,2,035,018,own 0.7227 best 0.8756 margin 0.1529
+checker_sign,372,3119,1,5,297,298,own 0.6798 best 0.9173 margin 0.2376
+checker_sign,375,3164,1,3,740,742,own 0.6052 best 0.8975 margin 0.2923
+checker_sign,389,3350,1,1,032,014,own 0.4097 best 0.6032 margin 0.1935
+checker_sign,390,3374,1,4,408,407,own 0.7067 best 0.8744 margin 0.1678
+checker_sign,395,3437,1,1,408,407,own 0.7408 best 0.9409 margin 0.2001
+checker_sign,400,3496,1,2,267,269,own 0.7104 best 0.9283 margin 0.2179
+checker_sign,417,3709,2,2,483,482,own 0.6869 best 0.8943 margin 0.2074
+checker_sign,431,4012,1,1,625,041,own 0.5826 best 0.7626 margin 0.18
+checker_sign,435,5392,1,6,625,041,own 0.5483 best 0.764 margin 0.2157
+checker_sign,442,5254,1,1,500,039,own 0.3966 best 0.6465 margin 0.2499
+checker_sign,442,5255,1,1,700,750,own 0.6217 best 0.8115 margin 0.1897
+checker_sign,442,5405,1,4,820,390,own 0.4617 best 0.7199 margin 0.2582
+checker_sign,443,3863,1,1,160,740,own 0.2656 best 0.839 margin 0.5734
+checker_sign,443,3863,1,2,090,029,own 0.5772 best 0.884 margin 0.3067
+checker_sign,443,3863,1,3,055,220,own 0.4216 best 0.7222 margin 0.3007
+checker_sign,443,3863,1,4,060,216,own 0.6484 best 0.8494 margin 0.201
+checker_sign,443,3864,1,1,740,081,own 0.4092 best 0.6765 margin 0.2674
+checker_sign,443,3864,1,2,029,440,own 0.2625 best 0.6467 margin 0.3841
+checker_sign,443,3865,1,2,004,893,own 0.4637 best 0.656 margin 0.1923
+checker_sign,443,3866,1,2,892,705,own 0.4336 best 0.8156 margin 0.382
+checker_sign,443,3866,1,3,517,920,own 0.578 best 0.7455 margin 0.1675
+checker_sign,444,3867,1,1,527,400,own 0.2939 best 0.7576 margin 0.4637
+checker_sign,444,3867,1,2,554,740,own 0.3064 best 0.7983 margin 0.4919
+checker_sign,444,3867,1,5,060,436,own 0.4292 best 0.95 margin 0.5208
+checker_sign,444,3867,1,6,892,761,own 0.3375 best 0.6022 margin 0.2647
+checker_sign,444,3867,1,7,705,309,own 0.4769 best 0.7849 margin 0.308
+checker_sign,444,3868,1,1,130,761,own 0.3422 best 0.5875 margin 0.2453
+checker_sign,444,3868,1,3,820,033,own 0.5925 best 0.81 margin 0.2176
+checker_sign,444,3868,2,1,130,876,own 0.4575 best 0.6208 margin 0.1634
+checker_sign,444,3869,1,3,335,150,own 0.3077 best 0.7845 margin 0.4767
+checker_sign,444,3869,1,4,741,688,own 0.3323 best 0.5588 margin 0.2265
+checker_sign,444,4148,1,4,255,095,own 0.5879 best 0.8606 margin 0.2727
+checker_sign,444,4148,1,8,033,896,own 0.5204 best 0.7223 margin 0.2019
+checker_sign,444,4154,1,1,240,690,own 0.5345 best 0.7207 margin 0.1862
+checker_sign,444,4154,1,2,803,760,own 0.3735 best 0.5923 margin 0.2188
+checker_sign,444,4154,1,4,861,036,own 0.4165 best 0.6856 margin 0.2691
+checker_sign,444,4290,1,3,690,520,own 0.401 best 0.9428 margin 0.5418
+checker_sign,444,4290,1,4,436,900,own 0.4341 best 0.8972 margin 0.4631
+checker_sign,444,4290,1,5,255,073,own 0.5479 best 0.7173 margin 0.1693
+checker_sign,444,4290,2,2,033,250,own 0.3264 best 0.513 margin 0.1865
+checker_sign,445,1499,1,2,390,223,own 0.5026 best 0.8383 margin 0.3357
+checker_sign,445,5417,1,2,740,220,own 0.5123 best 0.7133 margin 0.2011
+checker_sign,445,5468,1,1,361,037,own 0.4789 best 0.7341 margin 0.2552
+checker_sign,445,5559,1,1,706,338,own 0.3541 best 0.5792 margin 0.2251
+checker_sign,445,5559,1,2,220,413,own 0.6169 best 0.835 margin 0.2181
+checker_sign,445,5560,1,5,741,223,own 0.3014 best 0.8169 margin 0.5155
+checker_sign,445,5560,1,7,920,220,own 0.5509 best 0.9016 margin 0.3508
+checker_sign,445,5561,1,1,400,300,own 0.3633 best 0.5681 margin 0.2048
+checker_sign,445,5561,1,2,520,727,own 0.4515 best 0.6276 margin 0.1761
+checker_sign,445,5562,1,2,220,900,own 0.3806 best 0.5904 margin 0.2098
+checker_sign,445,5563,1,1,382,405,own 0.3086 best 0.8221 margin 0.5135
+checker_sign,445,5563,1,2,520,390,own 0.527 best 0.9485 margin 0.4215
+checker_sign,446,3871,1,2,590,823,own 0.3902 best 0.6378 margin 0.2476
+checker_sign,446,3872,1,2,585,117,own 0.3718 best 0.5702 margin 0.1985
+checker_sign,446,3872,1,3,017,253,own 0.4374 best 0.6291 margin 0.1917
+checker_sign,446,3872,2,1,303,223,own 0.7481 best 0.9003 margin 0.1522
+checker_sign,446,3872,2,2,460,039,own 0.3561 best 0.518 margin 0.1619
+checker_sign,446,3872,3,2,877,585,own 0.4878 best 0.876 margin 0.3882
+checker_sign,446,3872,3,4,235,014,own 0.4504 best 0.745 margin 0.2946
+checker_sign,446,3873,1,1,400,204,own 0.5805 best 0.7706 margin 0.1901
+checker_sign,446,3873,1,2,226,138,own 0.3937 best 0.6183 margin 0.2246
+checker_sign,446,3873,1,3,415,413,own 0.5303 best 0.7902 margin 0.2599
+checker_sign,446,5539,1,1,455,226,own 0.3854 best 0.5687 margin 0.1833
+checker_sign,447,4173,1,3,002,014,own 0.3976 best 0.5859 margin 0.1883
+checker_sign,447,4173,1,4,278,220,own 0.5609 best 0.7873 margin 0.2264
+checker_sign,447,4173,1,5,595,055,own 0.4825 best 0.8141 margin 0.3317
+checker_sign,447,5229,1,4,091,906,own 0.3201 best 0.5701 margin 0.25
+checker_sign,447,5229,1,6,055,044,own 0.4982 best 0.8094 margin 0.3112
+checker_sign,448,3874,1,2,003,251,own 0.3348 best 0.6607 margin 0.3259
+checker_sign,448,5386,1,2,095,590,own 0.253 best 0.9619 margin 0.7089
+checker_sign,448,5553,1,2,861,037,own 0.458 best 0.7666 margin 0.3087
+checker_sign,448,5554,1,2,590,003,own 0.376 best 0.946 margin 0.5701
+checker_sign,448,5555,1,1,740,223,own 0.5287 best 0.9173 margin 0.3885
+checker_sign,450,5456,1,1,520,223,own 0.5179 best 0.7604 margin 0.2426
+checker_sign,450,5456,1,2,235,390,own 0.431 best 0.8657 margin 0.4347
+checker_sign,450,5456,1,3,220,065,own 0.435 best 0.7056 margin 0.2706
+checker_sign,450,5456,1,4,032,065,own 0.5361 best 0.7166 margin 0.1804
+checker_sign,451,3335,1,2,205,725,own 0.3821 best 0.5872 margin 0.2051
+checker_sign,451,3335,1,3,032,014,own 0.4722 best 0.689 margin 0.2168
+checker_sign,451,3335,1,4,002,442,own 0.5787 best 0.7621 margin 0.1833
+checker_sign,451,3335,1,6,590,066,own 0.4009 best 0.9467 margin 0.5458
+checker_sign,451,3886,1,1,002,391,own 0.4219 best 0.7832 margin 0.3613
+checker_sign,451,3886,1,2,095,070,own 0.666 best 0.916 margin 0.2499
+checker_sign,451,3887,1,2,603,034,own 0.4994 best 0.6946 margin 0.1952
+checker_sign,451,3887,1,3,091,762,own 0.3805 best 0.5672 margin 0.1867
+checker_sign,451,3888,1,1,090,216,own 0.6158 best 0.8411 margin 0.2253
+checker_sign,451,3889,1,1,740,104,own 0.5015 best 0.6967 margin 0.1952
+checker_sign,451,3889,1,2,740,055,own 0.4436 best 0.7464 margin 0.3028
+checker_sign,451,3889,1,3,001,012,own 0.3847 best 0.6617 margin 0.277
+checker_sign,451,3889,1,4,550,132,own 0.5214 best 0.7532 margin 0.2318
+checker_sign,451,3889,1,5,467,243,own 0.3687 best 0.6809 margin 0.3122
+checker_sign,451,5438,1,3,032,953,own 0.3218 best 0.5766 margin 0.2548
+checker_sign,453,3897,1,1,093,390,own 0.5847 best 0.9818 margin 0.3971
+checker_sign,453,3897,1,2,340,790,own 0.4006 best 0.7696 margin 0.369
+checker_sign,453,3897,1,3,924,900,own 0.5322 best 0.8128 margin 0.2806
+checker_sign,453,3897,1,4,220,900,own 0.4506 best 0.6289 margin 0.1783
+checker_sign,453,3898,1,2,004,145,own 0.4439 best 0.8684 margin 0.4245
+checker_sign,453,3898,1,3,328,725,own 0.3798 best 0.5675 margin 0.1877
+checker_sign,453,3898,1,4,001,031,own 0.4912 best 0.7084 margin 0.2172
+checker_sign,453,3898,1,5,803,036,own 0.5383 best 0.7565 margin 0.2182
+checker_sign,453,3898,1,6,415,223,own 0.5205 best 0.8689 margin 0.3483
+checker_sign,453,3899,1,4,090,727,own 0.4523 best 0.6223 margin 0.17
+checker_sign,453,3899,1,5,350,065,own 0.4165 best 0.6729 margin 0.2563
+checker_sign,453,5225,1,2,001,012,own 0.3206 best 0.6325 margin 0.3119
+checker_sign,453,5231,1,1,405,223,own 0.5249 best 0.7224 margin 0.1975
+checker_row,258,1875,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,258,1876,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,275,1968,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,276,4895,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,442,3861,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,442,3862,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,450,3884,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,450,3885,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,451,321,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,451,3118,1,,,,row not processed: alignment infeasible (count/width mismatch)
+checker_row,453,5557,1,,,,row not processed: alignment infeasible (count/width mismatch)
+805_806,104,571,1,2,805,806,own 0.8904 best 0.9592
+805_806,106,592,1,3,805,806,own 0.8866 best 0.9408
+805_806,107,603,1,2,805,805,own 0.9614 best 0.9614
+805_806,113,656,1,2,805,806,own 0.8137 best 0.9698
+805_806,122,745,1,3,806,806,own 0.9477 best 0.9477
+805_806,129,805,1,2,806,806,own 0.925 best 0.925
+805_806,130,809,1,2,806,806,own 0.9109 best 0.9109
+805_806,154,1020,1,7,805,803,own 0.8082 best 0.9109
+805_806,154,1022,1,3,805,806,own 0.8988 best 0.9367
+805_806,155,1034,1,3,805,806,own 0.8829 best 0.9346
+805_806,159,1080,1,8,805,806,own 0.8999 best 0.9315
+805_806,159,1081,1,7,805,806,own 0.8952 best 0.9239
+805_806,159,1082,1,5,805,806,own 0.8604 best 0.9513
+805_806,159,1085,1,4,805,806,own 0.8211 best 0.9259
+805_806,160,1087,1,2,805,806,own 0.8259 best 0.9729
+805_806,162,1117,1,2,806,806,own 0.9546 best 0.9546
+805_806,163,1135,1,2,806,806,own 0.9159 best 0.9159
+805_806,166,1169,1,5,806,806,own 0.9613 best 0.9613
+805_806,166,1171,1,7,806,806,own 0.9502 best 0.9502
+805_806,166,1173,1,2,806,806,own 0.9641 best 0.9641
+805_806,167,1176,1,4,806,806,own 0.9623 best 0.9623
+805_806,167,1184,1,2,806,806,own 0.9424 best 0.9424
+805_806,167,1186,1,3,806,806,own 0.9049 best 0.9049
+805_806,167,1187,1,2,806,806,own 0.9273 best 0.9273
+805_806,168,1193,1,2,806,806,own 0.9429 best 0.9429
+805_806,168,1195,1,2,806,806,own 0.9583 best 0.9583
+805_806,168,1199,1,2,806,806,own 0.9704 best 0.9704
+805_806,168,1201,2,3,806,806,own 0.9463 best 0.9463
+805_806,170,1222,1,3,806,806,own 0.9357 best 0.9357
+805_806,170,1223,1,2,806,806,own 0.9393 best 0.9393
+805_806,171,1235,1,6,806,806,own 0.9656 best 0.9656
+805_806,172,1239,1,3,806,806,own 0.9604 best 0.9604
+805_806,190,1401,1,5,806,806,own 0.8951 best 0.8951
+805_806,190,1407,1,5,806,806,own 0.9291 best 0.9291
+805_806,190,1410,1,2,806,806,own 0.953 best 0.953
+805_806,202,1564,1,6,806,803,own 0.922 best 0.9257
+805_806,202,1569,1,4,806,806,own 0.9537 best 0.9537
+805_806,203,1582,1,3,806,806,own 0.9585 best 0.9585
+805_806,203,1585,1,2,806,806,own 0.9459 best 0.9459
+805_806,203,1586,1,2,806,806,own 0.9656 best 0.9656
+805_806,203,1588,1,2,806,806,own 0.9244 best 0.9244
+805_806,204,1599,1,6,806,806,own 0.9587 best 0.9587
+805_806,204,1600,1,6,806,806,own 0.9365 best 0.9365
+805_806,207,1626,1,2,806,806,own 0.9082 best 0.9082
+805_806,207,1627,1,3,806,806,own 0.923 best 0.923
+805_806,207,1628,1,2,806,806,own 0.9377 best 0.9377
+805_806,207,1629,1,2,806,806,own 0.9191 best 0.9191
+805_806,208,1643,1,6,806,806,own 0.9538 best 0.9538
+805_806,208,1644,1,6,806,806,own 0.9644 best 0.9644
+805_806,208,1645,1,6,806,806,own 0.9484 best 0.9484
+805_806,208,1646,1,6,806,806,own 0.9656 best 0.9656
+805_806,208,1647,1,6,806,806,own 0.9615 best 0.9615
+805_806,237,2919,1,1,806,806,own 0.9525 best 0.9525
+805_806,241,3960,1,6,806,806,own 0.9625 best 0.9625
+805_806,241,3965,1,2,806,806,own 0.9393 best 0.9393
+805_806,241,3966,1,2,806,806,own 0.9298 best 0.9298
+805_806,256,5462,1,3,805,806,own 0.8802 best 0.9606
+805_806,280,1997,1,5,806,806,own 0.943 best 0.943
+805_806,283,2036,1,1,806,806,own 0.9674 best 0.9674
+805_806,283,2037,1,2,806,806,own 0.9306 best 0.9306
+805_806,298,2189,1,4,806,806,own 0.9357 best 0.9357
+805_806,300,2217,1,4,806,806,own 0.9327 best 0.9327
+805_806,300,2218,1,2,806,806,own 0.9639 best 0.9639
+805_806,301,2223,1,2,806,806,own 0.9622 best 0.9622
+805_806,301,2234,1,7,806,806,own 0.9508 best 0.9508
+805_806,305,2287,2,7,806,806,own 0.9477 best 0.9477
+805_806,307,2309,1,3,806,806,own 0.9429 best 0.9429
+805_806,318,2443,1,2,806,806,own 0.9639 best 0.9639
+805_806,321,2480,1,6,806,806,own 0.9447 best 0.9447
+805_806,324,2523,1,7,806,806,own 0.9438 best 0.9438
+805_806,325,2539,1,7,806,806,own 0.971 best 0.971
+805_806,326,2557,1,5,806,806,own 0.9551 best 0.9551
+805_806,326,2558,1,7,806,806,own 0.947 best 0.947
+805_806,336,2691,1,4,805,806,own 0.8466 best 0.9567
+805_806,337,2696,1,6,806,806,own 0.9646 best 0.9646
+805_806,337,2698,1,5,806,806,own 0.9397 best 0.9397
+805_806,350,2853,1,3,806,806,own 0.9622 best 0.9622
+805_806,350,2853,1,6,806,806,own 0.9638 best 0.9638
+805_806,350,2854,1,5,806,806,own 0.9554 best 0.9554
+805_806,350,2865,1,8,806,806,own 0.9659 best 0.9659
+805_806,351,2866,1,8,806,806,own 0.9394 best 0.9394
+805_806,351,2867,1,6,806,806,own 0.9625 best 0.9625
+805_806,352,2887,1,8,805,805,own 0.9182 best 0.9182
+805_806,352,2888,1,6,806,806,own 0.9309 best 0.9309
+805_806,352,2889,1,6,806,806,own 0.9218 best 0.9218
+805_806,353,2901,1,5,806,806,own 0.951 best 0.951
+805_806,353,2905,1,4,806,806,own 0.9512 best 0.9512
+805_806,357,2955,2,3,806,806,own 0.94 best 0.94
+805_806,358,2957,1,6,806,806,own 0.939 best 0.939
+805_806,360,2980,1,4,806,806,own 0.9281 best 0.9281
+805_806,360,2981,1,4,806,806,own 0.9512 best 0.9512
+805_806,366,3052,1,7,806,806,own 0.9307 best 0.9307
+805_806,366,3053,1,7,806,806,own 0.9447 best 0.9447
+805_806,366,3054,1,7,806,806,own 0.9393 best 0.9393
+805_806,366,3055,1,7,806,806,own 0.9481 best 0.9481
+805_806,366,3056,1,7,806,806,own 0.9442 best 0.9442
+805_806,367,3057,1,7,806,806,own 0.9458 best 0.9458
+805_806,367,3059,1,4,806,806,own 0.9422 best 0.9422
+805_806,367,3060,1,1,806,806,own 0.9397 best 0.9397
+805_806,367,3063,1,7,806,806,own 0.9476 best 0.9476
+805_806,367,3064,1,6,806,806,own 0.9449 best 0.9449
+805_806,368,3065,1,7,806,806,own 0.9458 best 0.9458
+805_806,372,3116,1,6,806,806,own 0.968 best 0.968
+805_806,372,3122,1,3,806,806,own 0.9491 best 0.9491
+805_806,376,3176,1,4,806,806,own 0.9137 best 0.9137
+805_806,377,3182,1,3,806,806,own 0.9448 best 0.9448
+805_806,386,3313,1,2,806,806,own 0.9411 best 0.9411
+805_806,386,3313,1,3,805,805,own 0.9589 best 0.9589
+805_806,394,3427,1,5,806,806,own 0.9477 best 0.9477
+805_806,407,3572,1,6,806,806,own 0.9394 best 0.9394
+805_806,408,3589,1,5,806,806,own 0.9645 best 0.9645
+805_806,408,3592,1,4,806,806,own 0.9487 best 0.9487
+805_806,409,3602,1,1,806,806,own 0.9133 best 0.9133
+805_806,409,3611,1,4,806,803,own 0.8953 best 0.9389
+805_806,410,3624,1,2,806,806,own 0.9507 best 0.9507
+805_806,411,3628,1,7,806,806,own 0.9301 best 0.9301
+805_806,411,3629,1,2,806,806,own 0.9542 best 0.9542
+805_806,411,3639,1,2,806,803,own 0.9198 best 0.9208
+805_806,417,3706,2,3,806,806,own 0.9549 best 0.9549
+805_806,419,3728,1,4,806,806,own 0.9284 best 0.9284
+805_806,419,3730,2,4,806,806,own 0.9298 best 0.9298
+805_806,422,3776,1,7,806,806,own 0.9506 best 0.9506
+805_806,423,3777,1,7,806,806,own 0.939 best 0.939
+805_806,423,3784,1,7,806,806,own 0.9397 best 0.9397
+805_806,423,3785,1,7,806,806,own 0.9482 best 0.9482
+805_806,423,3786,1,7,806,806,own 0.9309 best 0.9309
+805_806,424,3790,1,4,806,806,own 0.9428 best 0.9428
+805_806,425,3796,2,7,806,806,own 0.9458 best 0.9458
+805_806,431,4007,1,2,806,806,own 0.9585 best 0.9585
+805_806,433,4029,1,7,806,806,own 0.942 best 0.942
+manual,83,386,,,,,617 grid (verify changed)
+manual,98,498,,,,,125 vs 90-892 contact
+manual,366,3000,,,,,423 vs 424 compare with 3741
+manual,419,3741,,,,,423 vs 424 compare with 3000
+manual,367,3074,,,,,"glyph 2 top lines 4 legs, 297?"
+manual,271,5334,,,,,910 + 1 or 2 strokes (cf 3196)
+manual,78,319,,,,,900-1 low
+manual,99,505,,,,,805 vs 806 low
+manual,32,40,,,,,428 low
