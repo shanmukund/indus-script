@@ -1,0 +1,134 @@
+page,id,line,line_src,old_signs,new_signs,changed,confidence,reason
+102,559,2,2,292-350-892-590,298-350-892-590,Y,high,pos1 three nested chevrons with cap = 298 (checker right)
+106,588,1,1,158-000-472,158-000-470,Y,high,pos3 tines point right (horizontal E) = 470 (checker right)
+107,601,2,2,740-752-463-495-240-415,740-752-463-495-240-415,N,high,pos4 is hatched cone 495; checker mis-segmented the wide 463
+107,605,1,1,304-490-999-390-33-000,300-490-999-390-33-000,Y,medium,"pos1 narrow 2-line cap, 4 parallel legs = 300 (checker right); 33 includes stroke touching hatched block"
+108,622,1,1,158-838-472,158-838-470,Y,high,pos3 tines point right = 470 (checker right)
+109,623,1,1,405-3-2-304-360,405-3-2-293-360,Y,medium,pos4 outer and inner chevron joined at cap with short inner leg = 293 (checker right)
+113,656,1,1,798-805-820-388,798-805-820-388,N,high,pos2 comb tines point up = 805; checker wrong
+114,664,1,1,740-781-61-60-692,740-760-61-60-692,Y,high,"pos2 arms end in forks, no barbs = 760 (checker right)"
+115,672,2,2,740-781-840-799,740-760-840-799,Y,high,pos2 forked arms = 760 (checker right)
+116,680,1,1,740-781,740-760,Y,high,pos2 forked arms = 760 (checker right)
+125,771,2,2,408-817-901-2-861,408-817-920-2-861,Y,high,pos3 arc with small loop = 920 (checker right)
+127,787,1,1,408-4-3-817,405-4-3-817,Y,medium,"pos3 three short strokes confirmed (checker wrong, numeral); pos1 is right arm with twigs = 405 not 408 (found on inspection)"
+128,789,1,1,408-4-2-861,407-4-2-861,Y,high,"pos1 right arm hooked back, tines up-left = 407 (checker right)"
+130,806,2,2,400-740-100-240,400-740-152-240,Y,high,pos3 figure with comb horns over head = 152 (checker right)
+133,835,1,1,740-32-3-904,740-32-3-904,N,high,"three short strokes = 3 (checker wrong, numeral)"
+138,867,1,1,400-525-530-33-705-240,400-525-550-33-705-240,Y,high,pos3 X with hooked right tips = 550 (checker right)
+145,916,1,1,400-525-530-33-705-240,400-525-550-33-705-240,Y,high,pos3 hooked tips = 550 (checker right)
+145,918,1,1,60-530-000,60-550-000,Y,high,pos2 hooked tips = 550 (checker right)
+146,928,2,2,000-415-176-792-102,000-415-176-792-085,Y,high,"pos5 bare shaft with asterisk between brackets, no legs = 085 (checker right)"
+158,1066,1,1,920-706-205-384-32-920-140-902,920-706-193-384-32-920-140-902,Y,high,pos3 strokes above/below a ring with chevron at right = 193 (checker right)
+158,1071,1,1,820-293-596-18-146-381,820-302-596-18-125-381,Y,high,pos2 three-line cap = 302; pos5 arm joins straight-backed D with diagonal = 125 (checker right on both)
+159,1075,1,1,740-708-416-240-60-415-55-55,740-708-416-240-60-415-55-55,N,high,pos2 asymmetric jar with twig = 708; checker wrong
+159,1079,1,1,000-550-820,000-530-820,Y,high,"pos2 straight tips, no hooks = 530 (checker right)"
+161,1109,1,1,740-407-590-741-407-146,740-406-590-741-406-125,Y,high,"pos2,pos5 curved nested branches = 406; pos6 joined straight-backed D = 125 (checker right on all three)"
+161,1111,1,1,740-390-590-146-741-000-000,740-390-590-125-741-000-000,Y,high,pos4 arm joins straight-backed D = 125 (checker right)
+165,1164,1,1,407-16-3-861,407-16-3-861,N,high,"three short strokes = 3 (checker wrong, numeral)"
+168,1195,1,1,154-806-467-3-817,154-806-467-3-817,N,high,"three short strokes = 3 (checker wrong, numeral)"
+172,1241,2,2,740-100-176-102,740-100-176-101,Y,high,pos4 both brackets bow right = 101 (checker right)
+258,5564,1,1,000-32-705,000-32-705,N,high,"ink matches (one 18px block, two full strokes, plain-shaft jar); checker read the wrong row (page 258 rows out of order)"
+259,1879,1,1,36-267-140-2-741-60-920,36-269-140-2-741-60-920,Y,high,pos2 fish without double shaft = 269 (checker right)
+266,1965,1,1,900-000,913-000,Y,medium,"pos1 is a single arch opening down = 913 (low-res list), not 900; checker's 510 wrong"
+275,1969,1,1,740-575-17,740-575-17,N,high,ink matches; numeral 4 over 3 = 17 by pixel columns; checker read wrong row
+275,5544,1,1,411-956,411-956,N,high,ink matches; checker read wrong row
+276,1970,1,1,000-637-240,000-637-240,N,high,ink matches; checker read wrong row
+276,1971,1,1,740-390-590-220-3-60-840-416,740-390-590-220-3-60-840-416,N,high,ink matches; checker read wrong row
+276,1972,1,1,31-220-000-741-850-1-111-3,31-220-000-741-850-1-111-3,N,high,ink matches; checker read wrong row
+276,1973,1,1,000-552-920-000-632,000-552-920-000-632,N,high,"ink matches (552 mirror pair, 920 loop arc, single blocks); checker read wrong row"
+276,1974,1,1,33-95,33-95,N,high,three full strokes by pixel columns; checker read wrong row
+276,5455,1,1,390-16-13-820,390-16-13-820,N,high,"ink matches (3 over 3 thin, 2 over 1 bold); checker read wrong row"
+277,5234,1,1,740-61,740-61,N,high,ink matches; checker read wrong row
+277,5235,1,1,740-32-29-2-281,740-32-29-2-281,N,high,ink matches; checker read wrong row
+277,5236,1,1,740-405-590-60-146,740-405-590-60-146,N,high,ink matches (146 arc without straight back); checker read wrong row
+277,5505,1,1,480,480,N,high,ink matches; checker read wrong row
+283,2035,1,1,31-625-000,31-625-000,N,high,plain square 625 with no inner stroke; checker wrong
+294,2153,1,1,831-413-840-91,831-413-840-91,N,high,ink matches; checker read wrong row
+294,5442,1,1,740-742,740-742,N,high,ink matches; checker read wrong row
+294,5444,1,1,520-13,520-13,N,high,ink matches; checker read wrong row
+294,5508,1,1,000-700-32,000-700-32,N,high,ink matches; checker read wrong row
+294,5509,1,1,1-900-839,1-900-839,N,high,first stroke is short (top only) = 1; checker read wrong row
+294,5511,1,1,740-000,740-000,N,high,ink matches; checker read wrong row
+301,2231,1,1,125-435-255-2-286-220-41-455-33-590,125-435-255-2-286-220-41-455-33-590,N,medium,"pos7 is a stroke pair with two short centre dashes; nearest chart sign 41, not a 3-over-3 numeral; checker wrong"
+312,2370,1,1,913-39-151-803,913-39-151-803,N,high,nine full strokes by pixel columns = 39; checker wrong
+316,2421,1,1,892-17-645-2-817,898-17-645-2-817,Y,medium,"pos1 is the mirror form (straight back on right, diagonal from top-left) = 898 per low-res list, not 892; checker's 223 wrong (mirror pair)"
+316,2422,1,1,740-408-590-31-752-33-705-220-415-798-2-861,740-407-590-31-752-33-705-220-415-798-2-861,Y,high,"pos2 right arm hooked back, tines up-left = 407 (checker right)"
+318,2443,1,1,154-806-474-3-820,154-806-474-3-820,N,high,three short strokes by pixel columns; checker wrong
+328,2573,1,1,617-831-3-302-840-32,617-831-3-302-840-32,N,high,two 3x5 grids = 617; three short strokes by pixel columns; checker wrong
+328,2576,1,1,390-820-463-60-368-920,390-820-463-60-368-920,N,high,"pos4 is the hooked stroke 60, not a numeral; checker wrong"
+338,2720,1,1,297-350-590-32-900-853,298-350-590-32-900-853,Y,high,"pos1 wide cap, inner chevron splits into two legs = 298 (checker right)"
+341,2750,1,1,740-365-277-61,740-365-278-61,Y,medium,pos3 stem leaves the lower right of the hatched head and the foot hooks right = 278 (checker right; mirror pair)
+344,2789,1,1,565-740-798-235-233-3-269-632,565-740-798-235-233-3-269-632,N,high,three short strokes; checker wrong
+349,2844,6,6,169,169,N,high,two ovals joined by a bar = 169; checker wrong
+349,2849,3,3,1-900,1-899,Y,high,"arc bows left ""("" = 899, not 900 "")""; checker's 891 wrong"
+353,2896,1,1,617-142-3-820,617-142-3-820,N,high,two 3x5 grids = 617; three short strokes; checker wrong
+354,2908,1,1,31-625-140-220-415,31-625-140-220-415,N,high,plain square 625 (no inner stroke); checker wrong
+368,3070,1,1,740-35,740-35,N,high,five full-height strokes = 35; checker wrong
+372,3119,1,1,740-798-231-2-297-460-32,740-798-231-2-298-460-32,Y,medium,"pos5 wide cap, inner chevron splits into two legs = 298 (checker right)"
+375,3164,1,1,226-491-740-705-575,226-491-742-705-575,Y,high,pos3 jar has two short strokes between the arms = 742 (checker right)
+389,3350,1,1,32-550-3,32-550-3,N,high,"two full strokes, hooked-tip 550, three short strokes; checker wrong"
+390,3374,1,1,617-142-1-408-371,617-142-1-407-371,Y,high,pos4 right arm hooked back with tines up-left = 407 (checker right); grids are 3x5 pairs = 617
+395,3437,1,1,408-4-2-861,407-4-2-861,Y,high,"pos1 right arm hooked back, tines up-left = 407 (checker right)"
+400,3496,1,1,740-267-140-2,740-269-140-2,Y,high,pos2 fish without double shaft = 269 (checker right)
+417,3709,2,2,740-483-803-745-450-575,740-482-803-745-450-575,Y,high,"pos2 symmetric apex, bands cross below a closed top = 482 (checker right)"
+431,4012,1,1,625-140,625-140,N,high,plain square 625; checker wrong
+435,5392,1,1,4-740-000-503-000-625,4-740-000-503-000-625,N,high,"ink matches (four short strokes, single ~18px blocks, plain square); checker wrong"
+442,5254,1,1,500,500,N,high,ink matches; checker read wrong row (page 442 rows out of order)
+442,5255,1,1,700,700,N,high,ink matches; checker read wrong row
+442,5405,1,1,000-374-000-820,000-374-000-820,N,high,ink matches; checker read wrong row
+443,3863,1,1,160-90-55-60-190,160-90-55-60-190,N,high,ink matches (3 rows of 4 strokes = 55); checker read wrong row
+443,3864,1,1,740-29-220-000,740-29-220-000,N,high,ink matches; checker read wrong row
+443,3865,1,1,405-4,405-4,N,high,"ink matches (right arm with twigs = 405, four short strokes); checker read wrong row"
+443,3866,1,1,740-892-517,740-892-517,N,high,ink matches; checker read wrong row
+444,3867,1,1,527-554-000-000-60-892-705,527-554-000-000-60-892-705,N,high,ink matches (hatching ~37px = two blocks); checker read wrong row
+444,3868,1,1,130-32-820,130-32-820,N,high,ink matches; checker read wrong row
+444,3868,2,2,130-32-820,130-32-820,N,high,ink matches; checker read wrong row
+444,3869,1,1,740-760-335-741-60-920,740-760-335-741-60-920,N,high,ink matches; checker read wrong row
+444,4148,1,1,740-690-435-255-2-267-000-33,740-690-435-255-2-267-000-33,N,high,ink matches (435 orientation checked against drawing); checker read wrong row
+444,4154,1,1,240-803-2-861,240-803-2-861,N,high,ink matches; checker read wrong row
+444,4290,1,1,400-740-690-436-255,400-740-690-436-255,N,high,ink matches (436 orientation checked); checker read wrong row
+444,4290,2,2,700-33,700-33,N,high,ink matches (three full strokes); checker read wrong row
+445,1499,1,1,390-390,390-390,N,high,ink matches; checker read wrong row (page 445 rows out of order)
+445,5417,1,1,000-740,000-740,N,high,ink matches; checker read wrong row
+445,5468,1,1,361-2-000-317-688,361-2-000-317-688,N,high,ink matches; checker read wrong row
+445,5559,1,1,706-220,706-220,N,high,ink matches (shaft ends in small oval = 706); checker read wrong row
+445,5560,1,1,000-100-415-240-741-60-920,000-100-415-240-741-60-920,N,high,ink matches; checker read wrong row
+445,5561,1,1,400-520-000,400-520-000,N,high,ink matches; checker read wrong row
+445,5562,1,1,000-220,000-220,N,high,ink matches; checker read wrong row
+445,5563,1,1,382-520,382-520,N,high,ink matches; checker read wrong row
+446,3871,1,1,000-590-220-33,000-590-220-33,N,high,ink matches; checker read wrong row
+446,3872,1,1,740-585-17,740-585-17,N,high,ink matches (4 over 3 = 17); checker read wrong row
+446,3872,2,2,303-460-000,303-460-000,N,high,ink matches; checker read wrong row
+446,3872,3,3,740-877-32-235,740-877-32-235,N,high,ink matches; checker read wrong row
+446,3873,1,1,400-226-415,400-226-415,N,high,ink matches; checker read wrong row
+446,5539,1,1,455,455,N,high,ink matches; checker read wrong row
+447,4173,1,1,392-4-2-278-595,392-4-2-278-595,N,high,ink matches (278 orientation checked); checker read wrong row
+447,5229,1,1,31-93-1-91-220-55,31-93-1-91-220-55,N,high,ink matches (3 rows of 4 = 55); checker read wrong row
+448,3874,1,1,426-3,426-3,N,high,ink matches; checker read wrong row (page 448 rows out of order)
+448,5386,1,1,000-95,000-95,N,high,ink matches; checker read wrong row
+448,5553,1,1,392-861,392-861,N,high,ink matches; checker read wrong row
+448,5554,1,1,000-590,000-590,N,high,ink matches; checker read wrong row
+448,5555,1,1,740-000,740-000,N,high,ink matches; checker read wrong row
+450,5456,1,1,520-235-220-32,520-235-220-32,N,high,ink matches; checker read wrong row (page 450 rows out of order)
+451,3335,1,1,740-205-32-2-390-590-32,740-205-32-2-390-590-32,N,high,ink matches; checker read wrong row (page 451 rows out of order)
+451,3886,1,1,2-95-000,2-95-000,N,high,ink matches; checker read wrong row
+451,3887,1,1,000-603-91-190,000-603-91-190,N,high,ink matches; checker read wrong row
+451,3888,1,1,90-55-000-132-32,90-55-000-132-32,N,high,ink matches (4 columns x 3 rows = 55 by pixel columns); checker read wrong row
+451,3889,1,1,740-740-1-550-467,740-740-1-550-467,N,high,ink matches; checker read wrong row
+451,5438,1,1,740-000-32-000,740-000-32-000-000,Y,medium,final hatched area is ~38px wide = two eroded blocks (first block ~17px); checker read wrong row
+453,3897,1,1,93-340-924-220-528,93-340-924-220-528,N,high,ink matches; checker read wrong row (page 453 rows out of order)
+453,3898,1,1,2-4-328-1-803-415,2-4-328-1-803-415,N,high,ink matches; checker read wrong row
+453,3899,1,1,000-000-4-90-350,000-000-4-90-350,N,high,"ink matches (two blocks ~36px, four short strokes); checker read wrong row"
+453,5225,1,1,000-1-000-90-000,000-1-000-90-000,N,high,ink matches (short stroke touching block counts); checker read wrong row
+453,5231,1,1,405-90,405-90,N,high,ink matches; checker read wrong row
+258,1875,1,1,740-803-233-2-817,740-803-233-2-817,N,high,ink matches; row-fit failure was the checker reading the wrong row (page 258 rows out of order)
+258,1876,1,1,400-740-776-495,400-740-776-495,N,high,ink matches; checker read wrong row
+275,1968,1,1,215-1-480-306-813-33-60-413-346-706,215-1-480-306-813-33-60-413-346-706,N,high,"ink matches (three full strokes then 60, by pixel columns); checker read wrong row"
+276,4895,1,1,354-1-405-840-626-416-220-415-798-745,354-1-405-840-626-416-220-415-798-745,N,high,ink matches; checker read wrong row
+442,3861,1,1,220-416-220-415-741-000,220-416-220-415-741-000,N,high,ink matches; checker read wrong row
+442,3862,1,1,740-176-741-440-405,740-176-741-440-405,N,high,ink matches (pos5 twigs on right arm = 405); checker read wrong row
+450,3884,1,1,390-4-2-705-127,390-4-2-705-127,N,high,ink matches; checker read wrong row
+450,3885,1,1,000-220-390-440-384,000-220-390-440-384,N,high,ink matches; checker read wrong row
+451,321,1,1,90-740-103-741-66,90-740-103-741-66,N,high,ink matches; checker read wrong row
+451,3118,1,1,520-70-255-832-220-3-853,520-70-255-832-220-3-853,N,high,ink matches (shaft rises above arms = 70); checker read wrong row
+453,5557,1,1,145-139-000-000,145-139-000-000,N,high,ink matches (hatching ~36px = two blocks); checker read wrong row
