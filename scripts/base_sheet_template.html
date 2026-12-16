@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indus base signs</title>
+<meta name="claude:search" content="A single sheet of the Indus script base signs with every added stroke and mark stripped away: the root of each sign family plus the signs that never take a mark. Sort by sign number or by how often each occurs. Numerals listed separately.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0f0d);--ink:light-dark(#0b0b10,#e8efe9);--soft:light-dark(#5b6168,#9aa7a0);--line:light-dark(#e3e6e8,#24302a);--band:#00a862;--mist:light-dark(#eafaf2,#0f2219);--acc:light-dark(#c2410c,#fb923c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+img.g{display:block;height:56px;width:auto;mix-blend-mode:multiply}
+:root[data-theme=dark] img.g{filter:invert(1);mix-blend-mode:screen}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) img.g{filter:invert(1);mix-blend-mode:screen}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#fff;padding:26px 0 22px}
+header h1{font-size:clamp(30px,5vw,46px)}
+header p{margin:10px 0 0;max-width:70ch}
+.figs{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:16px}
+.figs b{display:block;font:500 30px/1 "Space Grotesk",sans-serif}.figs span{font-size:14px}
+</style>
+<header><div class="wrap">
+<h1>The base signs, all marks stripped</h1>
+<p>Every sign here is a root: no added tick, stroke, cap, frame or held object. Green-edged signs head a family of marked forms (the number in green). The others never appear with an added mark in the chart. Uses = occurrences in the corpus.</p>
+<div class="figs">
+<div><b>{{bases}}</b><span>base signs</span></div>
+<div><b>{{withfam}}</b><span>with marked forms</span></div>
+<div><b>{{alone}}</b><span>never marked</span></div>
+<div><b>{{numerals}}</b><span>numerals, listed apart</span></div>
+</div>
+</div></header>
+<style>
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar button{font:inherit;font-size:15px;min-height:44px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;padding:16px 0}
+.c{border:1px solid var(--line);border-radius:10px;padding:6px;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+.c.fam{border:2px solid var(--band);background:var(--mist)}
+.c b{font-size:14px}.c small{font-size:13px;color:var(--soft)}
+.c .k{color:light-dark(#00703f,#5ee0a0);font-size:13px;font-weight:600}
+.missing{height:56px;width:44px;border:1px dashed var(--line);border-radius:6px;display:grid;place-items:center;font-size:12px;color:var(--soft)}
+h2{font-size:26px;margin-top:22px}
+footer{color:var(--soft);font-size:14px;padding:8px 0 40px}
+</style>
+<div class="bar"><div class="wrap">
+<button id="s-num" aria-pressed="true">By sign number</button>
+<button id="s-use" aria-pressed="false">Most used first</button>
+<button id="s-fam" aria-pressed="false">Family heads only</button>
+</div></div>
+<main class="wrap">
+<div class="grid" id="g"></div>
+<h2>Numerals (stroke counts)</h2>
+<div class="grid" id="nums"></div>
+</main>
+<footer class="wrap">Drawings: Bryan Wells sign chart, numbered as in Fuls, Corpus of Indus Inscriptions. Families as in the approved grouping, with the fish joined into one family. Signs with no drawing in the chart are shown as numbers.</footer>
+<script>
+{
+const R=__ROWS__, N=__NUMS__;
+const card=r=>`<div class="c${r.fam?' fam':''}"><b>${r.s}</b>${r.i?`<img class="g" src="${r.i}" alt="sign ${r.s}" loading="lazy">`:'<div class="missing">no drawing</div>'}${r.fam?`<span class="k">+${r.fam} marked</span>`:''}<small>${r.n} uses</small></div>`;
+const g=document.getElementById('g');
+let mode='num';
+function draw(){
+  let L=R.slice();
+  if(mode==='use')L.sort((a,b)=>b.n-a.n||a.s-b.s);
+  if(mode==='fam')L=L.filter(r=>r.fam).sort((a,b)=>b.fam-a.fam||a.s-b.s);
+  g.innerHTML=L.map(card).join('');
+}
+document.getElementById('nums').innerHTML=N.map(card).join('');
+for(const [id,m] of [['s-num','num'],['s-use','use'],['s-fam','fam']])
+  document.getElementById(id).addEventListener('click',()=>{mode=m;for(const b of document.querySelectorAll('.bar button'))b.setAttribute('aria-pressed',b.id===id);draw();});
+draw();
+}
+</script>
+</body>
+</html>
