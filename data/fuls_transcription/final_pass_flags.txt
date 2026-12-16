@@ -12,3 +12,4 @@ KEY: adjudicator found the book prints the SAME drawings as the Wells chart: cor
 - 401 vs 400-400 (3360, 3499, 2222): spacing ambiguous; harmonise in final pass.
 - Chevron family 292/293/297: extra leg = 297; re-check agreed rows.
 - 435 vs 436 zigzag: adjudication 388-402 found 435 each time; re-check agreed rows.
+- 910 corner-tick rule (adj 373-387): an extra short stroke beside 910's corner tick = numeral 1. Re-check Kalibangan K-419 (id 5334, p271), agreed as 740-910-2-000, probably 740-910-1-000.

@@ -1,0 +1,18 @@
+book_page,id,line_index,signs_A,signs_B,final_signs,confidence,note
+377,3186,1,520-920-320-220-415,520-920-324-220-415,520-920-320-220-415,high,box empty with splayed inner legs = 320; no verticals inside box
+378,3196,1,740-910-740-621,740-910-2-740-621,740-910-1-740-621,medium,"910 ticks single except one extra short top stroke right of it (L-56 910 shows single tick); counted as numeral 1, not 2"
+378,3198,1,368-390-709,368-390-710,368-390-710,high,right branch carries forked tip as in 710 (font list match)
+379,3220,1,740-55-000,740-55-000-000,740-55-000-000,medium,hatched area is two standard block widths (36px vs 18px single)
+381,3239,1,226-240-2-000,226-241-2-000,226-240-2-000,high,"only three tick columns; middle ticks belong to 226, armed fish has no ticks = 240"
+383,3268,1,740-575-17-60-220-65-374,740-575-16-60-220-65-374,740-575-17-60-220-65-374,high,numeral 4 over 3 strokes = 17
+383,3272,1,740-7-503,740-6-503,740-7-503,high,seven strokes in one row = 7
+384,3282,1,520-32-705-231-60-550,520-33-705-231-60-550,520-33-705-231-60-550,high,three full-height strokes after arrow = 33
+384,3291,1,617-16,615-615-16,617-16,high,two 3x5 grids side by side = 617 (rule); numeral 3 over 3 = 16
+385,3299,1,892-70-590-494-520-231-368-861,892-70-590-495-520-231-368-861,892-70-590-495-520-231-368-861,high,three inner bars plus base = 495
+385,3301,1,151-31-90-32-505,151-97-31-1-505,151-31-90-32-1-505,medium,strokes 25px apart do not enclose man as 97 glyph does (19px in 3312); long-armed man 90; pair 5px apart = 32; separate short top tick before 505 = 1
+385,3303,1,621-32-407,621-46,621-46,high,three strokes with branch on third = 46; 621 box
+386,3311,1,520-920-320-220-415,520-920-324-220-415,520-920-320-220-415,high,"empty box, splayed inner legs = 320"
+386,3313,1,400-806-805,400-805-805,400-806-805,medium,"first oval tines point right (806), second fan upward (805)"
+387,3328,1,740-390-590-741-821,740-390-590-741-820-820,740-390-590-741-821,high,two joined spoked ovals = single sign 821
+387,3329,1,526-555-235-2-861,526-550-235-2-861,526-555-235-2-861,high,extra short parallel stroke at lower right of X = 555
+387,3330,1,740-920-320,740-920-324,740-920-320,high,"empty box, splayed inner legs = 320"
