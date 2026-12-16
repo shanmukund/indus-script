@@ -12,10 +12,10 @@ import numpy as np
 import cv2
 from numpy.lib.stride_tricks import sliding_window_view as swv
 
-TR = '/home/claude/transcribe'
-OUT = '/home/claude/signcheck'
-MANIFEST = TR + '/manifest_101_453.json'
-SIGNDIR = TR + '/signs_hr'
+TR = os.environ.get('SIGNCHECK_TR', '/home/claude/transcribe')
+OUT = os.environ.get('SIGNCHECK_OUT', '/home/claude/signcheck')
+MANIFEST = '/home/claude/transcribe/manifest_101_453.json'
+SIGNDIR = '/home/claude/transcribe/signs_hr'
 
 # ---- frozen settings (tuned only on agreed rows of pages 177-236) ----
 CONFIG = dict(
