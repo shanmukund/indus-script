@@ -16,3 +16,5 @@ KEY: adjudicator found the book prints the SAME drawings as the Wells chart: cor
 - 617 sweep candidates (adj 418-432): 3778-3781, 3782 line 2, 3818, 3735 (p423 grids look 3x5).
 - 423 vs 424: ID 3000 (adj 358-372) read 423-3-1-900-740-690-435-255; ID 3741 (adj 418-432) read 424 for the same text. Compare both glyphs side by side.
 - 3074: 297 chosen for a glyph with 2 top lines and 4 legs; recheck.
+- 3693: reader B said 3x4 grids; adjudicator measured 3x5 twice and coded 617. Confirm in the 617 sweep.
+- 401 vs 400-400 also 3559 line 2.
