@@ -10,6 +10,11 @@ from PIL import Image
 LAB, COR, SIG, OUT = sys.argv[1:5]
 MERGES = sys.argv[5] if len(sys.argv) > 5 else None
 NEW = sys.argv[6] if len(sys.argv) > 6 else None
+BEH = sys.argv[7] if len(sys.argv) > 7 else None
+beh = {}
+if BEH:
+    for r in csv.DictReader(open(BEH)):
+        beh[int(r['sign'])] = r['best_pct'] if r['status'] == 'tested' else ''
 newset = set()
 WORDS = {'tick_inside': 'one tick inside', 'ticks_inside': 'ticks inside', 'tick_outside': 'tick beside',
          'ticks_around': 'ticks around', 'cap': 'cap or roof', 'crossing': 'crossing lines',
@@ -47,7 +52,7 @@ def root_of(n):
     return n
 fam = defaultdict(list)
 for s, (b, m, a, n) in pairs.items():
-    fam[root_of(s)].append(dict(s=s, via=b, m=m, w=WORDS.get(m, m), k='redrawn' if m == 'form_variant' else ('stroke' if m in STROKE else 'compound'), u='unsure' in (n or '').lower(), nw=s in newset, a=a, n=freq.get(s, 0), note=n))
+    fam[root_of(s)].append(dict(s=s, via=b, m=m, w=WORDS.get(m, m), k='redrawn' if m == 'form_variant' else ('stroke' if m in STROKE else 'compound'), u='unsure' in (n or '').lower(), nw=s in newset, bp=(float(beh[s]) if beh.get(s) else ''), a=a, n=freq.get(s, 0), note=n))
 imgs = {}
 for n in sorted(set(pairs) | set(fam)):
     p = os.path.join(SIG, 'sign_%03d.png' % n)

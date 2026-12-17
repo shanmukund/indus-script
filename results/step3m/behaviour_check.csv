@@ -1,0 +1,552 @@
+sign,base,root,n_sign,n_base,n_root,sim_base,pct_base,sim_root,pct_root,best_pct,status,source
+62,61,61,2,97,97,,,,,,too rare to test,family_new_links.csv
+63,61,61,8,97,97,,,,,,too rare to test,family_new_links.csv
+68,67,67,1,7,7,,,,,,too rare to test,family_new_links.csv
+69,70,70,0,42,42,,,,,,too rare to test,family_labels.csv
+71,70,70,4,42,42,,,,,,too rare to test,family_labels.csv
+72,70,70,14,42,42,0.805,1.0,0.805,1.0,1.0,tested,family_labels.csv
+75,515,70,1,13,42,,,,,,too rare to test,family_labels.csv
+81,80,80,3,1,1,,,,,,too rare to test,family_labels.csv
+82,80,80,2,1,1,,,,,,too rare to test,family_labels.csv
+83,80,80,1,1,1,,,,,,too rare to test,family_labels.csv
+84,80,80,1,1,1,,,,,,too rare to test,family_labels.csv
+85,80,80,1,1,1,,,,,,too rare to test,family_labels.csv
+91,90,90,22,185,185,0.005,0.5,0.005,0.5,0.5,tested,family_labels.csv
+93,90,90,7,185,185,,,,,,too rare to test,family_labels.csv
+94,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+95,90,90,28,185,185,0.078,0.875,0.078,0.875,0.875,tested,family_labels.csv
+96,90,90,0,185,185,,,,,,too rare to test,family_new_links.csv
+97,90,90,20,185,185,0.059,0.625,0.059,0.625,0.625,tested,family_labels.csv
+98,90,90,8,185,185,,,,,,too rare to test,family_labels.csv
+99,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+100,90,90,135,185,185,0.016,0.625,0.016,0.625,0.625,tested,family_labels.csv
+101,100,90,6,135,185,,,,,,too rare to test,family_labels.csv
+102,100,90,1,135,185,,,,,,too rare to test,family_labels.csv
+103,100,90,5,135,185,,,,,,too rare to test,family_labels.csv
+104,90,90,22,185,185,0.006,0.625,0.006,0.625,0.625,tested,family_labels.csv
+105,90,90,5,185,185,,,,,,too rare to test,family_labels.csv
+106,90,90,1,185,185,,,,,,too rare to test,family_labels.csv
+107,95,90,1,28,185,,,,,,too rare to test,family_labels.csv
+110,111,90,0,15,185,,,,,,too rare to test,family_new_links.csv
+111,90,90,15,185,185,0.013,0.125,0.013,0.125,0.125,tested,family_labels.csv
+112,111,90,1,15,185,,,,,,too rare to test,family_labels.csv
+113,90,90,0,185,185,,,,,,too rare to test,family_labels.csv
+115,111,90,1,15,185,,,,,,too rare to test,family_labels.csv
+117,90,90,1,185,185,,,,,,too rare to test,family_labels.csv
+118,90,90,3,185,185,,,,,,too rare to test,family_labels.csv
+119,90,90,1,185,185,,,,,,too rare to test,family_labels.csv
+121,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+122,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+123,91,90,1,22,185,,,,,,too rare to test,family_new_links.csv
+125,90,90,58,185,185,0.039,0.25,0.039,0.25,0.25,tested,family_labels.csv
+126,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+127,91,90,2,22,185,,,,,,too rare to test,family_labels.csv
+128,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+129,128,90,1,2,185,,,,,,too rare to test,family_new_links.csv
+130,90,90,15,185,185,0.022,0.625,0.022,0.625,0.625,tested,family_labels.csv
+131,132,90,1,5,185,,,,,,too rare to test,family_labels.csv
+132,95,90,5,28,185,,,,,,too rare to test,family_labels.csv
+133,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+134,133,90,3,2,185,,,,,,too rare to test,family_labels.csv
+135,90,90,0,185,185,,,,,,too rare to test,family_labels.csv
+136,90,90,9,185,185,,,,,,too rare to test,family_labels.csv
+137,90,90,14,185,185,0.123,0.75,0.123,0.75,0.75,tested,family_labels.csv
+138,137,90,1,14,185,,,,,,too rare to test,family_labels.csv
+139,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+140,90,90,105,185,185,0.188,0.875,0.188,0.875,0.875,tested,family_new_links.csv
+141,140,90,1,105,185,,,,,,too rare to test,family_new_links.csv
+142,90,90,79,185,185,0.049,0.5,0.049,0.5,0.5,tested,family_labels.csv
+143,142,90,4,79,185,,,,,,too rare to test,family_labels.csv
+144,142,90,1,79,185,,,,,,too rare to test,family_labels.csv
+145,90,90,2,185,185,,,,,,too rare to test,family_labels.csv
+146,90,90,4,185,185,,,,,,too rare to test,family_labels.csv
+147,142,90,0,79,185,,,,,,too rare to test,family_labels.csv
+150,90,90,6,185,185,,,,,,too rare to test,family_labels.csv
+151,90,90,87,185,185,0.632,1.0,0.632,1.0,1.0,tested,family_extra_applied.csv
+152,90,90,1,185,185,,,,,,too rare to test,family_labels.csv
+153,152,90,5,1,185,,,,,,too rare to test,family_labels.csv
+154,152,90,69,1,185,,,0.029,0.75,0.75,tested,family_labels.csv
+155,151,90,9,87,185,,,,,,too rare to test,family_new_links.csv
+156,154,90,73,69,185,0.596,1.0,0.064,0.75,1.0,tested,family_labels.csv
+157,151,90,2,87,185,,,,,,too rare to test,family_new_links.csv
+158,152,90,39,1,185,,,0.096,0.75,0.75,tested,family_new_links.csv
+159,151,90,6,87,185,,,,,,too rare to test,family_new_links.csv
+160,90,90,5,185,185,,,,,,too rare to test,family_labels.csv
+161,151,90,12,87,185,0.625,1.0,0.223,1.0,1.0,tested,family_new_links.csv
+166,165,165,1,30,30,,,,,,too rare to test,family_labels.csv
+169,791,790,0,2,54,,,,,,too rare to test,family_labels.csv
+170,791,790,1,2,54,,,,,,too rare to test,family_labels.csv
+171,169,790,26,0,54,,,0.004,0.25,0.25,tested,family_labels.csv
+176,175,175,209,25,25,0.289,0.75,0.289,0.75,0.75,tested,family_labels.csv
+177,176,175,3,209,25,,,,,,too rare to test,family_new_links.csv
+178,176,175,2,209,25,,,,,,too rare to test,family_new_links.csv
+191,190,190,2,11,11,,,,,,too rare to test,family_labels.csv
+192,190,190,3,11,11,,,,,,too rare to test,family_labels.csv
+193,190,190,3,11,11,,,,,,too rare to test,family_new_links.csv
+195,190,190,2,11,11,,,,,,too rare to test,family_new_links.csv
+201,200,200,5,5,5,,,,,,too rare to test,family_labels.csv
+202,200,200,4,5,5,,,,,,too rare to test,family_labels.csv
+203,200,200,1,5,5,,,,,,too rare to test,family_labels.csv
+204,200,200,8,5,5,,,,,,too rare to test,family_labels.csv
+205,207,200,2,1,5,,,,,,too rare to test,family_new_links.csv
+206,207,200,1,1,5,,,,,,too rare to test,family_labels.csv
+207,200,200,1,5,5,,,,,,too rare to test,family_labels.csv
+208,207,200,1,1,5,,,,,,too rare to test,family_new_links.csv
+209,207,200,1,1,5,,,,,,too rare to test,family_new_links.csv
+216,215,215,4,10,10,,,,,,too rare to test,family_labels.csv
+217,215,215,2,10,10,,,,,,too rare to test,family_labels.csv
+219,220,220,0,461,461,,,,,,too rare to test,family_labels.csv
+221,220,220,6,461,461,,,,,,too rare to test,family_labels.csv
+222,221,220,17,6,461,,,0.371,0.75,0.75,tested,family_labels.csv
+223,220,220,0,461,461,,,,,,too rare to test,family_labels.csv
+224,220,220,3,461,461,,,,,,too rare to test,family_extra_applied.csv
+225,220,220,1,461,461,,,,,,too rare to test,family_extra_applied.csv
+226,220,220,39,461,461,0.617,1.0,0.617,1.0,1.0,tested,family_labels.csv
+227,220,220,2,461,461,,,,,,too rare to test,family_labels.csv
+228,227,220,1,2,461,,,,,,too rare to test,family_labels.csv
+229,220,220,3,461,461,,,,,,too rare to test,family_labels.csv
+230,220,220,1,461,461,,,,,,too rare to test,family_labels.csv
+231,220,220,92,461,461,0.446,1.0,0.446,1.0,1.0,tested,family_labels.csv
+232,226,220,8,39,461,,,,,,too rare to test,family_labels.csv
+233,220,220,189,461,461,0.445,1.0,0.445,1.0,1.0,tested,family_labels.csv
+234,226,220,6,39,461,,,,,,too rare to test,family_labels.csv
+235,220,220,247,461,461,0.316,0.875,0.316,0.875,0.875,tested,family_labels.csv
+236,235,220,25,247,461,0.452,1.0,0.156,0.75,1.0,tested,family_labels.csv
+237,226,220,0,39,461,,,,,,too rare to test,family_extra_applied.csv
+240,220,220,345,461,461,0.457,1.0,0.457,1.0,1.0,tested,family_labels.csv
+241,226,220,12,39,461,0.169,0.875,0.147,0.875,0.875,tested,family_labels.csv
+242,240,220,4,345,461,,,,,,too rare to test,family_labels.csv
+243,235,220,12,247,461,0.041,0.5,0.033,0.5,0.5,tested,family_extra_applied.csv
+244,220,220,5,461,461,,,,,,too rare to test,family_extra_applied.csv
+250,220,220,9,461,461,,,,,,too rare to test,family_extra_applied.csv
+251,250,220,1,9,461,,,,,,too rare to test,family_labels.csv
+252,250,220,7,9,461,,,,,,too rare to test,family_extra_applied.csv
+253,252,220,1,7,461,,,,,,too rare to test,family_extra_applied.csv
+255,220,220,134,461,461,0.136,1.0,0.136,1.0,1.0,tested,family_extra_applied.csv
+256,255,220,1,134,461,,,,,,too rare to test,family_labels.csv
+257,256,220,9,1,461,,,,,,too rare to test,family_extra_applied.csv
+261,260,260,0,10,10,,,,,,too rare to test,family_labels.csv
+262,266,266,2,1,1,,,,,,too rare to test,family_new_links.csv
+263,266,266,6,1,1,,,,,,too rare to test,family_new_links.csv
+264,266,266,3,1,1,,,,,,too rare to test,family_new_links.csv
+265,264,266,1,3,1,,,,,,too rare to test,family_new_links.csv
+267,266,266,7,1,1,,,,,,too rare to test,family_labels.csv
+268,266,266,4,1,1,,,,,,too rare to test,family_new_links.csv
+269,267,266,11,7,1,,,,,,too rare to test,family_new_links.csv
+272,268,266,4,4,1,,,,,,too rare to test,family_labels.csv
+276,275,275,1,1,1,,,,,,too rare to test,family_new_links.csv
+277,275,275,2,1,1,,,,,,too rare to test,family_new_links.csv
+278,277,275,3,2,1,,,,,,too rare to test,family_new_links.csv
+280,277,275,1,2,1,,,,,,too rare to test,family_new_links.csv
+281,280,275,1,1,1,,,,,,too rare to test,family_new_links.csv
+286,285,285,5,5,5,,,,,,too rare to test,family_new_links.csv
+287,285,285,2,5,5,,,,,,too rare to test,family_new_links.csv
+291,290,290,2,1,1,,,,,,too rare to test,family_labels.csv
+292,290,290,4,1,1,,,,,,too rare to test,family_new_links.csv
+293,292,290,3,4,1,,,,,,too rare to test,family_labels.csv
+294,290,290,2,1,1,,,,,,too rare to test,family_new_links.csv
+295,290,290,1,1,1,,,,,,too rare to test,family_labels.csv
+296,301,290,3,1,1,,,,,,too rare to test,family_labels.csv
+297,299,290,16,1,1,,,,,,too rare to test,family_labels.csv
+298,292,290,5,4,1,,,,,,too rare to test,family_labels.csv
+299,290,290,1,1,1,,,,,,too rare to test,family_new_links.csv
+300,299,290,5,1,1,,,,,,too rare to test,family_new_links.csv
+301,299,290,1,1,1,,,,,,too rare to test,family_new_links.csv
+302,297,290,2,16,1,,,,,,too rare to test,family_labels.csv
+303,297,290,3,16,1,,,,,,too rare to test,family_labels.csv
+304,296,290,2,3,1,,,,,,too rare to test,family_labels.csv
+305,297,290,0,16,1,,,,,,too rare to test,family_labels.csv
+306,297,290,1,16,1,,,,,,too rare to test,family_labels.csv
+307,290,290,2,1,1,,,,,,too rare to test,family_new_links.csv
+308,295,290,3,1,1,,,,,,too rare to test,family_labels.csv
+316,315,315,2,11,11,,,,,,too rare to test,family_new_links.csv
+317,315,315,12,11,11,0.04,0.625,0.04,0.625,0.625,tested,family_labels.csv
+318,315,315,13,11,11,0.011,0.875,0.011,0.875,0.875,tested,family_labels.csv
+319,315,315,4,11,11,,,,,,too rare to test,family_labels.csv
+320,322,315,21,5,11,,,0.082,1.0,1.0,tested,family_new_links.csv
+321,320,315,15,21,11,0.0,0.0,0.0,0.0,,too rare to test,family_labels.csv
+322,318,315,5,13,11,,,,,,too rare to test,family_new_links.csv
+323,322,315,6,5,11,,,,,,too rare to test,family_labels.csv
+324,319,315,2,4,11,,,,,,too rare to test,family_new_links.csv
+325,322,315,1,5,11,,,,,,too rare to test,family_labels.csv
+326,330,315,6,3,11,,,,,,too rare to test,family_new_links.csv
+327,326,315,1,6,11,,,,,,too rare to test,family_new_links.csv
+329,328,328,1,2,2,,,,,,too rare to test,family_labels.csv
+330,318,315,3,13,11,,,,,,too rare to test,family_labels.csv
+337,336,336,13,11,11,0.789,1.0,0.789,1.0,1.0,tested,family_labels.csv
+338,336,336,1,11,11,,,,,,too rare to test,family_labels.csv
+341,342,340,0,1,1,,,,,,too rare to test,family_new_links.csv
+342,340,340,1,1,1,,,,,,too rare to test,family_labels.csv
+343,342,340,2,1,1,,,,,,too rare to test,family_labels.csv
+344,343,340,1,2,1,,,,,,too rare to test,family_new_links.csv
+345,343,340,3,2,1,,,,,,too rare to test,family_new_links.csv
+346,340,340,6,1,1,,,,,,too rare to test,family_new_links.csv
+347,341,340,10,0,1,,,,,,too rare to test,family_new_links.csv
+348,341,340,1,0,1,,,,,,too rare to test,family_new_links.csv
+352,350,350,5,48,48,,,,,,too rare to test,family_new_links.csv
+360,315,315,10,11,11,0.157,1.0,0.157,1.0,1.0,tested,family_labels.csv
+361,360,315,3,10,11,,,,,,too rare to test,family_labels.csv
+365,65,65,16,15,15,0.092,0.875,0.092,0.875,0.875,tested,family_labels.csv
+368,367,367,115,2,2,,,,,,too rare to test,family_new_links.csv
+371,370,370,11,10,10,0.597,1.0,0.597,1.0,1.0,tested,family_labels.csv
+375,374,374,2,15,15,,,,,,too rare to test,family_labels.csv
+376,370,370,0,10,10,,,,,,too rare to test,family_new_links.csv
+381,380,380,1,12,12,,,,,,too rare to test,family_labels.csv
+382,380,380,19,12,12,0.049,0.625,0.049,0.625,0.625,tested,family_labels.csv
+383,482,480,0,40,38,,,,,,too rare to test,family_labels.csv
+385,384,384,1,32,32,,,,,,too rare to test,family_new_links.csv
+388,384,384,57,32,32,0.87,1.0,0.87,1.0,1.0,tested,family_labels.csv
+389,390,390,0,276,276,,,,,,too rare to test,family_labels.csv
+391,392,390,10,6,276,,,0.016,0.5,0.5,tested,family_new_links.csv
+392,390,390,6,276,276,,,,,,too rare to test,family_new_links.csv
+393,390,390,1,276,276,,,,,,too rare to test,family_new_links.csv
+394,390,390,1,276,276,,,,,,too rare to test,family_labels.csv
+399,402,400,0,1,483,,,,,,too rare to test,family_labels.csv
+401,400,400,7,483,483,,,,,,too rare to test,family_labels.csv
+402,400,400,1,483,483,,,,,,too rare to test,family_new_links.csv
+404,394,390,1,1,276,,,,,,too rare to test,family_new_links.csv
+405,64,64,84,13,13,0.053,0.625,0.053,0.625,0.625,tested,family_labels.csv
+406,405,64,12,84,13,0.417,1.0,0.09,0.625,1.0,tested,family_labels.csv
+407,405,64,171,84,13,0.424,1.0,0.157,0.75,1.0,tested,family_new_links.csv
+408,407,64,8,171,13,,,,,,too rare to test,family_labels.csv
+410,65,65,3,15,15,,,,,,too rare to test,family_labels.csv
+412,411,411,1,8,8,,,,,,too rare to test,family_new_links.csv
+416,415,415,49,172,172,0.438,1.0,0.438,1.0,1.0,tested,family_labels.csv
+417,415,415,9,172,172,,,,,,too rare to test,family_labels.csv
+418,416,415,1,49,172,,,,,,too rare to test,family_labels.csv
+421,420,420,5,4,4,,,,,,too rare to test,family_labels.csv
+422,421,420,9,5,4,,,,,,too rare to test,family_labels.csv
+423,421,420,6,5,4,,,,,,too rare to test,family_labels.csv
+424,420,420,2,4,4,,,,,,too rare to test,family_new_links.csv
+425,420,420,2,4,4,,,,,,too rare to test,family_new_links.csv
+426,420,420,5,4,4,,,,,,too rare to test,family_labels.csv
+427,426,420,1,5,4,,,,,,too rare to test,family_labels.csv
+428,420,420,1,4,4,,,,,,too rare to test,family_labels.csv
+429,426,420,1,5,4,,,,,,too rare to test,family_labels.csv
+430,426,420,1,5,4,,,,,,too rare to test,family_labels.csv
+436,435,435,16,75,75,0.957,1.0,0.957,1.0,1.0,tested,family_new_links.csv
+441,440,440,2,46,46,,,,,,too rare to test,family_labels.csv
+442,440,440,4,46,46,,,,,,too rare to test,family_new_links.csv
+443,440,440,4,46,46,,,,,,too rare to test,family_labels.csv
+444,440,440,2,46,46,,,,,,too rare to test,family_labels.csv
+451,450,450,1,2,2,,,,,,too rare to test,family_new_links.csv
+452,450,450,2,2,2,,,,,,too rare to test,family_new_links.csv
+453,451,450,1,1,2,,,,,,too rare to test,family_new_links.csv
+454,452,450,1,2,2,,,,,,too rare to test,family_new_links.csv
+456,455,455,5,42,42,,,,,,too rare to test,family_labels.csv
+457,455,455,1,42,42,,,,,,too rare to test,family_labels.csv
+458,455,455,1,42,42,,,,,,too rare to test,family_labels.csv
+461,460,460,1,48,48,,,,,,too rare to test,family_new_links.csv
+463,460,460,16,48,48,0.824,1.0,0.824,1.0,1.0,tested,family_new_links.csv
+466,465,465,1,6,6,,,,,,too rare to test,family_labels.csv
+467,465,465,8,6,6,,,,,,too rare to test,family_new_links.csv
+468,467,465,9,8,6,,,,,,too rare to test,family_labels.csv
+469,465,465,3,6,6,,,,,,too rare to test,family_new_links.csv
+470,465,465,4,6,6,,,,,,too rare to test,family_new_links.csv
+471,469,465,1,3,6,,,,,,too rare to test,family_labels.csv
+472,465,465,3,6,6,,,,,,too rare to test,family_new_links.csv
+473,465,465,2,6,6,,,,,,too rare to test,family_new_links.csv
+474,465,465,2,6,6,,,,,,too rare to test,family_new_links.csv
+475,465,465,2,6,6,,,,,,too rare to test,family_new_links.csv
+479,480,480,0,38,38,,,,,,too rare to test,family_labels.csv
+481,480,480,1,38,38,,,,,,too rare to test,family_labels.csv
+482,480,480,40,38,38,0.007,0.5,0.007,0.5,0.5,tested,family_new_links.csv
+483,482,480,3,40,38,,,,,,too rare to test,family_new_links.csv
+484,482,480,14,40,38,0.008,0.375,0.122,1.0,1.0,tested,family_labels.csv
+491,490,490,16,2,2,,,,,,too rare to test,family_labels.csv
+492,490,490,1,2,2,,,,,,too rare to test,family_labels.csv
+493,491,490,1,16,2,,,,,,too rare to test,family_labels.csv
+494,492,490,2,1,2,,,,,,too rare to test,family_labels.csv
+495,493,490,28,1,2,,,,,,too rare to test,family_labels.csv
+501,500,500,31,23,23,0.002,0.875,0.002,0.875,0.875,tested,family_labels.csv
+502,500,500,4,23,23,,,,,,too rare to test,family_labels.csv
+503,500,500,81,23,23,0.024,0.375,0.024,0.375,0.375,tested,family_new_links.csv
+504,503,500,11,81,23,0.035,0.625,0.018,0.625,0.625,tested,family_new_links.csv
+505,504,500,1,11,23,,,,,,too rare to test,family_new_links.csv
+506,504,500,0,11,23,,,,,,too rare to test,family_new_links.csv
+511,510,510,10,13,13,0.185,1.0,0.185,1.0,1.0,tested,family_labels.csv
+512,511,510,1,10,13,,,,,,too rare to test,family_labels.csv
+513,511,510,3,10,13,,,,,,too rare to test,family_labels.csv
+514,510,510,1,13,13,,,,,,too rare to test,family_new_links.csv
+515,70,70,13,42,42,0.372,1.0,0.372,1.0,1.0,tested,family_new_links.csv
+516,70,70,3,42,42,,,,,,too rare to test,family_labels.csv
+517,70,70,2,42,42,,,,,,too rare to test,family_labels.csv
+518,517,70,7,2,42,,,,,,too rare to test,family_labels.csv
+519,69,70,12,0,42,,,0.07,0.625,0.625,tested,family_new_links.csv
+520,70,70,311,42,42,0.166,1.0,0.166,1.0,1.0,tested,family_new_links.csv
+521,520,70,6,311,42,,,,,,too rare to test,family_labels.csv
+526,525,525,12,11,11,0.66,1.0,0.66,1.0,1.0,tested,family_labels.csv
+527,526,525,64,12,11,0.952,1.0,0.746,1.0,1.0,tested,family_new_links.csv
+531,530,530,5,14,14,,,,,,too rare to test,family_labels.csv
+532,530,530,1,14,14,,,,,,too rare to test,family_labels.csv
+533,530,530,2,14,14,,,,,,too rare to test,family_labels.csv
+534,530,530,3,14,14,,,,,,too rare to test,family_labels.csv
+535,534,530,1,3,14,,,,,,too rare to test,family_new_links.csv
+540,530,530,13,14,14,0.0,0.0,0.0,0.0,,too rare to test,family_labels.csv
+541,540,530,2,13,14,,,,,,too rare to test,family_labels.csv
+542,540,530,1,13,14,,,,,,too rare to test,family_labels.csv
+543,540,530,4,13,14,,,,,,too rare to test,family_labels.csv
+544,543,530,2,4,14,,,,,,too rare to test,family_labels.csv
+545,544,530,10,2,14,,,0.105,0.75,0.75,tested,family_labels.csv
+546,543,530,1,4,14,,,,,,too rare to test,family_labels.csv
+547,540,530,1,13,14,,,,,,too rare to test,family_new_links.csv
+550,530,530,127,14,14,0.083,0.875,0.083,0.875,0.875,tested,family_labels.csv
+551,550,530,7,127,14,,,,,,too rare to test,family_new_links.csv
+552,551,530,4,7,14,,,,,,too rare to test,family_labels.csv
+554,530,530,15,14,14,0.0,0.0,0.0,0.0,,too rare to test,family_labels.csv
+555,550,530,15,127,14,0.707,1.0,0.015,0.5,1.0,tested,family_labels.csv
+556,550,530,9,127,14,,,,,,too rare to test,family_labels.csv
+560,550,530,4,127,14,,,,,,too rare to test,family_labels.csv
+561,560,530,2,4,14,,,,,,too rare to test,family_new_links.csv
+562,561,530,0,2,14,,,,,,too rare to test,family_labels.csv
+563,550,530,1,127,14,,,,,,too rare to test,family_labels.csv
+564,530,530,6,14,14,,,,,,too rare to test,family_labels.csv
+565,532,530,14,1,14,,,0.231,0.875,0.875,tested,family_labels.csv
+571,570,570,1,2,2,,,,,,too rare to test,family_new_links.csv
+572,70,70,5,42,42,,,,,,too rare to test,family_labels.csv
+573,572,70,1,5,42,,,,,,too rare to test,family_new_links.csv
+576,575,575,1,77,77,,,,,,too rare to test,family_labels.csv
+577,575,575,1,77,77,,,,,,too rare to test,family_labels.csv
+578,575,575,5,77,77,,,,,,too rare to test,family_labels.csv
+579,578,575,2,5,77,,,,,,too rare to test,family_labels.csv
+585,576,575,58,1,77,,,0.543,1.0,1.0,tested,family_new_links.csv
+586,576,575,1,1,77,,,,,,too rare to test,family_new_links.csv
+591,590,590,0,222,222,,,,,,too rare to test,family_labels.csv
+592,590,590,9,222,222,,,,,,too rare to test,family_labels.csv
+593,590,590,1,222,222,,,,,,too rare to test,family_labels.csv
+595,590,590,47,222,222,0.046,0.5,0.046,0.5,0.5,tested,family_labels.csv
+596,595,590,1,47,222,,,,,,too rare to test,family_labels.csv
+597,595,590,11,47,222,0.057,1.0,0.149,1.0,1.0,tested,family_labels.csv
+599,600,600,1,5,5,,,,,,too rare to test,family_labels.csv
+601,600,600,1,5,5,,,,,,too rare to test,family_labels.csv
+602,600,600,1,5,5,,,,,,too rare to test,family_labels.csv
+603,600,600,7,5,5,,,,,,too rare to test,family_labels.csv
+604,603,600,4,7,5,,,,,,too rare to test,family_labels.csv
+605,604,600,16,4,5,,,,,,too rare to test,family_labels.csv
+606,625,600,1,9,5,,,,,,too rare to test,family_new_links.csv
+610,600,600,2,5,5,,,,,,too rare to test,family_new_links.csv
+611,590,590,5,222,222,,,,,,too rare to test,family_new_links.csv
+616,615,615,1,67,67,,,,,,too rare to test,family_new_links.csv
+617,615,615,77,67,67,0.024,0.375,0.024,0.375,0.375,tested,family_labels.csv
+620,600,600,1,5,5,,,,,,too rare to test,family_labels.csv
+621,620,600,17,1,5,,,,,,too rare to test,family_labels.csv
+622,620,600,1,1,5,,,,,,too rare to test,family_labels.csv
+623,621,600,1,17,5,,,,,,too rare to test,family_labels.csv
+625,600,600,9,5,5,,,,,,too rare to test,family_new_links.csv
+626,625,600,8,9,5,,,,,,too rare to test,family_labels.csv
+627,626,600,2,8,5,,,,,,too rare to test,family_labels.csv
+629,630,600,0,39,5,,,,,,too rare to test,family_new_links.csv
+630,625,600,39,9,5,,,,,,too rare to test,family_new_links.csv
+631,625,600,3,9,5,,,,,,too rare to test,family_labels.csv
+632,630,600,30,39,5,0.047,0.5,,,0.5,tested,family_labels.csv
+633,632,600,1,30,5,,,,,,too rare to test,family_labels.csv
+634,633,600,5,1,5,,,,,,too rare to test,family_labels.csv
+635,632,600,1,30,5,,,,,,too rare to test,family_labels.csv
+636,630,600,22,39,5,0.765,1.0,,,1.0,tested,family_labels.csv
+637,630,600,7,39,5,,,,,,too rare to test,family_labels.csv
+638,630,600,1,39,5,,,,,,too rare to test,family_labels.csv
+639,630,600,2,39,5,,,,,,too rare to test,family_labels.csv
+640,632,600,1,30,5,,,,,,too rare to test,family_labels.csv
+641,633,600,1,1,5,,,,,,too rare to test,family_labels.csv
+642,630,600,8,39,5,,,,,,too rare to test,family_labels.csv
+643,630,600,1,39,5,,,,,,too rare to test,family_new_links.csv
+646,645,645,1,25,25,,,,,,too rare to test,family_labels.csv
+647,645,645,1,25,25,,,,,,too rare to test,family_labels.csv
+678,645,645,2,25,25,,,,,,too rare to test,family_labels.csv
+679,645,645,17,25,25,0.023,0.5,0.023,0.5,0.5,tested,family_labels.csv
+680,645,645,2,25,25,,,,,,too rare to test,family_labels.csv
+681,679,645,4,17,25,,,,,,too rare to test,family_labels.csv
+682,681,645,1,4,25,,,,,,too rare to test,family_new_links.csv
+683,645,645,2,25,25,,,,,,too rare to test,family_labels.csv
+684,647,645,1,1,25,,,,,,too rare to test,family_labels.csv
+685,647,645,3,1,25,,,,,,too rare to test,family_labels.csv
+686,647,645,1,1,25,,,,,,too rare to test,family_labels.csv
+687,685,645,4,3,25,,,,,,too rare to test,family_labels.csv
+688,685,645,2,3,25,,,,,,too rare to test,family_labels.csv
+689,647,645,2,1,25,,,,,,too rare to test,family_labels.csv
+690,645,645,110,25,25,0.162,0.75,0.162,0.75,0.75,tested,family_new_links.csv
+692,645,645,76,25,25,0.02,0.625,0.02,0.625,0.625,tested,family_new_links.csv
+693,692,645,1,76,25,,,,,,too rare to test,family_labels.csv
+694,692,645,1,76,25,,,,,,too rare to test,family_labels.csv
+697,700,700,5,526,526,,,,,,too rare to test,family_labels.csv
+698,700,700,4,526,526,,,,,,too rare to test,family_labels.csv
+699,705,700,0,212,526,,,,,,too rare to test,family_labels.csv
+701,702,700,1,10,526,,,,,,too rare to test,family_new_links.csv
+702,700,700,10,526,526,0.036,0.5,0.036,0.5,0.5,tested,family_labels.csv
+703,702,700,11,10,526,0.367,1.0,0.01,0.375,1.0,tested,family_labels.csv
+704,705,700,6,212,526,,,,,,too rare to test,family_labels.csv
+705,700,700,212,526,526,0.149,1.0,0.149,1.0,1.0,tested,family_labels.csv
+706,705,700,99,212,526,0.957,1.0,0.15,1.0,1.0,tested,family_labels.csv
+707,705,700,1,212,526,,,,,,too rare to test,family_labels.csv
+708,709,700,1,1,526,,,,,,too rare to test,family_new_links.csv
+709,705,700,1,212,526,,,,,,too rare to test,family_new_links.csv
+710,709,700,5,1,526,,,,,,too rare to test,family_labels.csv
+711,700,700,21,526,526,0.099,1.0,0.099,1.0,1.0,tested,family_labels.csv
+712,700,700,4,526,526,,,,,,too rare to test,family_labels.csv
+716,700,700,3,526,526,,,,,,too rare to test,family_labels.csv
+717,716,700,53,3,526,,,0.047,0.375,0.375,tested,family_labels.csv
+722,700,700,1,526,526,,,,,,too rare to test,family_new_links.csv
+723,705,700,0,212,526,,,,,,too rare to test,family_new_links.csv
+726,725,725,0,1,1,,,,,,too rare to test,family_new_links.csv
+727,725,725,2,1,1,,,,,,too rare to test,family_new_links.csv
+728,80,80,1,1,1,,,,,,too rare to test,family_labels.csv
+729,727,725,1,2,1,,,,,,too rare to test,family_new_links.csv
+731,732,700,1,2,526,,,,,,too rare to test,family_new_links.csv
+732,700,700,2,526,526,,,,,,too rare to test,family_labels.csv
+733,705,700,0,212,526,,,,,,too rare to test,family_labels.csv
+734,732,700,1,2,526,,,,,,too rare to test,family_labels.csv
+735,734,700,1,1,526,,,,,,too rare to test,family_labels.csv
+736,733,700,4,0,526,,,,,,too rare to test,family_labels.csv
+740,700,700,1797,526,526,0.103,0.75,0.103,0.75,0.75,tested,family_labels.csv
+741,740,700,215,1797,526,0.105,1.0,0.051,0.875,1.0,tested,family_labels.csv
+742,741,700,49,215,526,0.638,1.0,0.017,0.125,1.0,tested,family_labels.csv
+743,700,700,2,526,526,,,,,,too rare to test,family_new_links.csv
+744,740,700,4,1797,526,,,,,,too rare to test,family_labels.csv
+745,741,700,27,215,526,0.437,1.0,0.029,0.5,1.0,tested,family_labels.csv
+746,744,700,9,4,526,,,,,,too rare to test,family_labels.csv
+747,740,700,7,1797,526,,,,,,too rare to test,family_new_links.csv
+748,742,700,1,49,526,,,,,,too rare to test,family_labels.csv
+749,740,700,2,1797,526,,,,,,too rare to test,family_new_links.csv
+750,700,700,2,526,526,,,,,,too rare to test,family_new_links.csv
+751,740,700,1,1797,526,,,,,,too rare to test,family_new_links.csv
+752,740,700,53,1797,526,0.033,0.625,0.012,0.5,0.625,tested,family_new_links.csv
+753,700,700,0,526,526,,,,,,too rare to test,family_new_links.csv
+759,760,700,1,134,526,,,,,,too rare to test,family_new_links.csv
+760,700,700,134,526,526,0.033,0.625,0.033,0.625,0.625,tested,family_new_links.csv
+761,700,700,1,526,526,,,,,,too rare to test,family_new_links.csv
+762,760,700,1,134,526,,,,,,too rare to test,family_labels.csv
+763,706,700,1,99,526,,,,,,too rare to test,family_labels.csv
+764,760,700,1,134,526,,,,,,too rare to test,family_labels.csv
+765,760,700,1,134,526,,,,,,too rare to test,family_labels.csv
+766,760,700,1,134,526,,,,,,too rare to test,family_new_links.csv
+767,700,700,2,526,526,,,,,,too rare to test,family_new_links.csv
+768,705,700,1,212,526,,,,,,too rare to test,family_labels.csv
+770,700,700,2,526,526,,,,,,too rare to test,family_new_links.csv
+772,416,415,9,49,172,,,,,,too rare to test,family_labels.csv
+773,772,415,8,9,172,,,,,,too rare to test,family_new_links.csv
+775,700,700,4,526,526,,,,,,too rare to test,family_labels.csv
+776,705,700,11,212,526,0.052,0.625,0.015,0.625,0.625,tested,family_labels.csv
+777,778,700,1,1,526,,,,,,too rare to test,family_labels.csv
+778,782,700,1,0,526,,,,,,too rare to test,family_new_links.csv
+780,700,700,1,526,526,,,,,,too rare to test,family_new_links.csv
+781,700,700,0,526,526,,,,,,too rare to test,family_new_links.csv
+782,781,700,0,0,526,,,,,,too rare to test,family_new_links.csv
+783,705,700,2,212,526,,,,,,too rare to test,family_new_links.csv
+784,783,700,1,2,526,,,,,,too rare to test,family_labels.csv
+785,700,700,2,526,526,,,,,,too rare to test,family_new_links.csv
+786,784,700,3,1,526,,,,,,too rare to test,family_new_links.csv
+791,790,790,2,54,54,,,,,,too rare to test,family_labels.csv
+792,791,790,12,2,54,,,0.29,0.75,0.75,tested,family_labels.csv
+793,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+794,790,790,12,54,54,0.124,0.375,0.124,0.375,0.375,tested,family_labels.csv
+795,790,790,2,54,54,,,,,,too rare to test,family_labels.csv
+796,795,790,1,2,54,,,,,,too rare to test,family_labels.csv
+797,790,790,3,54,54,,,,,,too rare to test,family_labels.csv
+798,797,790,149,3,54,,,0.206,0.75,0.75,tested,family_new_links.csv
+799,797,790,4,3,54,,,,,,too rare to test,family_new_links.csv
+801,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+803,790,790,130,54,54,0.182,0.75,0.182,0.75,0.75,tested,family_labels.csv
+804,803,790,8,130,54,,,,,,too rare to test,family_labels.csv
+805,790,790,3,54,54,,,,,,too rare to test,family_labels.csv
+806,790,790,133,54,54,0.055,0.75,0.055,0.75,0.75,tested,family_labels.csv
+807,806,790,3,133,54,,,,,,too rare to test,family_labels.csv
+808,790,790,8,54,54,,,,,,too rare to test,family_labels.csv
+809,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+810,790,790,2,54,54,,,,,,too rare to test,family_labels.csv
+811,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+812,790,790,9,54,54,,,,,,too rare to test,family_labels.csv
+813,790,790,2,54,54,,,,,,too rare to test,family_labels.csv
+814,790,790,2,54,54,,,,,,too rare to test,family_labels.csv
+815,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+816,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+817,790,790,211,54,54,0.083,0.875,0.083,0.875,0.875,tested,family_labels.csv
+820,837,790,244,0,54,,,0.095,0.875,0.875,tested,family_labels.csv
+821,791,790,3,2,54,,,,,,too rare to test,family_labels.csv
+822,820,790,1,244,54,,,,,,too rare to test,family_labels.csv
+823,810,790,1,2,54,,,,,,too rare to test,family_labels.csv
+824,790,790,28,54,54,0.119,1.0,0.119,1.0,1.0,tested,family_labels.csv
+825,790,790,5,54,54,,,,,,too rare to test,family_labels.csv
+826,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+827,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+828,790,790,2,54,54,,,,,,too rare to test,family_labels.csv
+829,828,790,4,2,54,,,,,,too rare to test,family_labels.csv
+830,832,790,1,43,54,,,,,,too rare to test,family_labels.csv
+831,790,790,17,54,54,0.097,0.625,0.097,0.625,0.625,tested,family_labels.csv
+832,790,790,43,54,54,0.158,0.875,0.158,0.875,0.875,tested,family_labels.csv
+833,831,790,1,17,54,,,,,,too rare to test,family_labels.csv
+834,832,790,2,43,54,,,,,,too rare to test,family_labels.csv
+835,790,790,1,54,54,,,,,,too rare to test,family_labels.csv
+836,790,790,2,54,54,,,,,,too rare to test,family_labels.csv
+837,790,790,0,54,54,,,,,,too rare to test,family_labels.csv
+838,790,790,17,54,54,0.085,0.625,0.085,0.625,0.625,tested,family_labels.csv
+839,790,790,1,54,54,,,,,,too rare to test,family_new_links.csv
+840,791,790,120,2,54,,,0.172,0.75,0.75,tested,family_new_links.csv
+841,840,790,0,120,54,,,,,,too rare to test,family_labels.csv
+842,845,790,5,55,54,,,,,,too rare to test,family_labels.csv
+843,840,790,1,120,54,,,,,,too rare to test,family_labels.csv
+844,840,790,13,120,54,0.087,0.875,0.269,0.875,0.875,tested,family_labels.csv
+845,840,790,55,120,54,0.071,1.0,0.19,1.0,1.0,tested,family_labels.csv
+849,851,850,1,14,53,,,,,,too rare to test,family_new_links.csv
+851,850,850,14,53,53,0.078,0.5,0.078,0.5,0.5,tested,family_labels.csv
+852,851,850,3,14,53,,,,,,too rare to test,family_labels.csv
+853,852,850,11,3,53,,,0.323,1.0,1.0,tested,family_labels.csv
+854,850,850,2,53,53,,,,,,too rare to test,family_labels.csv
+855,850,850,1,53,53,,,,,,too rare to test,family_labels.csv
+856,850,850,4,53,53,,,,,,too rare to test,family_labels.csv
+857,850,850,1,53,53,,,,,,too rare to test,family_labels.csv
+858,850,850,0,53,53,,,,,,too rare to test,family_labels.csv
+859,850,850,1,53,53,,,,,,too rare to test,family_labels.csv
+860,850,850,1,53,53,,,,,,too rare to test,family_labels.csv
+861,850,850,257,53,53,0.129,0.875,0.129,0.875,0.875,tested,family_labels.csv
+862,861,850,1,257,53,,,,,,too rare to test,family_labels.csv
+863,861,850,1,257,53,,,,,,too rare to test,family_new_links.csv
+864,862,850,1,1,53,,,,,,too rare to test,family_new_links.csv
+865,861,850,3,257,53,,,,,,too rare to test,family_labels.csv
+866,861,850,1,257,53,,,,,,too rare to test,family_labels.csv
+868,861,850,12,257,53,0.0,0.0,0.0,0.0,,too rare to test,family_labels.csv
+869,861,850,5,257,53,,,,,,too rare to test,family_labels.csv
+870,869,850,3,5,53,,,,,,too rare to test,family_labels.csv
+872,861,850,1,257,53,,,,,,too rare to test,family_labels.csv
+873,869,850,0,5,53,,,,,,too rare to test,family_labels.csv
+874,861,850,1,257,53,,,,,,too rare to test,family_labels.csv
+875,861,850,1,257,53,,,,,,too rare to test,family_labels.csv
+876,850,850,1,53,53,,,,,,too rare to test,family_labels.csv
+877,850,850,20,53,53,0.135,0.75,0.135,0.75,0.75,tested,family_labels.csv
+878,877,850,1,20,53,,,,,,too rare to test,family_labels.csv
+879,850,850,4,53,53,,,,,,too rare to test,family_labels.csv
+880,850,850,10,53,53,0.114,0.875,0.114,0.875,0.875,tested,family_labels.csv
+891,890,890,2,11,11,,,,,,too rare to test,family_labels.csv
+892,890,890,84,11,11,0.088,0.75,0.088,0.75,0.75,tested,family_labels.csv
+893,892,890,3,84,11,,,,,,too rare to test,family_labels.csv
+894,890,890,1,11,11,,,,,,too rare to test,family_new_links.csv
+895,892,890,1,84,11,,,,,,too rare to test,family_labels.csv
+897,896,896,1,2,2,,,,,,too rare to test,family_new_links.csv
+898,892,890,3,84,11,,,,,,too rare to test,family_new_links.csv
+899,900,900,1,119,119,,,,,,too rare to test,family_new_links.csv
+901,900,900,2,119,119,,,,,,too rare to test,family_labels.csv
+902,900,900,1,119,119,,,,,,too rare to test,family_labels.csv
+903,900,900,4,119,119,,,,,,too rare to test,family_labels.csv
+904,900,900,64,119,119,0.723,1.0,0.723,1.0,1.0,tested,family_labels.csv
+905,904,900,13,64,119,0.12,1.0,0.082,1.0,1.0,tested,family_labels.csv
+906,900,900,16,119,119,0.127,1.0,0.127,1.0,1.0,tested,family_labels.csv
+907,906,900,1,16,119,,,,,,too rare to test,family_labels.csv
+908,900,900,2,119,119,,,,,,too rare to test,family_labels.csv
+909,908,900,2,2,119,,,,,,too rare to test,family_new_links.csv
+910,900,900,8,119,119,,,,,,too rare to test,family_labels.csv
+911,909,900,1,2,119,,,,,,too rare to test,family_new_links.csv
+912,900,900,0,119,119,,,,,,too rare to test,family_new_links.csv
+913,900,900,1,119,119,,,,,,too rare to test,family_new_links.csv
+914,908,900,1,2,119,,,,,,too rare to test,family_new_links.csv
+918,920,900,1,148,119,,,,,,too rare to test,family_labels.csv
+919,904,900,2,64,119,,,,,,too rare to test,family_labels.csv
+920,900,900,148,119,119,0.194,1.0,0.194,1.0,1.0,tested,family_labels.csv
+921,920,900,14,148,119,0.002,0.5,0.008,0.625,0.625,tested,family_new_links.csv
+922,920,900,4,148,119,,,,,,too rare to test,family_labels.csv
+923,482,480,43,40,38,0.846,1.0,0.008,0.5,1.0,tested,family_new_links.csv
+924,900,900,10,119,119,0.168,1.0,0.168,1.0,1.0,tested,family_new_links.csv
+926,927,927,1,11,11,,,,,,too rare to test,family_new_links.csv
+928,927,927,2,11,11,,,,,,too rare to test,family_labels.csv
+940,943,943,2,0,0,,,,,,too rare to test,family_new_links.csv
+942,943,943,3,0,0,,,,,,too rare to test,family_labels.csv
+945,820,790,0,244,54,,,,,,too rare to test,family_new_links.csv
+946,792,790,0,12,54,,,,,,too rare to test,family_new_links.csv
