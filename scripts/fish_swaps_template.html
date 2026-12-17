@@ -50,10 +50,20 @@ h2{font-size:26px;margin:26px 0 8px}
 .card .row{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:6px 0}
 .card small{color:var(--soft)}
 .lab{font-size:13px;color:var(--soft);width:100%}
+.sp{border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0 6px}
+.sp .who{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;margin:6px 0 12px}
+.sp .who div{display:flex;gap:6px;align-items:flex-end}
+.sp .who small{color:var(--soft);font-size:13px}
+.bar{display:grid;grid-template-columns:minmax(120px,190px) 1fr 52px;gap:8px;align-items:center;font-size:14px;margin:3px 0}
+.bar i{display:block;height:16px;border-radius:4px}
+.bp{background:var(--band)}.bm{background:var(--acc)}
+.m{margin:14px 0 4px;font-weight:600}
+.m small{font-weight:400;color:var(--soft)}
 footer{color:var(--soft);font-size:14px;padding-bottom:40px}
 </style>
 <main class="wrap">
 <div id="frames"></div>
+{{split}}
 <h2>What stands beside each fish variant</h2>
 <p style="color:var(--soft);max-width:72ch;margin:0 0 12px">Counts across the corpus (lines of 3+ signs). Left and right are as printed.</p>
 <div class="nb" id="nb"></div>
