@@ -3,7 +3,7 @@
 A real family member should keep company with its family in the texts. For each linked sign:
   sim_base  = cosine similarity of its neighbour counts (left and right neighbours as separate keys)
               with its base's; sim_root = the same with the family root
-  baseline  = the same similarity between the sign and every non-family sign of similar frequency
+  baseline  = the same similarity between the sign and every sign from OTHER families (or no family) of similar frequency
               (0.5x to 2x its tokens; at least the 30 nearest in log frequency); pct = share of those it beats (1.0 = closer than all of them)
 Result per link, recorded as numbers (no pass/fail threshold is imposed):
   testable when the sign and its base or root both have >= 10 tokens in lines of 2+ signs.
@@ -67,7 +67,7 @@ for s, b in sorted(pairs.items()):
         row.update(status='too rare to test')
         rows.append(row)
         continue
-    cand = [x for x in freq if x not in members and x > 60 and freq[x] >= 5]
+    cand = [x for x in freq if x > 60 and freq[x] >= 5 and fam.get(x, x) != r and x != s]
     pool = [x for x in cand if 0.5 <= freq[x] / freq[s] <= 2.0]
     if len(pool) < 30:   # frequent signs have few peers: take the 30 nearest in log frequency
         pool = sorted(cand, key=lambda x: abs(math.log(freq[x] / freq[s])))[:30]

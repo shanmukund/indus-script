@@ -1,0 +1,63 @@
+sign,decision,base,mark,parts,confidence,note
+66,join,63,form_variant,,medium,long stroke and short stroke meeting at the apex; the 61 pair with strokes joined (as in 63)
+73,join,906,inner_bar,,medium,two back-to-back arcs )( as in 906 with a barred stroke (+) between them
+74,alone,,,,low,stroke with a slanted blade at the top and a small tick; no family shows this blade
+92,join,70,cap,,medium,arrow 70 (stem with two arms) capped by an open triangle / cup
+114,join,110,form_variant,,medium,"crouching man beside a U, as 110; redrawn pose"
+116,join,110,form_variant,,low,"bent small figure beside a U, like 110; drawing is rough"
+148,join,140,crossing,,low,"read from the low-resolution list: man with a loop round the body as 140, plus a stroke across the top"
+167,new_family,167,,,medium,arch with a curl at each foot; base of a new family with 168
+168,new_family,167,branch,,medium,167 arch with curled feet plus a Y-fork inside
+172,join,173,cap,,low,"ovals hanging either side of a post, under a top bar; also recalls the bar-with-ovals of 154"
+173,join,171,form_variant,,medium,"two ovals with a post between them, as 171 (two ovals on a stem)"
+179,join,176,form_variant,,low,"looped head, angled body and three ticks, as 176 mirrored"
+180,join,795,ticks_around,,medium,"oval with a row of slanted strokes beside it, as 795 (oval with ticks)"
+194,fusion,792,fusion,792;923,low,"dotted oval (eye, as in 792/371) joined to an open chevron (480 family, as 923)"
+258,alone,,,,medium,lizard with striped body and four legs; no lizard family
+270,join,269,form_variant,,medium,"striped-body bird between two arcs, as 269"
+271,join,200,enclosure,,medium,"two stacked lenses (200) inside angled brackets, with a small stroke inside"
+279,join,277,form_variant,,medium,"hatched upper block with a hooked line below, as 277/278"
+309,join,190,form_variant,,low,"bundle of hanging strands with a K-shaped diagonal, as 190 without the central oval"
+310,join,285,form_variant,,medium,"oval with dangling legs, as 285 without the pronged top"
+311,join,320,form_variant,,low,"slanted ladder with splayed or crossed legs at the foot, as 320"
+335,join,336,form_variant,,medium,box with two horns joined into an M; 336 without the striped body
+351,join,252,branch,,medium,fish-like crossed loop (252) with forks on both raised ends
+353,join,415,form_variant,,medium,comb on a stem (415) with the stem drawn as a U
+354,join,415,doubled,,medium,two comb-on-stem signs (415) side by side sharing the bars
+362,join,361,form_variant,,low,"frame with a nested inner frame, as 361, drawn as trapezoids"
+363,join,525,form_variant,,medium,pole with a box on its left (525) plus a foot bar
+372,join,371,form_variant,,high,"stem topped by a lens with an inner mark, as 371"
+373,join,863,form_variant,,medium,diamond with a fan of prongs on top (863/866) set on a stem
+386,join,387,form_variant,,low,round striped body on a stem with a foot; recalls the striped round leaf 387
+387,join,385,fill,,medium,"round pipal leaf with herringbone hatching and central vein, as 385"
+403,join,460,form_variant,,low,"row of small triangles on a base line, as 460, with a lens in the row"
+409,join,410,form_variant,,medium,"stroke with short ticks on one side near the top, as 410"
+413,join,411,form_variant,,medium,"stem with straight cross branches, as tree 411"
+445,join,440,form_variant,,low,"crook: stroke bent over at the top, as 440, drawn curved and filled"
+462,fusion,385,fusion,385;460,high,veined pipal leaf (385) standing on a row of triangles (460)
+528,alone,,,,low,pinwheel of right-angled strokes around a small square; no family matches
+628,fusion,625,fusion,625;450,low,square box (625) holding wavy lines (450) and a small corner square
+713,join,700,held_object,,low,V-cup (700) with a hatched blade crossing out of it
+714,join,700,other,,medium,V-cup (700) with a P-shaped flag and a tick inside
+715,join,400,other,,low,E-comb (400) with a pennant attached on the right
+718,join,717,fill,,medium,"pointed U (700 family) with striped body and a V notch at the top, as 717"
+719,join,716,cap,,medium,U with slanted base (716) under a wide bar with a tick
+720,join,711,form_variant,,medium,"U with a chevron at the bottom inside, as 711"
+721,join,703,ticks_inside,,medium,"U with comb cells at the top, as 703, with a slanted base like 716"
+818,join,820,form_variant,,medium,"round wheel with four spokes, as 820 with fewer spokes"
+871,join,861,ticks_inside,,medium,"diamond (850) with a mark inside at the top, as 861, and a notch on one side"
+925,join,435,form_variant,,high,zigzag 435 drawn with an open (double) outline
+930,new_family,931,crossing,,medium,"pointed arch with two strokes below as 931, with a lattice inside"
+931,new_family,931,,,medium,pointed arch with strokes inside and two below; base of a new family (may be the 700 cup turned over)
+932,new_family,931,crossing,,low,gabled arch with vertical strokes inside and two lines across
+944,fusion,220,fusion,220;575,medium,"fish 220 beside the box-on-post 575, with ticks around"
+947,join,943,form_variant,,low,"two figures between arcs as 943, here lenses, one crossed by an oval"
+950,join,525,ticks_around,,medium,pole with box flag (525) plus a comb of ticks on the right
+951,join,150,form_variant,,medium,"man with a box over the head, as 150"
+952,join,260,enclosure,,low,bird inside an oval/circle; bird as 260
+953,join,344,form_variant,,low,"animal turned upright: dark body, horns and leg ticks; 340 family"
+954,join,152,form_variant,,medium,"man with V horns on the head, as 152, seated pose"
+955,alone,,,,low,bent stroke with an oval at the bend and double prongs; no family matches
+956,join,70,form_variant,,medium,arrow 70 with arms raised then bent down
+957,alone,,,,low,"chevron head on a striped block; vaguely 280 or an animal head, not enough to join"
+958,join,475,form_variant,,low,A-frame with a branch at the right foot (475) and a small triangle at the left foot
