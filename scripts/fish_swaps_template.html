@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fish sign swaps</title>
+<meta name="claude:search" content="Every place in the Indus inscriptions where one marked fish sign replaces another inside an otherwise identical text, drawn with the sign images, plus the signs that most often stand beside each fish variant.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0f0d);--ink:light-dark(#0b0b10,#e8efe9);--soft:light-dark(#5b6168,#9aa7a0);--line:light-dark(#e3e6e8,#24302a);--band:#00a862;--mist:light-dark(#eafaf2,#0f2219);--acc:light-dark(#c2410c,#fb923c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+img.g{display:block;height:48px;width:auto;mix-blend-mode:multiply}
+:root[data-theme=dark] img.g{filter:invert(1);mix-blend-mode:screen}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) img.g{filter:invert(1);mix-blend-mode:screen}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--band);color:#fff;padding:26px 0 22px}
+header h1{font-size:clamp(28px,5vw,44px);max-width:900px}
+header p{margin:10px 0 0;max-width:72ch}
+.figs{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:14px}
+.figs b{display:block;font:500 30px/1 "Space Grotesk",sans-serif}.figs span{font-size:14px}
+</style>
+<header><div class="wrap">
+<h1>Where one marked fish replaces another in the same text</h1>
+<p>Each row is an inscription frame: the same signs in the same order, with one slot (the orange box) filled by different fish variants on different objects. Signs are shown left to right as printed; the texts read right to left. Only lines of 3 or more signs, split at eroded signs, are counted.</p>
+<div class="figs">
+<div><b>{{frames}}</b><span>frames with a fish swap</span></div>
+<div><b>{{null}}</b><span>expected by chance</span></div>
+</div>
+</div></header>
+<style>
+main{padding:12px 0 40px}
+.fr{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.seq{display:flex;align-items:flex-end;gap:6px}
+.s{display:flex;flex-direction:column;align-items:center;font-size:12px;color:var(--soft)}
+.slot{width:52px;height:64px;border:2px dashed var(--acc);border-radius:8px}
+.fills{display:flex;flex-wrap:wrap;gap:8px}
+.fl{border:2px solid var(--acc);border-radius:10px;padding:4px 8px;display:flex;flex-direction:column;align-items:center;font-size:12px;background:var(--mist)}
+.fl b{font-size:13px;color:var(--ink)}
+h2{font-size:26px;margin:26px 0 8px}
+.nb{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:12px;padding:12px}
+.card .row{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin:6px 0}
+.card small{color:var(--soft)}
+.lab{font-size:13px;color:var(--soft);width:100%}
+footer{color:var(--soft);font-size:14px;padding-bottom:40px}
+</style>
+<main class="wrap">
+<div id="frames"></div>
+<h2>What stands beside each fish variant</h2>
+<p style="color:var(--soft);max-width:72ch;margin:0 0 12px">Counts across the corpus (lines of 3+ signs). Left and right are as printed.</p>
+<div class="nb" id="nb"></div>
+</main>
+<footer class="wrap">Drawings: Bryan Wells sign chart, numbering as in Fuls, Corpus of Indus Inscriptions. Hover a fish in a frame to see which inscriptions carry it.</footer>
+<script>
+{
+const F=__FRAMES__, NB=__NEI__, I=__IMGS__;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pic=n=>I[n]?`<img class="g" src="${I[n]}" alt="sign ${n}">`:`<span style="height:48px;display:grid;place-items:center">${n}</span>`;
+document.getElementById('frames').innerHTML=F.map(fr=>`<div class="fr"><div class="seq">${fr.pat.map(x=>x===null?'<div class="slot" title="slot"></div>':`<div class="s">${pic(x)}${x}</div>`).join('')}</div><div class="fills">${fr.fill.map(f=>`<div class="fl" title="${esc(f.ids.join(', '))}">${pic(f.s)}<b>${f.s}</b>${f.ids.length} object${f.ids.length>1?'s':''}</div>`).join('')}</div></div>`).join('');
+const row=(lab,arr)=>`<div class="row"><span class="lab">${lab}</span>${arr.map(([s,c])=>`<div class="s">${pic(s)}${s} ×${c}</div>`).join('')}</div>`;
+document.getElementById('nb').innerHTML=Object.entries(NB).sort((a,b)=>b[1].tokens-a[1].tokens).map(([f,v])=>`<div class="card"><div class="row"><div class="s">${pic(+f)}</div><div><b>Fish ${f}</b><br><small>${v.tokens} uses</small></div></div>${row('Printed to its left',v.left)}${row('Printed to its right',v.right)}</div>`).join('');
+}
+</script>
+</body>
+</html>
