@@ -1,0 +1,326 @@
+[
+ {
+  "set": "all sites",
+  "groups": {
+   "SEAL": {
+    "artefacts": 2203,
+    "tokens": 9382,
+    "stroke_share": 0.3256,
+    "compound_share": 0.2803,
+    "redrawn_share": 0.1834,
+    "rare_share": 0.0598,
+    "richness_1000": 224.235
+   },
+   "TAB": {
+    "artefacts": 1413,
+    "tokens": 6358,
+    "stroke_share": 0.2201,
+    "compound_share": 0.2856,
+    "redrawn_share": 0.165,
+    "rare_share": 0.0299,
+    "richness_1000": 172.04
+   },
+   "POT": {
+    "artefacts": 622,
+    "tokens": 1058,
+    "stroke_share": 0.2464,
+    "compound_share": 0.3077,
+    "redrawn_share": 0.1211,
+    "rare_share": 0.0728,
+    "richness_1000": 205.505
+   },
+   "TAG": {
+    "artefacts": 203,
+    "tokens": 719,
+    "stroke_share": 0.327,
+    "compound_share": 0.3062,
+    "redrawn_share": 0.1248,
+    "rare_share": 0.0209,
+    "richness_1000": null
+   }
+  },
+  "pairwise_p": {
+   "SEAL-TAB": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.5182,
+    "redrawn_share": 0.009,
+    "rare_share": 0.0005
+   },
+   "SEAL-POT": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.011,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.0155
+   },
+   "SEAL-TAG": {
+    "stroke_share": 0.94,
+    "compound_share": 0.1389,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.0005
+   },
+   "TAB-POT": {
+    "stroke_share": 0.0415,
+    "compound_share": 0.0575,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.0005
+   },
+   "TAB-TAG": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.2479,
+    "redrawn_share": 0.0085,
+    "rare_share": 0.3108
+   },
+   "POT-TAG": {
+    "stroke_share": 0.001,
+    "compound_share": 0.9315,
+    "redrawn_share": 0.8341,
+    "rare_share": 0.0005
+   }
+  }
+ },
+ {
+  "set": "Harappa only",
+  "groups": {
+   "SEAL": {
+    "artefacts": 423,
+    "tokens": 1725,
+    "stroke_share": 0.3196,
+    "compound_share": 0.2849,
+    "redrawn_share": 0.1858,
+    "rare_share": 0.0557,
+    "richness_1000": 210.01
+   },
+   "TAB": {
+    "artefacts": 1074,
+    "tokens": 4762,
+    "stroke_share": 0.2167,
+    "compound_share": 0.2793,
+    "redrawn_share": 0.1413,
+    "rare_share": 0.0298,
+    "richness_1000": 159.73
+   },
+   "POT": {
+    "artefacts": 344,
+    "tokens": 530,
+    "stroke_share": 0.1827,
+    "compound_share": 0.3251,
+    "redrawn_share": 0.1146,
+    "rare_share": 0.0623,
+    "richness_1000": null
+   }
+  },
+  "pairwise_p": {
+   "SEAL-TAB": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.7036,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.001
+   },
+   "SEAL-POT": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.0205,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.3793
+   },
+   "TAB-POT": {
+    "stroke_share": 0.032,
+    "compound_share": 0.003,
+    "redrawn_share": 0.0285,
+    "rare_share": 0.0005
+   }
+  }
+ },
+ {
+  "set": "Mohenjo-daro only",
+  "groups": {
+   "SEAL": {
+    "artefacts": 1310,
+    "tokens": 5855,
+    "stroke_share": 0.332,
+    "compound_share": 0.2754,
+    "redrawn_share": 0.1855,
+    "rare_share": 0.057,
+    "richness_1000": 220.585
+   },
+   "TAB": {
+    "artefacts": 299,
+    "tokens": 1466,
+    "stroke_share": 0.2229,
+    "compound_share": 0.309,
+    "redrawn_share": 0.2398,
+    "rare_share": 0.03,
+    "richness_1000": 139.3
+   }
+  },
+  "pairwise_p": {
+   "SEAL-TAB": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.022,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.0005
+   }
+  }
+ },
+ {
+  "set": "all sites, distinct texts",
+  "groups": {
+   "SEAL": {
+    "artefacts": 1967,
+    "tokens": 8879,
+    "stroke_share": 0.3321,
+    "compound_share": 0.2718,
+    "redrawn_share": 0.1851,
+    "rare_share": 0.0628,
+    "richness_1000": 228.075
+   },
+   "TAB": {
+    "artefacts": 937,
+    "tokens": 4364,
+    "stroke_share": 0.221,
+    "compound_share": 0.28,
+    "redrawn_share": 0.1497,
+    "rare_share": 0.0387,
+    "richness_1000": 187.51
+   },
+   "POT": {
+    "artefacts": 342,
+    "tokens": 754,
+    "stroke_share": 0.2689,
+    "compound_share": 0.2855,
+    "redrawn_share": 0.14,
+    "rare_share": 0.0981,
+    "richness_1000": null
+   },
+   "TAG": {
+    "artefacts": 153,
+    "tokens": 556,
+    "stroke_share": 0.3175,
+    "compound_share": 0.2891,
+    "redrawn_share": 0.154,
+    "rare_share": 0.027,
+    "richness_1000": null
+   }
+  },
+  "pairwise_p": {
+   "SEAL-TAB": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.3718,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.0005
+   },
+   "SEAL-POT": {
+    "stroke_share": 0.001,
+    "compound_share": 0.3243,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.0005
+   },
+   "SEAL-TAG": {
+    "stroke_share": 0.4863,
+    "compound_share": 0.3743,
+    "redrawn_share": 0.066,
+    "rare_share": 0.001
+   },
+   "TAB-POT": {
+    "stroke_share": 0.0025,
+    "compound_share": 0.7206,
+    "redrawn_share": 0.4193,
+    "rare_share": 0.0005
+   },
+   "TAB-TAG": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.6457,
+    "redrawn_share": 0.7926,
+    "rare_share": 0.2634
+   },
+   "POT-TAG": {
+    "stroke_share": 0.0425,
+    "compound_share": 0.8786,
+    "redrawn_share": 0.4723,
+    "rare_share": 0.0005
+   }
+  }
+ },
+ {
+  "set": "Harappa only, distinct texts",
+  "groups": {
+   "SEAL": {
+    "artefacts": 401,
+    "tokens": 1673,
+    "stroke_share": 0.3249,
+    "compound_share": 0.2801,
+    "redrawn_share": 0.1867,
+    "rare_share": 0.0568,
+    "richness_1000": 213.3
+   },
+   "TAB": {
+    "artefacts": 753,
+    "tokens": 3472,
+    "stroke_share": 0.2182,
+    "compound_share": 0.2685,
+    "redrawn_share": 0.1368,
+    "rare_share": 0.0372,
+    "richness_1000": 171.905
+   },
+   "POT": {
+    "artefacts": 170,
+    "tokens": 348,
+    "stroke_share": 0.2271,
+    "compound_share": 0.2988,
+    "redrawn_share": 0.1394,
+    "rare_share": 0.0948,
+    "richness_1000": null
+   }
+  },
+  "pairwise_p": {
+   "SEAL-TAB": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.4188,
+    "redrawn_share": 0.0005,
+    "rare_share": 0.003
+   },
+   "SEAL-POT": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.3788,
+    "redrawn_share": 0.0075,
+    "rare_share": 0.0005
+   },
+   "TAB-POT": {
+    "stroke_share": 0.6882,
+    "compound_share": 0.1379,
+    "redrawn_share": 0.8776,
+    "rare_share": 0.0005
+   }
+  }
+ },
+ {
+  "set": "Mohenjo-daro only, distinct texts",
+  "groups": {
+   "SEAL": {
+    "artefacts": 1218,
+    "tokens": 5655,
+    "stroke_share": 0.336,
+    "compound_share": 0.2692,
+    "redrawn_share": 0.1863,
+    "rare_share": 0.0591,
+    "richness_1000": 223.76
+   },
+   "TAB": {
+    "artefacts": 165,
+    "tokens": 807,
+    "stroke_share": 0.211,
+    "compound_share": 0.3418,
+    "redrawn_share": 0.2053,
+    "rare_share": 0.0446,
+    "richness_1000": null
+   }
+  },
+  "pairwise_p": {
+   "SEAL-TAB": {
+    "stroke_share": 0.0005,
+    "compound_share": 0.001,
+    "redrawn_share": 0.2274,
+    "rare_share": 0.1169
+   }
+  }
+ }
+]
