@@ -133,7 +133,7 @@ for R in (220, 740, 90):
         below = sum(1 for v in ctrl if v <= obs)
         res.append(dict(family=FR, base=R, marked=m, base_segments=len(cb), marked_segments=len(cm),
                         base_neighbours=nb, marked_neighbours=nm, tvd=round(obs, 3), p_vs_base=round(p, 4),
-                        control_signs=cand, control_tvd=ctrl, control_median=ctrl[len(ctrl) // 2],
+                        control_signs=cand, control_tvd=ctrl, control_median=round((ctrl[4] + ctrl[5]) / 2, 3),
                         controls_at_or_below=below, top_differences=top))
-        print(R, m, len(cb), len(cm), round(obs, 3), round(p, 4), 'ctrl median', ctrl[len(ctrl) // 2], 'ctrl<=obs', below, flush=True)
+        print(R, m, len(cb), len(cm), round(obs, 3), round(p, 4), 'ctrl median', round((ctrl[4] + ctrl[5]) / 2, 3), 'ctrl<=obs', below, flush=True)
 json.dump(res, open(OUT, 'w'), indent=1)
