@@ -1,0 +1,101 @@
+{
+ "root": 700,
+ "root_tokens": 526,
+ "root_end_share": 0.753,
+ "members_tested": 13,
+ "members": [
+  {
+   "sign": 702,
+   "tokens": 10,
+   "end_share": 0.0,
+   "sim_to_root": 0.036
+  },
+  {
+   "sign": 703,
+   "tokens": 11,
+   "end_share": 0.0,
+   "sim_to_root": 0.01
+  },
+  {
+   "sign": 705,
+   "tokens": 212,
+   "end_share": 0.066,
+   "sim_to_root": 0.149
+  },
+  {
+   "sign": 706,
+   "tokens": 99,
+   "end_share": 0.081,
+   "sim_to_root": 0.15
+  },
+  {
+   "sign": 711,
+   "tokens": 21,
+   "end_share": 0.286,
+   "sim_to_root": 0.099
+  },
+  {
+   "sign": 717,
+   "tokens": 53,
+   "end_share": 0.075,
+   "sim_to_root": 0.047
+  },
+  {
+   "sign": 740,
+   "tokens": 1797,
+   "end_share": 0.697,
+   "sim_to_root": 0.103
+  },
+  {
+   "sign": 741,
+   "tokens": 215,
+   "end_share": 0.056,
+   "sim_to_root": 0.051
+  },
+  {
+   "sign": 742,
+   "tokens": 49,
+   "end_share": 0.163,
+   "sim_to_root": 0.017
+  },
+  {
+   "sign": 745,
+   "tokens": 27,
+   "end_share": 0.0,
+   "sim_to_root": 0.029
+  },
+  {
+   "sign": 752,
+   "tokens": 53,
+   "end_share": 0.0,
+   "sim_to_root": 0.012
+  },
+  {
+   "sign": 760,
+   "tokens": 134,
+   "end_share": 0.037,
+   "sim_to_root": 0.033
+  },
+  {
+   "sign": 776,
+   "tokens": 11,
+   "end_share": 0.364,
+   "sim_to_root": 0.015
+  }
+ ],
+ "P_mean_end_share": 0.14,
+ "P_null_mean": 0.194,
+ "P_null_95": [
+  0.086,
+  0.328
+ ],
+ "P_p_higher": 0.7948,
+ "N_mean_pairwise_neighbour_similarity": 0.177,
+ "N_null_mean": 0.129,
+ "N_null_95": [
+  0.07,
+  0.223
+ ],
+ "N_p_lower": 0.8894,
+ "mean_member_similarity_to_root": 0.058
+}

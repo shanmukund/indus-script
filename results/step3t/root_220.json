@@ -1,0 +1,83 @@
+{
+ "root": 220,
+ "root_tokens": 461,
+ "root_end_share": 0.141,
+ "members_tested": 10,
+ "members": [
+  {
+   "sign": 222,
+   "tokens": 17,
+   "end_share": 0.0,
+   "sim_to_root": 0.371
+  },
+  {
+   "sign": 226,
+   "tokens": 39,
+   "end_share": 0.718,
+   "sim_to_root": 0.617
+  },
+  {
+   "sign": 231,
+   "tokens": 92,
+   "end_share": 0.065,
+   "sim_to_root": 0.446
+  },
+  {
+   "sign": 233,
+   "tokens": 189,
+   "end_share": 0.074,
+   "sim_to_root": 0.445
+  },
+  {
+   "sign": 235,
+   "tokens": 247,
+   "end_share": 0.049,
+   "sim_to_root": 0.316
+  },
+  {
+   "sign": 236,
+   "tokens": 25,
+   "end_share": 0.4,
+   "sim_to_root": 0.156
+  },
+  {
+   "sign": 240,
+   "tokens": 345,
+   "end_share": 0.052,
+   "sim_to_root": 0.457
+  },
+  {
+   "sign": 241,
+   "tokens": 12,
+   "end_share": 0.667,
+   "sim_to_root": 0.147
+  },
+  {
+   "sign": 243,
+   "tokens": 12,
+   "end_share": 0.083,
+   "sim_to_root": 0.033
+  },
+  {
+   "sign": 255,
+   "tokens": 134,
+   "end_share": 0.067,
+   "sim_to_root": 0.136
+  }
+ ],
+ "P_mean_end_share": 0.218,
+ "P_null_mean": 0.224,
+ "P_null_95": [
+  0.08,
+  0.397
+ ],
+ "P_p_higher": 0.5088,
+ "N_mean_pairwise_neighbour_similarity": 0.269,
+ "N_null_mean": 0.121,
+ "N_null_95": [
+  0.054,
+  0.234
+ ],
+ "N_p_lower": 0.9914,
+ "mean_member_similarity_to_root": 0.313
+}
