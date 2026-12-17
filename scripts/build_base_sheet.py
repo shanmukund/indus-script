@@ -7,6 +7,7 @@ import base64, csv, glob, io, json, os, re, sys
 from collections import Counter
 from PIL import Image
 LAB, MER, COR, SIG, OUT = sys.argv[1:6]
+NEW = sys.argv[6] if len(sys.argv) > 6 else None
 freq = Counter()
 for r in csv.DictReader(open(COR)):
     for x in r['signs'].split('-'):
@@ -20,6 +21,11 @@ for r in csv.DictReader(open(MER)):
     a, b = int(r['sign']), int(r['base'])
     if a > 60 and b > 60 and a not in pairs:
         pairs[a] = b
+if NEW:
+    for r in csv.DictReader(open(NEW)):
+        a, b = int(r['sign']), int(r['base'])
+        if a > 60 and b > 60 and a not in pairs:
+            pairs[a] = b
 def root(n):
     seen = set()
     while n in pairs and n not in seen:

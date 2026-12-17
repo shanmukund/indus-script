@@ -31,13 +31,14 @@ header p{margin:12px 0 0;max-width:68ch;font-size:16px}
 </style>
 <header><div class="wrap">
 <h1>How the Indus signs were grouped into base + mark</h1>
-<p>Each card is one whole family: its root sign (left) and every sign built from it, step by step. Under each sign, “from” names the simpler sign it adds to. Green tags are small strokes, the accent-like marks in your Tamil model. Orange tags are whole added elements (an object held, a frame, a doubled shape), which look more like building a new picture. Grey tags are the same sign redrawn with nothing added. A dashed border marks a link the checker was unsure of. Number under each sign = how often it occurs in the corpus.</p>
+<p>Each card is one whole family: its root sign (left) and every sign built from it, step by step. Under each sign, “from” names the simpler sign it adds to. Green tags are small strokes, the accent-like marks in your Tamil model. Orange tags are whole added elements (an object held, a frame, a doubled shape), which look more like building a new picture. Grey tags are the same sign redrawn with nothing added. A dashed border marks a link the checker was unsure of. Yellow cards are new links added for your check. Number under each sign = how often it occurs in the corpus.</p>
 <div class="figs">
 <div><b>{{families}}</b><span>families</span></div>
 <div><b>{{forms}}</b><span>marked forms</span></div>
 <div><b>{{stroke}}</b><span>small stroke marks</span></div>
 <div><b>{{compound}}</b><span>whole added elements</span></div>
 <div><b>{{redrawn}}</b><span>same sign redrawn</span></div>
+<div><b>{{new}}</b><span>new links to check (yellow)</span></div>
 <div><b>{{unsure}}</b><span>links marked unsure (dashed)</span></div>
 </div>
 </div></header>
@@ -57,6 +58,7 @@ header p{margin:12px 0 0;max-width:68ch;font-size:16px}
 <button id="f-compound" aria-pressed="false">Added elements only</button>
 <button id="f-redrawn" aria-pressed="false">Redrawn only</button>
 <button id="f-unsure" aria-pressed="false">Unsure links</button>
+<button id="f-new" aria-pressed="false">New links only</button>
 <input id="q" type="search" inputmode="numeric" placeholder="Find sign no." aria-label="Find sign number">
 <span id="count"></span>
 </div></div>
@@ -76,6 +78,7 @@ main{padding:18px 0 48px}
 .compound .tag{background:#c2410c22;color:var(--acc)}
 .redrawn .tag{background:light-dark(#e6e8eb,#26302b);color:var(--soft)}
 .f.unsure{border:2px dashed var(--acc)}
+.f.new{background:light-dark(#fff6c7,#3a3412)}
 .missing{height:64px;width:56px;border:1px dashed var(--line);border-radius:6px;display:grid;place-items:center;font-size:12px;color:var(--soft)}
 .f.hit,.base.hit{outline:3px solid var(--acc)}
 @media(max-width:600px){.fam{grid-template-columns:1fr}.base{flex-direction:row;justify-content:flex-start;gap:12px}.f{width:calc(50% - 5px)}}
@@ -95,17 +98,17 @@ function draw(){
   const want=q.value.trim();
   let shown=0, forms=0, first=null;
   list.innerHTML=D.map(fm=>{
-    const fs=fm.forms.filter(f=>mode==='all'||(mode==='unsure'?f.u:f.k===mode));
+    const fs=fm.forms.filter(f=>mode==='all'||(mode==='unsure'?f.u:mode==='new'?f.nw:f.k===mode));
     if(!fs.length) return '';
     const hitBase=want&&String(fm.b)===want, hitForm=want&&fs.some(f=>String(f.s)===want);
     if(want&&!hitBase&&!hitForm) return '';
     shown++; forms+=fs.length;
     const id='b'+fm.b; if(!first) first=id;
-    return `<section class="fam" id="${id}"><div class="base${hitBase?' hit':''}"><span class="no">${fm.b}</span>${pic(fm.b)}<small>${fm.n} uses</small>${fm.parent?`<a href="#b${fm.parent}">itself from ${fm.parent}</a>`:''}</div><div class="forms">${fs.map(f=>`<div class="f ${f.k}${f.u?' unsure':''}${want&&String(f.s)===want?' hit':''}" title="${esc(f.note)}"><span class="no">${f.s}</span>${pic(f.s)}<small>from ${f.via}</small><span class="tag">${esc(f.w)}</span><small>${f.a==='N'?'free-standing':'touches base'} · ${f.n} uses</small></div>`).join('')}</div></section>`;
+    return `<section class="fam" id="${id}"><div class="base${hitBase?' hit':''}"><span class="no">${fm.b}</span>${pic(fm.b)}<small>${fm.n} uses</small>${fm.parent?`<a href="#b${fm.parent}">itself from ${fm.parent}</a>`:''}</div><div class="forms">${fs.map(f=>`<div class="f ${f.k}${f.u?' unsure':''}${f.nw?' new':''}${want&&String(f.s)===want?' hit':''}" title="${esc(f.note)}"><span class="no">${f.s}</span>${pic(f.s)}<small>from ${f.via}</small><span class="tag">${esc(f.w)}</span><small>${f.a==='N'?'free-standing':'touches base'} · ${f.n} uses</small></div>`).join('')}</div></section>`;
   }).join('') || '<p>No family contains that sign.</p>';
   cnt.textContent=`${shown} families · ${forms} marked forms`;
 }
-for(const [id,m] of [['f-all','all'],['f-stroke','stroke'],['f-compound','compound'],['f-redrawn','redrawn'],['f-unsure','unsure']]){
+for(const [id,m] of [['f-all','all'],['f-stroke','stroke'],['f-compound','compound'],['f-redrawn','redrawn'],['f-unsure','unsure'],['f-new','new']]){
   document.getElementById(id).addEventListener('click',()=>{mode=m;for(const b of document.querySelectorAll('.bar button'))b.setAttribute('aria-pressed',b.id===id);draw();});
 }
 q.addEventListener('input',draw);

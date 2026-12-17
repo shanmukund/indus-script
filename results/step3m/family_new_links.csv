@@ -1,0 +1,165 @@
+sign,base,mark,attached,note
+62,61,form_variant,,proposed: mirrored
+63,61,form_variant,,proposed: strokes joined at the top; unsure
+68,67,other,N,proposed: extra vertical stroke above the diagonal
+96,90,other,Y,proposed: arm raised with a hook or flag (read from the low-resolution list); unsure
+110,111,form_variant,,proposed: cursive figure with bent knees next to the U
+123,91,held_object,Y,proposed: two small figures holding a hatched triangle under a bar; unsure
+129,128,held_object,Y,proposed: object held in both hands
+140,90,loop,Y,proposed: crossed loops over the upper body; unsure
+141,140,enclosure,N,proposed: between brackets
+151,90,held_object,Y,proposed: frame at the shoulders with ovals hanging from it
+155,151,cap,Y,Shan flagged: man with ovals plus pronged cap
+157,151,other,Y,"Shan flagged: man with oval in a frame, pronged top"
+158,152,loop,Y,proposed: arms drawn as crossing loops; unsure
+159,151,cap,Y,"Shan flagged: man with ovals plus pointed cap, legs shorter"
+161,151,cap,Y,Shan flagged: man with ovals plus arch over head
+177,176,form_variant,,proposed: mirrored with loop head on top
+178,176,form_variant,,proposed: head drawn as a diamond
+193,190,other,N,proposed: extra open curves at the right
+195,190,loop,Y,proposed: two small loops at the right
+205,207,form_variant,,proposed: right leaves replaced by a long double curve
+208,207,form_variant,,proposed: ovals with inner stroke; crossing curves at the right
+209,207,fill,,proposed: hatched lobes with diagonal double lines
+262,266,form_variant,,proposed: hatched-body creature drawn with a curved neck; unsure
+263,266,form_variant,,"proposed: angular hatched body, wing-like stroke at the right"
+264,266,form_variant,,"proposed: triangle head, tail as a single stroke"
+265,264,enclosure,N,"proposed: between brackets, legs drawn as a bar"
+268,266,form_variant,,"proposed: heavier strokes, tail as a single stroke"
+269,267,form_variant,,"proposed: plainer head and tail, legs as ticks"
+276,275,form_variant,,proposed: turned upside down
+277,275,branch,Y,proposed: set on crossing strokes with a foot; unsure
+278,277,form_variant,,proposed: mirrored
+280,277,form_variant,,proposed: angular body and legs; unsure
+281,280,enclosure,N,proposed: between slanting lines
+286,285,form_variant,,"proposed: head tilted, prongs at one side"
+287,285,form_variant,,proposed: fewer prongs and legs; unsure
+292,290,doubled,Y,proposed: bent band with a second parallel line along its full length
+294,290,form_variant,Y,Shan flagged: bent band
+299,290,ticks_inside,Y,proposed: extra inner strokes from the bend
+300,299,tick_inside,Y,proposed: one more inner stroke
+301,299,form_variant,,proposed: narrower band
+307,290,loop,Y,Shan flagged: bent band with loop at top
+316,315,ticks_inside,Y,"proposed: crossbar slanted, two short strokes above it"
+322,318,inner_bar,Y,proposed: second crossbar; one more inner stroke
+320,322,form_variant,,"proposed: posts curved and splayed, fewer legs"
+324,319,form_variant,,proposed: posts curved outward
+326,330,form_variant,,proposed: inner strokes run through the box; unsure
+327,326,other,Y,proposed: more vertical strokes (wider frame); unsure
+341,342,form_variant,,"proposed: arrow-tipped post, ladder body"
+344,343,form_variant,,"proposed: striped body and neck, horned head"
+345,343,form_variant,,proposed: naturalistic animal with hatched body; unsure
+346,340,form_variant,,"proposed: dotted body, head at the other end; unsure"
+347,341,form_variant,,proposed: ladder body with head and crown strokes; unsure
+348,341,form_variant,,"proposed: Y-fork post, feathered head, footed legs; unsure"
+352,350,form_variant,,proposed: prongs drawn as a trident
+368,367,fill,,"proposed: hatched flag, curved"
+376,370,enclosure,N,proposed: between two strokes (read from the low-resolution list); unsure
+385,384,form_variant,,proposed: leaves drawn angular
+391,392,cap,N,proposed: chevron cap over the fork
+392,390,form_variant,,proposed: short fork
+393,390,ticks_around,N,proposed: double ticks at four corners
+402,400,form_variant,,proposed: mirrored
+404,394,form_variant,,proposed: many-pronged fork over the comb base
+407,405,form_variant,,proposed: prongs set on one side
+412,411,enclosure,N,proposed: between vertical strokes
+424,420,other,Y,proposed: four strokes instead of three (read from the low-resolution list)
+425,420,branch,Y,"proposed: forked tips, no bottom line"
+436,435,form_variant,,proposed: mirrored
+442,440,form_variant,,proposed: mirrored
+451,450,doubled,N,proposed: two stacked wavy lines drawn angular
+452,450,form_variant,,"proposed: angular, heavy strokes"
+453,451,form_variant,,proposed: the two zigzags nested; unsure
+454,452,cap,N,proposed: bracket cap above
+461,460,doubled,N,proposed: second row of triangles inverted; unsure
+463,460,form_variant,,proposed: no strokes above the triangles (read from the low-resolution list)
+467,465,ticks_outside,N,proposed: three ticks below the right leg
+469,465,ticks_outside,N,proposed: four ticks below; crossbar omitted
+470,465,branch,Y,proposed: comb attached to the right leg
+472,465,branch,Y,proposed: fork attached at the foot
+473,465,branch,Y,Shan flagged: A with comb at foot
+474,465,branch,Y,Shan flagged: A with comb at foot
+475,465,branch,Y,Shan flagged: A with fork at foot
+482,480,form_variant,,proposed: outlined (double-line) strokes
+483,482,crossing,Y,proposed: outlined legs crossing at the top
+503,500,fill,,proposed: striped body; central line absent
+504,503,cap,N,proposed: bracket cap with stem
+505,504,form_variant,,"proposed: inner frame under the cap, solid tip; unsure"
+506,504,ticks_around,N,proposed: ticks around (read from the low-resolution list); unsure
+514,510,tick_inside,N,proposed: dot inside the box (read from the low-resolution list); unsure
+515,70,form_variant,,proposed: heavier strokes
+519,69,form_variant,,proposed: arrowheads detached from the shafts
+520,70,form_variant,,proposed: closed triangular arrowhead; unsure
+527,526,form_variant,,proposed: mirrored
+535,534,fill,,proposed: hatched triangle
+547,540,ticks_around,N,proposed: ticks around (read from the low-resolution list); unsure
+551,550,form_variant,,proposed: mirrored
+561,560,form_variant,,"proposed: mirrored, more open"
+571,570,form_variant,,proposed: comb instead of fork on top; unsure
+573,572,form_variant,,proposed: roof slanted and doubled
+585,576,form_variant,,proposed: slanting sides with handles; unsure
+586,576,doubled,N,proposed: small jar-and-arrow repeated; unsure
+606,625,ticks_outside,N,proposed: ticks along the edges (read from the low-resolution list); unsure
+610,600,other,Y,proposed: set on a three-cell bar; unsure
+611,590,form_variant,,proposed: turned upside down (stem below the box)
+616,615,branch,Y,proposed: forked stroke attached at the right
+625,600,form_variant,,"proposed: wider, square; unsure"
+629,630,doubled,N,proposed: two framed boxes side by side (read from the low-resolution list); unsure
+630,625,ticks_inside,N,proposed: ticks inside at top and bottom
+643,630,ticks_inside,N,proposed: three more ticks inside (read from the low-resolution list); unsure
+682,681,form_variant,,proposed: chevron roof instead of bracket cap
+690,645,doubled,Y,proposed: each stroke doubled
+692,645,form_variant,,proposed: outlined (double-line) strokes
+701,702,cap,N,proposed: chevron cap above (read from the low-resolution list); unsure
+708,709,form_variant,,"proposed: U-shaped body, twig slanted"
+709,705,branch,Y,proposed: central stem forked at the top
+722,700,fill,,proposed: hatched body (read from the low-resolution list); unsure
+723,705,form_variant,,proposed: narrow U with inner stroke (read from the low-resolution list); unsure
+726,725,form_variant,,proposed: mirrored
+727,725,branch,Y,proposed: straight stem with side stubs; unsure
+729,727,cap,N,proposed: bar cap above
+731,732,cap,N,"proposed: chevron cap, fewer legs; unsure"
+743,700,form_variant,,Shan flagged: jar family
+747,740,inner_bar,Y,proposed: two diagonal bars across
+749,740,crossing,Y,"proposed: lower strokes cross and extend, ticks inside; unsure"
+750,700,form_variant,,Shan flagged: jar family
+751,740,other,N,proposed: comb and spoked wheel inside
+752,740,form_variant,,proposed: hooks drawn as hatched flags
+753,700,other,N,Shan flagged: jar family
+759,760,loop,N,proposed: loop inside at the bottom (read from the low-resolution list); unsure
+760,700,branch,Y,proposed: forked tips on both arms
+761,700,crossing,Y,Shan flagged: jar family
+766,760,form_variant,,"proposed: cursive, right arm curling into a loop; unsure"
+767,700,form_variant,,Shan flagged: jar family
+770,700,form_variant,,Shan flagged: jar family
+773,772,form_variant,,proposed: double slanted stroke instead of fork
+778,782,form_variant,,proposed: heart-shaped arrowheads; unsure
+780,700,branch,Y,Shan flagged: jar with arrow tips and inner mark
+781,700,branch,Y,Shan flagged: jar with barbed tips
+782,781,other,N,proposed: fish-like sign inside
+783,705,branch,Y,proposed: round heads on the three tips; unsure
+785,700,branch,Y,Shan flagged: jar with three stalks
+786,784,form_variant,,proposed: barbs drawn as cross strokes
+798,797,form_variant,,proposed: mirrored
+799,797,doubled,Y,proposed: two small ovals with zigzags between; unsure
+839,790,crossing,N,proposed: X inside (read from the low-resolution list)
+840,791,form_variant,,proposed: ovals overlapping; unsure
+849,851,form_variant,,proposed: stroke inside the corner (read from the low-resolution list); unsure
+863,861,branch,Y,proposed: fan of strokes at the top
+864,862,form_variant,,"proposed: leaning, combs on one side; unsure"
+894,890,doubled,Y,"proposed: two small bowls stacked, stroke curving out; unsure"
+897,896,form_variant,,proposed: mirrored (read from the low-resolution list)
+898,892,form_variant,,"proposed: small, crossing at the top (read from the low-resolution list); unsure"
+899,900,form_variant,,proposed: mirrored (read from the low-resolution list)
+909,908,form_variant,,proposed: turned: arcs nested as domes; unsure
+911,909,form_variant,,"proposed: more, thinner arches"
+912,900,ticks_around,N,proposed: ticks around (read from the low-resolution list)
+913,900,form_variant,,proposed: turned: a single arch (read from the low-resolution list); unsure
+914,908,form_variant,,proposed: heavier nested arcs (read from the low-resolution list)
+921,920,form_variant,,proposed: mirrored
+923,482,form_variant,,proposed: turned on its side
+924,900,fill,,proposed: arc drawn as a hatched band; unsure
+926,927,ticks_around,N,proposed: single wavy stroke with ticks around; unsure
+940,943,form_variant,,proposed: fish and hatched bird between brackets; unsure
+945,820,enclosure,N,"proposed: strokes at one side, corner ticks"
+946,792,ticks_around,N,"proposed: corner ticks, one oval smaller; unsure"
