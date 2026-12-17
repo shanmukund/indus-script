@@ -1,0 +1,1136 @@
+[
+ {
+  "family": 220,
+  "base": 220,
+  "marked": 226,
+  "base_segments": 296,
+  "marked_segments": 29,
+  "base_neighbours": 478,
+  "marked_neighbours": 34,
+  "tvd": 0.386,
+  "p_vs_base": 0.0034,
+  "control_signs": [
+   416,
+   455,
+   615,
+   742,
+   832,
+   405,
+   923,
+   154,
+   585,
+   850
+  ],
+  "control_tvd": [
+   0.401,
+   0.466,
+   0.515,
+   0.529,
+   0.54,
+   0.569,
+   0.577,
+   0.631,
+   0.676,
+   0.805
+  ],
+  "control_median": 0.569,
+  "controls_at_or_below": 0,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.232,
+    "marked": 0.441
+   },
+   {
+    "side": "L",
+    "cls": "520",
+    "base": 0.088,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "740",
+    "base": 0.059,
+    "marked": 0
+   },
+   {
+    "side": "R",
+    "cls": "803",
+    "base": 0.006,
+    "marked": 0.059
+   }
+  ]
+ },
+ {
+  "family": 220,
+  "base": 220,
+  "marked": 231,
+  "base_segments": 296,
+  "marked_segments": 68,
+  "base_neighbours": 478,
+  "marked_neighbours": 98,
+  "tvd": 0.393,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   840,
+   706,
+   140,
+   700,
+   900,
+   61,
+   407,
+   368,
+   575,
+   692
+  ],
+  "control_tvd": [
+   0.398,
+   0.43,
+   0.462,
+   0.479,
+   0.483,
+   0.526,
+   0.536,
+   0.583,
+   0.608,
+   0.654
+  ],
+  "control_median": 0.526,
+  "controls_at_or_below": 0,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.232,
+    "marked": 0.082
+   },
+   {
+    "side": "R",
+    "cls": "2",
+    "base": 0.042,
+    "marked": 0.153
+   },
+   {
+    "side": "R",
+    "cls": "415",
+    "base": 0.105,
+    "marked": 0.01
+   },
+   {
+    "side": "L",
+    "cls": "705",
+    "base": 0.013,
+    "marked": 0.071
+   }
+  ]
+ },
+ {
+  "family": 220,
+  "base": 220,
+  "marked": 233,
+  "base_segments": 296,
+  "marked_segments": 144,
+  "base_neighbours": 478,
+  "marked_neighbours": 205,
+  "tvd": 0.423,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   817,
+   590,
+   705,
+   861,
+   920,
+   741,
+   520,
+   90,
+   798,
+   390
+  ],
+  "control_tvd": [
+   0.482,
+   0.506,
+   0.528,
+   0.558,
+   0.578,
+   0.602,
+   0.613,
+   0.73,
+   0.784,
+   0.794
+  ],
+  "control_median": 0.602,
+  "controls_at_or_below": 0,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.232,
+    "marked": 0.054
+   },
+   {
+    "side": "R",
+    "cls": "415",
+    "base": 0.105,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "705",
+    "base": 0.013,
+    "marked": 0.088
+   },
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.176,
+    "marked": 0.249
+   }
+  ]
+ },
+ {
+  "family": 220,
+  "base": 220,
+  "marked": 235,
+  "base_segments": 296,
+  "marked_segments": 150,
+  "base_neighbours": 478,
+  "marked_neighbours": 197,
+  "tvd": 0.471,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   861,
+   741,
+   520,
+   390,
+   820,
+   817,
+   590,
+   705,
+   400,
+   920
+  ],
+  "control_tvd": [
+   0.482,
+   0.506,
+   0.528,
+   0.558,
+   0.578,
+   0.602,
+   0.684,
+   0.784,
+   0.794,
+   0.808
+  ],
+  "control_median": 0.602,
+  "controls_at_or_below": 0,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "2",
+    "base": 0.042,
+    "marked": 0.188
+   },
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.232,
+    "marked": 0.091
+   },
+   {
+    "side": "R",
+    "cls": "415",
+    "base": 0.105,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.172,
+    "marked": 0.239
+   }
+  ]
+ },
+ {
+  "family": 220,
+  "base": 220,
+  "marked": 240,
+  "base_segments": 296,
+  "marked_segments": 210,
+  "base_neighbours": 478,
+  "marked_neighbours": 295,
+  "tvd": 0.419,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   400,
+   390,
+   820,
+   520,
+   741,
+   861,
+   817,
+   590,
+   705,
+   920
+  ],
+  "control_tvd": [
+   0.482,
+   0.506,
+   0.528,
+   0.558,
+   0.578,
+   0.602,
+   0.684,
+   0.784,
+   0.794,
+   0.808
+  ],
+  "control_median": 0.602,
+  "controls_at_or_below": 0,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.232,
+    "marked": 0.095
+   },
+   {
+    "side": "R",
+    "cls": "2",
+    "base": 0.042,
+    "marked": 0.149
+   },
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.174,
+    "marked": 0.278
+   },
+   {
+    "side": "R",
+    "cls": "415",
+    "base": 0.105,
+    "marked": 0.007
+   }
+  ]
+ },
+ {
+  "family": 220,
+  "base": 220,
+  "marked": 255,
+  "base_segments": 296,
+  "marked_segments": 81,
+  "base_neighbours": 478,
+  "marked_neighbours": 127,
+  "tvd": 0.581,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   900,
+   407,
+   140,
+   368,
+   806,
+   840,
+   760,
+   550,
+   706,
+   100
+  ],
+  "control_tvd": [
+   0.398,
+   0.479,
+   0.483,
+   0.519,
+   0.536,
+   0.583,
+   0.594,
+   0.608,
+   0.688,
+   0.723
+  ],
+  "control_median": 0.583,
+  "controls_at_or_below": 5,
+  "top_differences": [
+   {
+    "side": "L",
+    "cls": "435",
+    "base": 0,
+    "marked": 0.307
+   },
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.232,
+    "marked": 0.079
+   },
+   {
+    "side": "R",
+    "cls": "415",
+    "base": 0.105,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "520",
+    "base": 0.088,
+    "marked": 0
+   }
+  ]
+ },
+ {
+  "family": 700,
+  "base": 740,
+  "marked": 700,
+  "base_segments": 976,
+  "marked_segments": 52,
+  "base_neighbours": 1284,
+  "marked_neighbours": 71,
+  "tvd": 0.575,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   61,
+   575,
+   692,
+   690,
+   231,
+   125,
+   151,
+   435,
+   840,
+   527
+  ],
+  "control_tvd": [
+   0.323,
+   0.463,
+   0.487,
+   0.512,
+   0.52,
+   0.631,
+   0.647,
+   0.675,
+   0.772,
+   0.857
+  ],
+  "control_median": 0.631,
+  "controls_at_or_below": 5,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.072,
+    "marked": 0.352
+   },
+   {
+    "side": "R",
+    "cls": "other",
+    "base": 0.369,
+    "marked": 0.183
+   },
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.044,
+    "marked": 0.211
+   },
+   {
+    "side": "L",
+    "cls": "N",
+    "base": 0.022,
+    "marked": 0.113
+   }
+  ]
+ },
+ {
+  "family": 700,
+  "base": 740,
+  "marked": 705,
+  "base_segments": 976,
+  "marked_segments": 127,
+  "base_neighbours": 1284,
+  "marked_neighbours": 214,
+  "tvd": 0.574,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   920,
+   590,
+   90,
+   798,
+   817,
+   233,
+   415,
+   803,
+   100,
+   176
+  ],
+  "control_tvd": [
+   0.4,
+   0.414,
+   0.451,
+   0.471,
+   0.544,
+   0.608,
+   0.63,
+   0.709,
+   0.719,
+   0.815
+  ],
+  "control_median": 0.608,
+  "controls_at_or_below": 5,
+  "top_differences": [
+   {
+    "side": "L",
+    "cls": "N",
+    "base": 0.022,
+    "marked": 0.364
+   },
+   {
+    "side": "R",
+    "cls": "other",
+    "base": 0.379,
+    "marked": 0.257
+   },
+   {
+    "side": "L",
+    "cls": "400",
+    "base": 0.084,
+    "marked": 0
+   },
+   {
+    "side": "R",
+    "cls": "233",
+    "base": 0.005,
+    "marked": 0.084
+   }
+  ]
+ },
+ {
+  "family": 700,
+  "base": 740,
+  "marked": 706,
+  "base_segments": 976,
+  "marked_segments": 66,
+  "base_neighbours": 1284,
+  "marked_neighbours": 111,
+  "tvd": 0.482,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   231,
+   61,
+   840,
+   575,
+   692,
+   690,
+   140,
+   900,
+   255,
+   125
+  ],
+  "control_tvd": [
+   0.463,
+   0.487,
+   0.52,
+   0.547,
+   0.572,
+   0.594,
+   0.631,
+   0.647,
+   0.675,
+   0.772
+  ],
+  "control_median": 0.594,
+  "controls_at_or_below": 1,
+  "top_differences": [
+   {
+    "side": "L",
+    "cls": "N",
+    "base": 0.022,
+    "marked": 0.333
+   },
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.044,
+    "marked": 0.18
+   },
+   {
+    "side": "L",
+    "cls": "400",
+    "base": 0.084,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "90",
+    "base": 0.065,
+    "marked": 0
+   }
+  ]
+ },
+ {
+  "family": 700,
+  "base": 740,
+  "marked": 717,
+  "base_segments": 976,
+  "marked_segments": 37,
+  "base_neighbours": 1284,
+  "marked_neighbours": 44,
+  "tvd": 0.57,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   460,
+   388,
+   350,
+   440,
+   892,
+   70,
+   142,
+   503,
+   617,
+   527
+  ],
+  "control_tvd": [
+   0.402,
+   0.421,
+   0.44,
+   0.477,
+   0.503,
+   0.512,
+   0.519,
+   0.543,
+   0.585,
+   0.648
+  ],
+  "control_median": 0.512,
+  "controls_at_or_below": 8,
+  "top_differences": [
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.046,
+    "marked": 0.409
+   },
+   {
+    "side": "L",
+    "cls": "388",
+    "base": 0,
+    "marked": 0.091
+   },
+   {
+    "side": "L",
+    "cls": "400",
+    "base": 0.084,
+    "marked": 0
+   },
+   {
+    "side": "R",
+    "cls": "220",
+    "base": 0.022,
+    "marked": 0.091
+   }
+  ]
+ },
+ {
+  "family": 700,
+  "base": 740,
+  "marked": 741,
+  "base_segments": 976,
+  "marked_segments": 184,
+  "base_neighbours": 1284,
+  "marked_neighbours": 325,
+  "tvd": 0.515,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   520,
+   235,
+   390,
+   820,
+   861,
+   233,
+   817,
+   590,
+   240,
+   400
+  ],
+  "control_tvd": [
+   0.464,
+   0.494,
+   0.544,
+   0.551,
+   0.696,
+   0.697,
+   0.701,
+   0.709,
+   0.719,
+   0.815
+  ],
+  "control_median": 0.697,
+  "controls_at_or_below": 2,
+  "top_differences": [
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.054,
+    "marked": 0.255
+   },
+   {
+    "side": "L",
+    "cls": "N",
+    "base": 0.022,
+    "marked": 0.132
+   },
+   {
+    "side": "R",
+    "cls": "other",
+    "base": 0.368,
+    "marked": 0.28
+   },
+   {
+    "side": "L",
+    "cls": "400",
+    "base": 0.084,
+    "marked": 0.003
+   }
+  ]
+ },
+ {
+  "family": 700,
+  "base": 740,
+  "marked": 742,
+  "base_segments": 976,
+  "marked_segments": 32,
+  "base_neighbours": 1284,
+  "marked_neighbours": 55,
+  "tvd": 0.605,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   416,
+   455,
+   615,
+   832,
+   226,
+   405,
+   585,
+   595,
+   790,
+   923
+  ],
+  "control_tvd": [
+   0.45,
+   0.464,
+   0.469,
+   0.486,
+   0.495,
+   0.541,
+   0.542,
+   0.56,
+   0.599,
+   0.624
+  ],
+  "control_median": 0.541,
+  "controls_at_or_below": 9,
+  "top_differences": [
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.044,
+    "marked": 0.473
+   },
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.072,
+    "marked": 0.218
+   },
+   {
+    "side": "R",
+    "cls": "other",
+    "base": 0.368,
+    "marked": 0.255
+   },
+   {
+    "side": "L",
+    "cls": "400",
+    "base": 0.084,
+    "marked": 0
+   }
+  ]
+ },
+ {
+  "family": 700,
+  "base": 740,
+  "marked": 760,
+  "base_segments": 976,
+  "marked_segments": 88,
+  "base_neighbours": 1284,
+  "marked_neighbours": 90,
+  "tvd": 0.471,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   550,
+   806,
+   100,
+   176,
+   368,
+   407,
+   255,
+   803,
+   900,
+   140
+  ],
+  "control_tvd": [
+   0.414,
+   0.422,
+   0.43,
+   0.471,
+   0.547,
+   0.572,
+   0.579,
+   0.594,
+   0.619,
+   0.719
+  ],
+  "control_median": 0.572,
+  "controls_at_or_below": 3,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "other",
+    "base": 0.371,
+    "marked": 0.622
+   },
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.072,
+    "marked": 0.211
+   },
+   {
+    "side": "L",
+    "cls": "400",
+    "base": 0.084,
+    "marked": 0.011
+   },
+   {
+    "side": "L",
+    "cls": "90",
+    "base": 0.065,
+    "marked": 0
+   }
+  ]
+ },
+ {
+  "family": 90,
+  "base": 90,
+  "marked": 100,
+  "base_segments": 113,
+  "marked_segments": 101,
+  "base_neighbours": 140,
+  "marked_neighbours": 185,
+  "tvd": 0.808,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   176,
+   550,
+   803,
+   415,
+   760,
+   806,
+   368,
+   407,
+   798,
+   255
+  ],
+  "control_tvd": [
+   0.674,
+   0.713,
+   0.718,
+   0.735,
+   0.739,
+   0.752,
+   0.756,
+   0.785,
+   0.785,
+   0.79
+  ],
+  "control_median": 0.752,
+  "controls_at_or_below": 10,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "740",
+    "base": 0.593,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "740",
+    "base": 0.014,
+    "marked": 0.443
+   },
+   {
+    "side": "R",
+    "cls": "415",
+    "base": 0,
+    "marked": 0.184
+   },
+   {
+    "side": "R",
+    "cls": "176",
+    "base": 0,
+    "marked": 0.07
+   }
+  ]
+ },
+ {
+  "family": 90,
+  "base": 90,
+  "marked": 125,
+  "base_segments": 113,
+  "marked_segments": 49,
+  "base_neighbours": 140,
+  "marked_neighbours": 79,
+  "tvd": 0.699,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   435,
+   527,
+   904,
+   617,
+   350,
+   690,
+   692,
+   460,
+   575,
+   717
+  ],
+  "control_tvd": [
+   0.706,
+   0.737,
+   0.755,
+   0.774,
+   0.778,
+   0.784,
+   0.786,
+   0.792,
+   0.819,
+   0.855
+  ],
+  "control_median": 0.784,
+  "controls_at_or_below": 0,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "740",
+    "base": 0.593,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.079,
+    "marked": 0.203
+   },
+   {
+    "side": "L",
+    "cls": "390",
+    "base": 0.007,
+    "marked": 0.127
+   },
+   {
+    "side": "L",
+    "cls": "400",
+    "base": 0.064,
+    "marked": 0.013
+   }
+  ]
+ },
+ {
+  "family": 90,
+  "base": 90,
+  "marked": 140,
+  "base_segments": 113,
+  "marked_segments": 79,
+  "base_neighbours": 140,
+  "marked_neighbours": 115,
+  "tvd": 0.678,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   900,
+   255,
+   407,
+   840,
+   368,
+   231,
+   806,
+   706,
+   760,
+   550
+  ],
+  "control_tvd": [
+   0.674,
+   0.692,
+   0.713,
+   0.714,
+   0.735,
+   0.739,
+   0.748,
+   0.779,
+   0.785,
+   0.785
+  ],
+  "control_median": 0.739,
+  "controls_at_or_below": 1,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "740",
+    "base": 0.593,
+    "marked": 0.035
+   },
+   {
+    "side": "L",
+    "cls": "other",
+    "base": 0.071,
+    "marked": 0.33
+   },
+   {
+    "side": "L",
+    "cls": "920",
+    "base": 0,
+    "marked": 0.078
+   },
+   {
+    "side": "R",
+    "cls": "2",
+    "base": 0,
+    "marked": 0.078
+   }
+  ]
+ },
+ {
+  "family": 90,
+  "base": 90,
+  "marked": 142,
+  "base_segments": 113,
+  "marked_segments": 44,
+  "base_neighbours": 140,
+  "marked_neighbours": 75,
+  "tvd": 0.737,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   350,
+   617,
+   527,
+   904,
+   435,
+   460,
+   717,
+   388,
+   440,
+   892
+  ],
+  "control_tvd": [
+   0.692,
+   0.706,
+   0.737,
+   0.757,
+   0.778,
+   0.784,
+   0.786,
+   0.809,
+   0.819,
+   0.855
+  ],
+  "control_median": 0.784,
+  "controls_at_or_below": 2,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "740",
+    "base": 0.593,
+    "marked": 0
+   },
+   {
+    "side": "L",
+    "cls": "617",
+    "base": 0,
+    "marked": 0.187
+   },
+   {
+    "side": "R",
+    "cls": "61",
+    "base": 0,
+    "marked": 0.12
+   },
+   {
+    "side": "L",
+    "cls": "740",
+    "base": 0.014,
+    "marked": 0.107
+   }
+  ]
+ },
+ {
+  "family": 90,
+  "base": 90,
+  "marked": 151,
+  "base_segments": 113,
+  "marked_segments": 43,
+  "base_neighbours": 140,
+  "marked_neighbours": 49,
+  "tvd": 0.567,
+  "p_vs_base": 0.0001,
+  "control_signs": [
+   435,
+   527,
+   904,
+   617,
+   350,
+   460,
+   690,
+   717,
+   388,
+   692
+  ],
+  "control_tvd": [
+   0.706,
+   0.737,
+   0.774,
+   0.778,
+   0.784,
+   0.786,
+   0.792,
+   0.809,
+   0.819,
+   0.855
+  ],
+  "control_median": 0.786,
+  "controls_at_or_below": 0,
+  "top_differences": [
+   {
+    "side": "R",
+    "cls": "740",
+    "base": 0.593,
+    "marked": 0.163
+   },
+   {
+    "side": "R",
+    "cls": "other",
+    "base": 0.064,
+    "marked": 0.367
+   },
+   {
+    "side": "R",
+    "cls": "390",
+    "base": 0.007,
+    "marked": 0.102
+   },
+   {
+    "side": "R",
+    "cls": "N",
+    "base": 0.036,
+    "marked": 0.102
+   }
+  ]
+ }
+]
