@@ -1,0 +1,42 @@
+[
+ {
+  "set": "all segments",
+  "P_tokens": 397,
+  "M_tokens": 806,
+  "N": {
+   "plain": 0.38,
+   "marked": 0.134,
+   "p_two_sided": 0.0001
+  },
+  "T": {
+   "plain": 0.078,
+   "marked": 0.199,
+   "p_two_sided": 0.0001
+  },
+  "F": {
+   "plain": 0.232,
+   "marked": 0.398,
+   "p_two_sided": 0.0001
+  }
+ },
+ {
+  "set": "distinct segments",
+  "P_tokens": 318,
+  "M_tokens": 636,
+  "N": {
+   "plain": 0.412,
+   "marked": 0.149,
+   "p_two_sided": 0.0001
+  },
+  "T": {
+   "plain": 0.097,
+   "marked": 0.189,
+   "p_two_sided": 0.0006
+  },
+  "F": {
+   "plain": 0.258,
+   "marked": 0.44,
+   "p_two_sided": 0.0001
+  }
+ }
+]
